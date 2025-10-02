@@ -144,7 +144,7 @@ export function getAvailableCategories() {
     { value: 'baby-african', label: '🌍 African Names', emoji: '🌍' },
     { value: 'baby-irish', label: '🇮🇪 Irish Names', emoji: '🇮🇪' },
     { value: 'baby-biblical', label: '✝️ Biblical Names', emoji: '✝️' },
-    { value: 'baby-english', label: '🇬🇧 English Names', emoji: '🇬🇧' },
+    { value: 'baby-english', label: '🇬🇧🇺🇸 English/American Names', emoji: '🇬🇧' },
   ];
 }
 
