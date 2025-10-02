@@ -1,4 +1,5 @@
 import { useTheme } from "next-themes";
+import { Link } from "wouter";
 import { Sun, Moon, MessageSquare, Zap, Settings, Shield, Download, Heart, Lightbulb, Twitter, Github } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -153,7 +154,9 @@ export default function Home() {
         </section>
 
         {/* Main Generator Interface */}
-        <NameGenerator />
+        <section id="generator">
+          <NameGenerator />
+        </section>
 
         {/* Features Section */}
         <section className="mt-16 mb-12">
@@ -174,7 +177,7 @@ export default function Home() {
         </section>
 
         {/* Categories Overview */}
-        <section className="mt-16 mb-12">
+        <section id="categories" className="mt-16 mb-12">
           <h2 className="text-3xl font-bold text-center mb-4">Explore Our Categories</h2>
           <p className="text-center text-muted-foreground max-w-2xl mx-auto mb-12">
             From mythological heroes to futuristic warriors, find the perfect name for any character, project, or pet.
@@ -210,10 +213,34 @@ export default function Home() {
             <div>
               <h4 className="font-semibold mb-4">Quick Links</h4>
               <ul className="space-y-2 text-sm">
-                <li><a href="#" className="text-muted-foreground hover:text-foreground transition-colors">All Categories</a></li>
-                <li><a href="#" className="text-muted-foreground hover:text-foreground transition-colors">How It Works</a></li>
-                <li><a href="#" className="text-muted-foreground hover:text-foreground transition-colors">Privacy Policy</a></li>
-                <li><a href="#" className="text-muted-foreground hover:text-foreground transition-colors">Terms of Service</a></li>
+                <li>
+                  <a 
+                    href="#categories" 
+                    className="text-muted-foreground hover:text-foreground transition-colors"
+                    data-testid="link-all-categories"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' });
+                    }}
+                  >
+                    All Categories
+                  </a>
+                </li>
+                <li>
+                  <a 
+                    href="#generator" 
+                    className="text-muted-foreground hover:text-foreground transition-colors"
+                    data-testid="link-how-it-works"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      document.getElementById('generator')?.scrollIntoView({ behavior: 'smooth' });
+                    }}
+                  >
+                    How It Works
+                  </a>
+                </li>
+                <li><Link href="/privacy" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-privacy">Privacy Policy</Link></li>
+                <li><Link href="/terms" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-terms">Terms of Service</Link></li>
               </ul>
             </div>
 
@@ -221,10 +248,46 @@ export default function Home() {
             <div>
               <h4 className="font-semibold mb-4">Resources</h4>
               <ul className="space-y-2 text-sm">
-                <li><a href="#" className="text-muted-foreground hover:text-foreground transition-colors">Name Meanings</a></li>
-                <li><a href="#" className="text-muted-foreground hover:text-foreground transition-colors">Naming Guide</a></li>
-                <li><a href="#" className="text-muted-foreground hover:text-foreground transition-colors">Blog</a></li>
-                <li><a href="#" className="text-muted-foreground hover:text-foreground transition-colors">FAQ</a></li>
+                <li>
+                  <a 
+                    href="#categories" 
+                    className="text-muted-foreground hover:text-foreground transition-colors"
+                    data-testid="link-name-meanings"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' });
+                    }}
+                  >
+                    Name Meanings
+                  </a>
+                </li>
+                <li>
+                  <a 
+                    href="#generator" 
+                    className="text-muted-foreground hover:text-foreground transition-colors"
+                    data-testid="link-naming-guide"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      document.getElementById('generator')?.scrollIntoView({ behavior: 'smooth' });
+                    }}
+                  >
+                    Naming Guide
+                  </a>
+                </li>
+                <li>
+                  <a 
+                    href="#categories" 
+                    className="text-muted-foreground hover:text-foreground transition-colors"
+                    data-testid="link-blog"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' });
+                    }}
+                  >
+                    Blog
+                  </a>
+                </li>
+                <li><Link href="/faq" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-faq">FAQ</Link></li>
               </ul>
             </div>
 
