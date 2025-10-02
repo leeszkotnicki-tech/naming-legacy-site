@@ -10818,143 +10818,1515 @@
       "subcategory": "japanese",
       "names": [
         {
-          "name": "Akira",
-          "gender": "male",
-          "syllables": 3,
-          "meaning": "Bright",
-          "origin": "Japanese"
-        },
-        {
-          "name": "Daiki",
-          "gender": "male",
-          "syllables": 2,
-          "meaning": "Great glory",
-          "origin": "Japanese"
-        },
-        {
           "name": "Haruto",
           "gender": "male",
           "syllables": 3,
-          "meaning": "Sun flying",
+          "meaning": "陽翔",
           "origin": "Japanese"
         },
         {
-          "name": "Hiroshi",
-          "gender": "male",
-          "syllables": 3,
-          "meaning": "Generous",
-          "origin": "Japanese"
-        },
-        {
-          "name": "Kaito",
+          "name": "Yuto",
           "gender": "male",
           "syllables": 2,
-          "meaning": "Ocean flying",
-          "origin": "Japanese"
-        },
-        {
-          "name": "Kenji",
-          "gender": "male",
-          "syllables": 2,
-          "meaning": "Intelligent second son",
-          "origin": "Japanese"
-        },
-        {
-          "name": "Riku",
-          "gender": "male",
-          "syllables": 2,
-          "meaning": "Land",
+          "meaning": "悠斗",
           "origin": "Japanese"
         },
         {
           "name": "Sota",
           "gender": "male",
           "syllables": 2,
-          "meaning": "Suddenly thick",
+          "meaning": "蒼太",
           "origin": "Japanese"
         },
         {
-          "name": "Takumi",
+          "name": "Ren",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "蓮",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Minato",
           "gender": "male",
           "syllables": 3,
-          "meaning": "Artisan",
+          "meaning": "湊",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Riku",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "陸",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Hiroto",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "大翔",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Itsuki",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "樹",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Ryusei",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "流星",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Taiga",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "大河",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kaito",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "海翔",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shun",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "駿",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Sho",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "翔",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kento",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "健人",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yuma",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "悠真",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Keita",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "慶太",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Ryota",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "涼太",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Naoki",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "直樹",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Takuya",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "拓也",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kazuya",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "和也",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shohei",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "翔平",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Masato",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "雅人",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shinji",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "慎二",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Isamu",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "勇",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kenji",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "健二",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Ichiro",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "一郎",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Jiro",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "二郎",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Saburo",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "三郎",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Rintaro",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "倫太郎",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Hikaru",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "光",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Akihiko",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "明彦",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Daigo",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "大悟",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Souta",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "颯太",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Ryunosuke",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "龍之介",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Takashi",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "隆",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Makoto",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "誠",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tadashi",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "正",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Hayato",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "隼人",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Haruki",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "春樹",
           "origin": "Japanese"
         },
         {
           "name": "Yuki",
           "gender": "male",
           "syllables": 2,
-          "meaning": "Snow",
+          "meaning": "悠生",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kenta",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "健太",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Koki",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "康輝",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kota",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "康太",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Ryo",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "亮",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Ryosuke",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "涼介",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Sora",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "空",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Hinata",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "日向",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Subaru",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "昴",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kazuma",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "一真",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kazuto",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "和人",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kenshin",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "謙信",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Keisuke",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "圭介",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kei",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "圭",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kentaro",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "健太郎",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kosei",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "航生",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kosuke",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "浩介",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kotaro",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "虎太郎",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kyohei",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "恭平",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Ryohei",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "涼平",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Ryoji",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "良二",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Ryoga",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "涼雅",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Ryoma",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "龍馬",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Satoshi",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "聡",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Seiji",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "誠司",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Seiya",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "星也",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shigeru",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "茂",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shingo",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "慎吾",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shin",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "真",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shinya",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "真也",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shiro",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "四郎",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shoma",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "翔真",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shotaro",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "正太郎",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shoya",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "翔也",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shunpei",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "俊平",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shusuke",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "修介",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Sosuke",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "宗介",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Taichi",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "太一",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Taiki",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "大輝",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Taishi",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "大志",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Taito",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "太斗",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Takuto",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "拓人",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tamotsu",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "保",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tatsuya",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "達也",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tetsuya",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "哲也",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tetsuo",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "哲夫",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tomohiro",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "友弘",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tomoki",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "友樹",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tomoya",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "友也",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Toru",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "徹",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Toshiaki",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "俊明",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Toshiki",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "俊樹",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tsukasa",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "司",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tsutomu",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "努",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Wataru",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "渉",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yasuhiro",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "靖弘",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yasuo",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "康夫",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yoshihiro",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "義弘",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yoshiki",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "佳樹",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yoshio",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "義雄",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yoshiyuki",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "義行",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yuichi",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "雄一",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yuichiro",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "雄一郎",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yuji",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "裕二",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yukio",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "幸雄",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yusaku",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "裕作",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yusuke",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "祐介",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yuya",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "悠也",
           "origin": "Japanese"
         },
         {
           "name": "Aiko",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Beloved child",
+          "meaning": "愛子",
           "origin": "Japanese"
         },
         {
-          "name": "Hana",
-          "gender": "female",
-          "syllables": 2,
-          "meaning": "Flower",
-          "origin": "Japanese"
-        },
-        {
-          "name": "Hinata",
+          "name": "Akari",
           "gender": "female",
           "syllables": 3,
-          "meaning": "Sunny place",
+          "meaning": "明里",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Airi",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "愛莉",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Aya",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "彩",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Ayaka",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "彩花",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Ayane",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "彩音",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Chie",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "智恵",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Chika",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "千佳",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Emi",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "恵美",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Haruka",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "遥",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Hikari",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "光",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Hina",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "陽菜",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Honoka",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "穂香",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Ichika",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "一花",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Izumi",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "泉",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Junko",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "淳子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kana",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "佳奈",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kanako",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "香奈子",
           "origin": "Japanese"
         },
         {
           "name": "Kaori",
           "gender": "female",
+          "syllables": 2,
+          "meaning": "香織",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kasumi",
+          "gender": "female",
           "syllables": 3,
-          "meaning": "Fragrance",
+          "meaning": "霞",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Keiko",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "恵子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kiyomi",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "清美",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kumiko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "久美子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Kyoko",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "恭子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Madoka",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "円",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Mai",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "舞",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Maiko",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "舞子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Maki",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "真希",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Mami",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "真美",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Manami",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "愛美",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Mariko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "真理子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Marina",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "真里奈",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Mayu",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "真優",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Mayumi",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "真弓",
           "origin": "Japanese"
         },
         {
           "name": "Mei",
           "gender": "female",
           "syllables": 1,
-          "meaning": "Bud",
+          "meaning": "芽依",
           "origin": "Japanese"
         },
         {
-          "name": "Sakura",
+          "name": "Megumi",
           "gender": "female",
           "syllables": 3,
-          "meaning": "Cherry blossom",
+          "meaning": "恵",
           "origin": "Japanese"
         },
         {
-          "name": "Yui",
+          "name": "Miho",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Tie, bind",
+          "meaning": "美穂",
           "origin": "Japanese"
         },
         {
-          "name": "Yuki",
+          "name": "Mika",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Snow",
+          "meaning": "美香",
           "origin": "Japanese"
         },
         {
-          "name": "Rina",
+          "name": "Miki",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Jasmine",
+          "meaning": "美紀",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Miku",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "未来",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Minako",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "美奈子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Minami",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "南",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Mio",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "美緒",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Misaki",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "美咲",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Misato",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "美里",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Mitsuki",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "美月",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Miyako",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "都",
           "origin": "Japanese"
         },
         {
           "name": "Miyu",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Beautiful gentle",
+          "meaning": "美優",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Miyuki",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "美雪",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Momoka",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "桃花",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Momoko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "桃子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Nanami",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "七海",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Naoko",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "直子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Natsuki",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "夏希",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Natsumi",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "夏美",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Noa",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "乃愛",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Nozomi",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "望",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Noriko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "典子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Rei",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "玲",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Reika",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "麗華",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Reina",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "怜奈",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Reiko",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "礼子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Rie",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "理恵",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Rika",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "理香",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Riko",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "莉子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Rina",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "里奈",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Rin",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "凛",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Risa",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "梨紗",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Rio",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "莉緒",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Rion",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "莉音",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Saori",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "沙織",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Sachiko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "幸子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Sae",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "冴",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Saki",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "咲",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Sakiko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "咲子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Sakura",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "桜",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Sana",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "沙奈",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Sanae",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "早苗",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Satomi",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "聡美",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Satoko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "聡子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Sayaka",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "彩香",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Sayuri",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "小百合",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Seina",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "星奈",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Shiori",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "栞",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Sumire",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "菫",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Suzuka",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "涼香",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Takako",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "貴子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tamaki",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "環",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tamiko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "民子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tomoka",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "朋花",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Tomoko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "智子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Umeko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "梅子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Wakana",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "和奏",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yoko",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "陽子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yoshiko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "良子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yua",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "優愛",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yuika",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "結花",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yuina",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "結菜",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yui",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "結衣",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yuka",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "由香",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yukari",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "由香里",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yukiko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "由紀子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yukina",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "雪菜",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yumi",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "由美",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yumiko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "由美子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yuna",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "優奈",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yuri",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "百合",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yuriko",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "百合子",
+          "origin": "Japanese"
+        },
+        {
+          "name": "Yuzuki",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "柚希",
           "origin": "Japanese"
         }
       ]
