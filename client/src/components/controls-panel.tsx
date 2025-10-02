@@ -51,10 +51,9 @@ export function ControlsPanel({
   };
   
   const genderButtons = [
-    { value: 'any', label: 'Any' },
-    { value: 'male', label: 'Male' },
-    { value: 'female', label: 'Female' },
-    { value: 'unisex', label: 'Unisex' },
+    { value: 'male', label: '👦 Boy', emoji: '👦' },
+    { value: 'female', label: '👧 Girl', emoji: '👧' },
+    { value: 'any', label: '👶 Any', emoji: '👶' },
   ];
   
   const alphabet = Array.from('ABCDEFGHIJKLMNOPQRSTUVWXYZ');
@@ -91,6 +90,25 @@ export function ControlsPanel({
             </Select>
           </div>
 
+          {/* Gender Selection - Prominent */}
+          <div className="mb-6">
+            <Label className="block text-sm font-medium mb-2">Gender</Label>
+            <div className="grid grid-cols-3 gap-2">
+              {genderButtons.map(button => (
+                <Button
+                  key={button.value}
+                  variant={selectedGender === button.value ? "default" : "outline"}
+                  size="default"
+                  onClick={() => handleGenderChange(button.value)}
+                  className="text-sm font-medium"
+                  data-testid={`button-gender-${button.value}`}
+                >
+                  {button.label}
+                </Button>
+              ))}
+            </div>
+          </div>
+
           {/* Advanced Filters */}
           <Collapsible open={isAdvancedOpen} onOpenChange={setIsAdvancedOpen}>
             <CollapsibleTrigger 
@@ -105,25 +123,6 @@ export function ControlsPanel({
             </CollapsibleTrigger>
 
             <CollapsibleContent className="mt-4 space-y-4">
-              {/* Gender Filter */}
-              <div>
-                <Label className="block text-sm font-medium mb-2">Gender</Label>
-                <div className="grid grid-cols-2 gap-2">
-                  {genderButtons.map(button => (
-                    <Button
-                      key={button.value}
-                      variant={selectedGender === button.value ? "default" : "outline"}
-                      size="sm"
-                      onClick={() => handleGenderChange(button.value)}
-                      className="text-xs"
-                      data-testid={`button-gender-${button.value}`}
-                    >
-                      {button.label}
-                    </Button>
-                  ))}
-                </div>
-              </div>
-
               {/* Starting Letter */}
               <div>
                 <Label htmlFor="startingLetter" className="block text-sm font-medium mb-2">
