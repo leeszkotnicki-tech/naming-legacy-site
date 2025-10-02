@@ -39,8 +39,25 @@ export default function Privacy() {
 
           <section>
             <h2 className="text-2xl font-semibold text-foreground mb-4">Advertising</h2>
+            <p className="mb-4">
+              This website uses Google AdSense to display advertisements. Google, as a third-party vendor, uses cookies to serve ads on this site.
+            </p>
+            <p className="mb-4">
+              Google's use of advertising cookies enables it and its partners to serve ads based on your visit to this site and/or other sites on the Internet. Google AdSense may collect information such as:
+            </p>
+            <ul className="list-disc pl-6 mb-4 space-y-2">
+              <li>Your IP address</li>
+              <li>Browser type and version</li>
+              <li>Device information</li>
+              <li>Pages visited on our site</li>
+              <li>Time and date of visits</li>
+              <li>Referring website addresses</li>
+            </ul>
+            <p className="mb-4">
+              <strong>Your Choices:</strong> You may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Google Ads Settings</a>. Alternatively, you can opt out of a third-party vendor's use of cookies by visiting the <a href="https://optout.aboutads.info/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Network Advertising Initiative opt-out page</a>.
+            </p>
             <p>
-              This website uses Google AdSense to display advertisements. Google AdSense may use cookies and similar technologies to collect information about your browsing activity for advertising purposes. Please see <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Google's Advertising Policy</a> for more information about how Google uses data.
+              For more information about Google's advertising practices, please visit <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Google's Advertising Policy</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Google Privacy Policy</a>.
             </p>
           </section>
 
