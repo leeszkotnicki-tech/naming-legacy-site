@@ -1,0 +1,127 @@
+I own the domain randomnamechaos.com and want to build a lightweight, responsive web app that generates random names across multiple categories. Please create all necessary frontend and backend code so the project runs smoothly in Replit. The application must be self-contained—no external APIs or third-party databases—so all name lists and logic live in local arrays or JSON files.
+
+Core Features
+
+Homepage / Main Interface
+
+Clean, modern layout with a prominent title: Random Name Chaos.
+
+A short description of what the tool does.
+
+Controls:
+
+Dropdown to choose a category (fantasy, sci-fi, pets, surnames, etc.).
+
+Optional filters: gender (male/female/unisex), starting letter, number of syllables.
+
+Slider or input for how many names to generate (1–50).
+
+A Generate button.
+
+Results area:
+
+Each name on its own line.
+
+A copy to clipboard button next to each name.
+
+Handle invalid combinations gracefully (e.g., if no name matches filters).
+
+Name Categories
+
+Include diverse categories with editable name banks:
+
+Baby names (male, female, unisex)
+
+Fantasy (elves, dwarves, dragons, etc.)
+
+Sci-fi / space names
+
+Superhero/villain names
+
+Pet names
+
+Mythological names
+
+Modern username/gamer tags
+
+Surnames
+
+Optional extras (pirate names, steampunk, comedy)
+
+Store each category in separate JSON files so it’s easy to expand later.
+
+Name Generation Logic
+
+Randomly select the requested number of names from chosen category.
+
+Respect filters (gender, length, starting letter).
+
+“Any category” mode picks across all lists.
+
+Always ensure capitalization is correct.
+
+Frontend Design
+
+Semantic HTML + CSS for responsive design (mobile and desktop).
+
+Attractive, accessible layout with ARIA attributes.
+
+Use easy-to-read fonts and subtle animations (fade-in for new results).
+
+Include placeholders in the layout for future ads or premium upsells.
+
+Add a dark/light mode toggle.
+
+Extra Features
+
+Download results as TXT or CSV file.
+
+Save “favorites” locally in browser storage.
+
+Share button that copies all results with a short tagline about the site.
+
+Technical & Quality Requirements
+
+Performance
+
+The app should load in under 2 seconds.
+
+Keep dependencies minimal; avoid bloated frameworks unless essential.
+
+Code Organization
+
+Clear file structure (frontend, backend, JSON data).
+
+Names stored in JSON files per category.
+
+All code well-commented to explain key functions.
+
+Documentation
+
+Generate a README with:
+
+How to run locally in Replit.
+
+How to add new name categories (step-by-step).
+
+Where to edit name lists.
+
+SEO & Accessibility
+
+Include meta tags for title, description, and keywords.
+
+Ensure accessibility (keyboard navigation, screen reader compatibility, color contrast).
+
+Testing
+
+Include basic unit tests or validation to ensure the generator always outputs at least one result.
+
+Sanity checks for JSON (no empty categories).
+
+Deliverable
+
+Provide complete project code that runs directly in Replit.
+
+Ensure modular design so categories can be expanded without touching core logic.
+
+Include README and inline comments for future maintainers.
