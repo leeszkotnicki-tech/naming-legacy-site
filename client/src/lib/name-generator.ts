@@ -136,10 +136,15 @@ export function generateNames(filters: GenerationFilters): GeneratedName[] {
 // Function to get available categories
 export function getAvailableCategories() {
   return [
-    { value: 'any', label: '🎲 Any Category', emoji: '🎲' },
-    { value: 'baby-male', label: '👶 Baby Names (Male)', emoji: '👶' },
-    { value: 'baby-female', label: '👧 Baby Names (Female)', emoji: '👧' },
-    { value: 'baby-unisex', label: '🧸 Baby Names (Unisex)', emoji: '🧸' },
+    { value: 'any', label: '🌍 All Cultures', emoji: '🌍' },
+    { value: 'baby-indian', label: '🇮🇳 Indian Names', emoji: '🇮🇳' },
+    { value: 'baby-chinese', label: '🇨🇳 Chinese Names', emoji: '🇨🇳' },
+    { value: 'baby-japanese', label: '🇯🇵 Japanese Names', emoji: '🇯🇵' },
+    { value: 'baby-arabic', label: '🇸🇦 Arabic Names', emoji: '🇸🇦' },
+    { value: 'baby-african', label: '🌍 African Names', emoji: '🌍' },
+    { value: 'baby-irish', label: '🇮🇪 Irish Names', emoji: '🇮🇪' },
+    { value: 'baby-biblical', label: '✝️ Biblical Names', emoji: '✝️' },
+    { value: 'baby-english', label: '🇬🇧 English Names', emoji: '🇬🇧' },
   ];
 }
 

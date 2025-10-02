@@ -26,6 +26,11 @@ export interface GeneratedName extends NameEntry {
 }
 
 export type CategoryKey = 
-  | 'baby-male'
-  | 'baby-female' 
-  | 'baby-unisex';
+  | 'baby-indian'
+  | 'baby-chinese' 
+  | 'baby-japanese'
+  | 'baby-arabic'
+  | 'baby-african'
+  | 'baby-irish'
+  | 'baby-biblical'
+  | 'baby-english';
