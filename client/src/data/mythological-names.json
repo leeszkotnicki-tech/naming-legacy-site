@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "category": "mythological",
+      "names": [
+        {"name": "Athena", "gender": "female", "syllables": 3, "meaning": "Goddess of wisdom", "origin": "Greek"},
+        {"name": "Apollo", "gender": "male", "syllables": 3, "meaning": "God of music and light", "origin": "Greek"},
+        {"name": "Artemis", "gender": "female", "syllables": 3, "meaning": "Goddess of the hunt", "origin": "Greek"},
+        {"name": "Zeus", "gender": "male", "syllables": 1, "meaning": "King of gods", "origin": "Greek"},
+        {"name": "Hera", "gender": "female", "syllables": 2, "meaning": "Queen of gods", "origin": "Greek"},
+        {"name": "Poseidon", "gender": "male", "syllables": 3, "meaning": "God of the sea", "origin": "Greek"},
+        {"name": "Demeter", "gender": "female", "syllables": 3, "meaning": "Goddess of harvest", "origin": "Greek"},
+        {"name": "Hades", "gender": "male", "syllables": 2, "meaning": "God of the underworld", "origin": "Greek"},
+        {"name": "Aphrodite", "gender": "female", "syllables": 4, "meaning": "Goddess of love", "origin": "Greek"},
+        {"name": "Ares", "gender": "male", "syllables": 2, "meaning": "God of war", "origin": "Greek"},
+        {"name": "Thor", "gender": "male", "syllables": 1, "meaning": "God of thunder", "origin": "Norse"},
+        {"name": "Odin", "gender": "male", "syllables": 2, "meaning": "All-father", "origin": "Norse"},
+        {"name": "Freya", "gender": "female", "syllables": 2, "meaning": "Goddess of love", "origin": "Norse"},
+        {"name": "Loki", "gender": "male", "syllables": 2, "meaning": "Trickster god", "origin": "Norse"},
+        {"name": "Balder", "gender": "male", "syllables": 2, "meaning": "God of light", "origin": "Norse"},
+        {"name": "Frigg", "gender": "female", "syllables": 1, "meaning": "Queen of gods", "origin": "Norse"},
+        {"name": "Ra", "gender": "male", "syllables": 1, "meaning": "Sun god", "origin": "Egyptian"},
+        {"name": "Isis", "gender": "female", "syllables": 2, "meaning": "Goddess of magic", "origin": "Egyptian"},
+        {"name": "Anubis", "gender": "male", "syllables": 3, "meaning": "God of death", "origin": "Egyptian"},
+        {"name": "Bastet", "gender": "female", "syllables": 2, "meaning": "Cat goddess", "origin": "Egyptian"}
+      ]
+    }
+  ]
+}

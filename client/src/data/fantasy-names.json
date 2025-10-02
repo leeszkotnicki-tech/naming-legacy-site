@@ -1,0 +1,82 @@
+{
+  "categories": [
+    {
+      "category": "fantasy",
+      "subcategory": "elf",
+      "names": [
+        {"name": "Aelindra", "gender": "female", "syllables": 3, "meaning": "Noble tree"},
+        {"name": "Aerdeth", "gender": "male", "syllables": 2, "meaning": "Sky walker"},
+        {"name": "Alaric", "gender": "male", "syllables": 3, "meaning": "Ruler of all"},
+        {"name": "Celestine", "gender": "female", "syllables": 3, "meaning": "Heavenly"},
+        {"name": "Elerion", "gender": "male", "syllables": 4, "meaning": "Star lord"},
+        {"name": "Elaria", "gender": "female", "syllables": 4, "meaning": "Golden light"},
+        {"name": "Faelan", "gender": "male", "syllables": 2, "meaning": "Wolf"},
+        {"name": "Galadriel", "gender": "female", "syllables": 3, "meaning": "Tree maiden"},
+        {"name": "Haldir", "gender": "male", "syllables": 2, "meaning": "Hidden hero"},
+        {"name": "Isilwen", "gender": "female", "syllables": 3, "meaning": "Moon maiden"},
+        {"name": "Legolas", "gender": "male", "syllables": 3, "meaning": "Greenleaf"},
+        {"name": "Luthien", "gender": "female", "syllables": 3, "meaning": "Daughter of flowers"},
+        {"name": "Mithrellas", "gender": "female", "syllables": 3, "meaning": "Gray maiden"},
+        {"name": "Nimrodel", "gender": "female", "syllables": 3, "meaning": "Lady of the white grotto"},
+        {"name": "Oropher", "gender": "male", "syllables": 3, "meaning": "Tall beech"},
+        {"name": "Thranduil", "gender": "male", "syllables": 2, "meaning": "Vigorous spring"},
+        {"name": "Arwen", "gender": "female", "syllables": 2, "meaning": "Noble maiden"},
+        {"name": "Elrond", "gender": "male", "syllables": 2, "meaning": "Star dome"},
+        {"name": "Tauriel", "gender": "female", "syllables": 3, "meaning": "Forest daughter"},
+        {"name": "Lindir", "gender": "male", "syllables": 2, "meaning": "Singer"}
+      ]
+    },
+    {
+      "category": "fantasy",
+      "subcategory": "dwarf",
+      "names": [
+        {"name": "Balin", "gender": "male", "syllables": 2, "meaning": "Knight"},
+        {"name": "Bombur", "gender": "male", "syllables": 2, "meaning": "Bulky"},
+        {"name": "Dain", "gender": "male", "syllables": 1, "meaning": "Dead"},
+        {"name": "Dwalin", "gender": "male", "syllables": 2, "meaning": "Delaying"},
+        {"name": "Fili", "gender": "male", "syllables": 2, "meaning": "File"},
+        {"name": "Gloin", "gender": "male", "syllables": 2, "meaning": "Glowing"},
+        {"name": "Gimli", "gender": "male", "syllables": 2, "meaning": "Fire"},
+        {"name": "Kili", "gender": "male", "syllables": 2, "meaning": "Thorn"},
+        {"name": "Nori", "gender": "male", "syllables": 2, "meaning": "Fire"},
+        {"name": "Ori", "gender": "male", "syllables": 2, "meaning": "Fury"},
+        {"name": "Thorin", "gender": "male", "syllables": 2, "meaning": "Bold"},
+        {"name": "Thrain", "gender": "male", "syllables": 1, "meaning": "Stubborn"},
+        {"name": "Bofur", "gender": "male", "syllables": 2, "meaning": "Mattock"},
+        {"name": "Bifur", "gender": "male", "syllables": 2, "meaning": "Beaver"},
+        {"name": "Dori", "gender": "male", "syllables": 2, "meaning": "Gift"},
+        {"name": "Oin", "gender": "male", "syllables": 1, "meaning": "Alone"},
+        {"name": "Groin", "gender": "male", "syllables": 1, "meaning": "Pine"},
+        {"name": "Nain", "gender": "male", "syllables": 1, "meaning": "Death"},
+        {"name": "Thror", "gender": "male", "syllables": 1, "meaning": "Secret"},
+        {"name": "Fundin", "gender": "male", "syllables": 2, "meaning": "Found"}
+      ]
+    },
+    {
+      "category": "fantasy",
+      "subcategory": "dragon",
+      "names": [
+        {"name": "Alduin", "gender": "male", "syllables": 3, "meaning": "Destroyer"},
+        {"name": "Bahamut", "gender": "male", "syllables": 3, "meaning": "Vast whale"},
+        {"name": "Drakkara", "gender": "female", "syllables": 3, "meaning": "Dark flame"},
+        {"name": "Fafnir", "gender": "male", "syllables": 2, "meaning": "Encircler"},
+        {"name": "Glaurung", "gender": "male", "syllables": 2, "meaning": "Golden fire"},
+        {"name": "Icingdeath", "gender": "unisex", "syllables": 3, "meaning": "Frozen doom"},
+        {"name": "Klauth", "gender": "male", "syllables": 1, "meaning": "Old gnawbone"},
+        {"name": "Malygos", "gender": "male", "syllables": 3, "meaning": "Spell-weaver"},
+        {"name": "Nidhogg", "gender": "male", "syllables": 2, "meaning": "Malice striker"},
+        {"name": "Onyxia", "gender": "female", "syllables": 4, "meaning": "Black claw"},
+        {"name": "Pyraxis", "gender": "male", "syllables": 3, "meaning": "Fire lord"},
+        {"name": "Quetzal", "gender": "unisex", "syllables": 2, "meaning": "Feathered serpent"},
+        {"name": "Ryujin", "gender": "male", "syllables": 2, "meaning": "Dragon god"},
+        {"name": "Smaug", "gender": "male", "syllables": 1, "meaning": "Penetrating"},
+        {"name": "Tiamat", "gender": "female", "syllables": 3, "meaning": "Chaos"},
+        {"name": "Vermithrax", "gender": "male", "syllables": 3, "meaning": "Worm of fire"},
+        {"name": "Wyrmbane", "gender": "unisex", "syllables": 2, "meaning": "Dragon slayer"},
+        {"name": "Xanathar", "gender": "male", "syllables": 3, "meaning": "Eye tyrant"},
+        {"name": "Ydreth", "gender": "female", "syllables": 2, "meaning": "Ice breath"},
+        {"name": "Zephyros", "gender": "male", "syllables": 3, "meaning": "West wind"}
+      ]
+    }
+  ]
+}

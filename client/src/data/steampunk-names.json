@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "category": "steampunk",
+      "names": [
+        {"name": "Cogsworth", "syllables": 2, "meaning": "Gear worker"},
+        {"name": "Steamheart", "syllables": 2, "meaning": "Vapor core"},
+        {"name": "Brassgear", "syllables": 2, "meaning": "Metal mechanism"},
+        {"name": "Copperwind", "syllables": 3, "meaning": "Metal breeze"},
+        {"name": "Clockwork", "syllables": 2, "meaning": "Time mechanism"},
+        {"name": "Steamwright", "syllables": 2, "meaning": "Vapor craftsman"},
+        {"name": "Gearsmith", "syllables": 2, "meaning": "Mechanism maker"},
+        {"name": "Ironwright", "syllables": 3, "meaning": "Metal worker"},
+        {"name": "Brasswind", "syllables": 2, "meaning": "Metal air"},
+        {"name": "Steamforge", "syllables": 2, "meaning": "Vapor workshop"},
+        {"name": "Cogwheel", "syllables": 2, "meaning": "Gear wheel"},
+        {"name": "Pipewright", "syllables": 2, "meaning": "Tube maker"},
+        {"name": "Boilerhouse", "syllables": 3, "meaning": "Steam chamber"},
+        {"name": "Springlock", "syllables": 2, "meaning": "Coil fastener"},
+        {"name": "Valveheart", "syllables": 3, "meaning": "Control core"},
+        {"name": "Pistonarm", "syllables": 3, "meaning": "Engine limb"},
+        {"name": "Flywheeler", "syllables": 3, "meaning": "Momentum keeper"},
+        {"name": "Gaugemaster", "syllables": 3, "meaning": "Meter controller"},
+        {"name": "Riveter", "syllables": 3, "meaning": "Metal joiner"},
+        {"name": "Turbinewind", "syllables": 3, "meaning": "Spinning air"}
+      ]
+    }
+  ]
+}

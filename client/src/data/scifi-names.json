@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "category": "scifi",
+      "names": [
+        {"name": "Zephyr", "gender": "unisex", "syllables": 2, "meaning": "Space wanderer"},
+        {"name": "Nova", "gender": "female", "syllables": 2, "meaning": "New star"},
+        {"name": "Orion", "gender": "male", "syllables": 3, "meaning": "Hunter constellation"},
+        {"name": "Vega", "gender": "female", "syllables": 2, "meaning": "Falling eagle"},
+        {"name": "Cosmos", "gender": "male", "syllables": 2, "meaning": "Universe"},
+        {"name": "Lyra", "gender": "female", "syllables": 2, "meaning": "Lyre constellation"},
+        {"name": "Phoenix", "gender": "unisex", "syllables": 2, "meaning": "Rising from ashes"},
+        {"name": "Nebula", "gender": "female", "syllables": 3, "meaning": "Star cloud"},
+        {"name": "Quasar", "gender": "male", "syllables": 2, "meaning": "Quasi-stellar object"},
+        {"name": "Stardust", "gender": "female", "syllables": 2, "meaning": "Cosmic particles"},
+        {"name": "Axiom", "gender": "male", "syllables": 3, "meaning": "Fundamental truth"},
+        {"name": "Vector", "gender": "male", "syllables": 2, "meaning": "Direction"},
+        {"name": "Zenith", "gender": "unisex", "syllables": 2, "meaning": "Highest point"},
+        {"name": "Ion", "gender": "male", "syllables": 2, "meaning": "Charged particle"},
+        {"name": "Parallax", "gender": "female", "syllables": 3, "meaning": "Apparent displacement"},
+        {"name": "Helix", "gender": "unisex", "syllables": 2, "meaning": "Spiral form"},
+        {"name": "Matrix", "gender": "female", "syllables": 2, "meaning": "Mathematical array"},
+        {"name": "Cipher", "gender": "male", "syllables": 2, "meaning": "Code"},
+        {"name": "Echo", "gender": "female", "syllables": 2, "meaning": "Reflected sound"},
+        {"name": "Flux", "gender": "male", "syllables": 1, "meaning": "Continuous change"}
+      ]
+    }
+  ]
+}

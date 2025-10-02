@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "category": "surnames",
+      "names": [
+        {"name": "Anderson", "syllables": 3, "meaning": "Son of Andrew", "origin": "Scandinavian"},
+        {"name": "Brown", "syllables": 1, "meaning": "Brown-haired", "origin": "English"},
+        {"name": "Davis", "syllables": 2, "meaning": "Son of David", "origin": "Welsh"},
+        {"name": "Garcia", "syllables": 3, "meaning": "Bear", "origin": "Spanish"},
+        {"name": "Johnson", "syllables": 2, "meaning": "Son of John", "origin": "English"},
+        {"name": "Jones", "syllables": 1, "meaning": "Son of John", "origin": "Welsh"},
+        {"name": "Miller", "syllables": 2, "meaning": "Grain grinder", "origin": "English"},
+        {"name": "Rodriguez", "syllables": 3, "meaning": "Son of Rodrigo", "origin": "Spanish"},
+        {"name": "Smith", "syllables": 1, "meaning": "Metal worker", "origin": "English"},
+        {"name": "Taylor", "syllables": 2, "meaning": "Tailor", "origin": "English"},
+        {"name": "Thompson", "syllables": 2, "meaning": "Son of Thomas", "origin": "English"},
+        {"name": "White", "syllables": 1, "meaning": "Fair-haired", "origin": "English"},
+        {"name": "Williams", "syllables": 2, "meaning": "Son of William", "origin": "English"},
+        {"name": "Wilson", "syllables": 2, "meaning": "Son of Will", "origin": "English"},
+        {"name": "Martin", "syllables": 2, "meaning": "Warlike", "origin": "Latin"},
+        {"name": "Jackson", "syllables": 2, "meaning": "Son of Jack", "origin": "English"},
+        {"name": "Harris", "syllables": 2, "meaning": "Son of Harry", "origin": "English"},
+        {"name": "Clark", "syllables": 1, "meaning": "Clerk", "origin": "English"},
+        {"name": "Lewis", "syllables": 2, "meaning": "Famous warrior", "origin": "Germanic"},
+        {"name": "Walker", "syllables": 2, "meaning": "Cloth walker", "origin": "English"}
+      ]
+    }
+  ]
+}

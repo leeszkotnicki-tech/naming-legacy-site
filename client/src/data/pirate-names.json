@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "category": "pirate",
+      "names": [
+        {"name": "Captain Blackbeard", "syllables": 4, "meaning": "Dark facial hair leader"},
+        {"name": "Redbeard Rogers", "syllables": 4, "meaning": "Red-haired sailor"},
+        {"name": "Mad Jack Rackham", "syllables": 4, "meaning": "Crazy Jack"},
+        {"name": "Calico Anne", "syllables": 4, "meaning": "Colorful woman"},
+        {"name": "Bartholomew Roberts", "syllables": 5, "meaning": "Black Bart"},
+        {"name": "Henry Morgan", "syllables": 4, "meaning": "Sea-born ruler"},
+        {"name": "William Kidd", "syllables": 3, "meaning": "Young goat"},
+        {"name": "Anne Bonny", "syllables": 3, "meaning": "Pretty Anne"},
+        {"name": "Mary Read", "syllables": 3, "meaning": "Bitter counsel"},
+        {"name": "Edward Teach", "syllables": 3, "meaning": "Guardian teacher"},
+        {"name": "Stede Bonnet", "syllables": 3, "meaning": "Gentleman pirate"},
+        {"name": "Black Sam Bellamy", "syllables": 4, "meaning": "Dark Samuel"},
+        {"name": "Charles Vane", "syllables": 2, "meaning": "Free man"},
+        {"name": "Benjamin Hornigold", "syllables": 5, "meaning": "Horn gold"},
+        {"name": "Jack Sparrow", "syllables": 3, "meaning": "Small bird"},
+        {"name": "Long John Silver", "syllables": 4, "meaning": "Tall silver man"},
+        {"name": "Davy Jones", "syllables": 3, "meaning": "Sea devil"},
+        {"name": "Blue Beard", "syllables": 2, "meaning": "Azure facial hair"},
+        {"name": "Iron Hook", "syllables": 3, "meaning": "Metal hand"},
+        {"name": "Storm Eye", "syllables": 2, "meaning": "Hurricane center"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "category": "username",
+      "names": [
+        {"name": "ShadowHunter", "syllables": 4, "meaning": "Dark tracker"},
+        {"name": "CyberKnight", "syllables": 3, "meaning": "Digital warrior"},
+        {"name": "NeonGhost", "syllables": 3, "meaning": "Glowing spirit"},
+        {"name": "PixelMaster", "syllables": 4, "meaning": "Digital expert"},
+        {"name": "CodeWarrior", "syllables": 4, "meaning": "Programming fighter"},
+        {"name": "GameSlayer", "syllables": 3, "meaning": "Victory seeker"},
+        {"name": "TechNinja", "syllables": 3, "meaning": "Technology stealth"},
+        {"name": "ByteBeast", "syllables": 2, "meaning": "Data monster"},
+        {"name": "QuantumRage", "syllables": 3, "meaning": "Physics anger"},
+        {"name": "VirtualVoid", "syllables": 4, "meaning": "Digital emptiness"},
+        {"name": "ElectroEdge", "syllables": 4, "meaning": "Electric advantage"},
+        {"name": "DataDragon", "syllables": 4, "meaning": "Information beast"},
+        {"name": "CryptoCore", "syllables": 3, "meaning": "Encrypted center"},
+        {"name": "NeoMatrix", "syllables": 4, "meaning": "New reality"},
+        {"name": "LaserLord", "syllables": 3, "meaning": "Light ruler"},
+        {"name": "PulsePhoenix", "syllables": 3, "meaning": "Rhythmic rebirth"},
+        {"name": "WaveRider", "syllables": 3, "meaning": "Frequency surfer"},
+        {"name": "FluxFighter", "syllables": 3, "meaning": "Change warrior"},
+        {"name": "ZeroGravity", "syllables": 5, "meaning": "Weightless state"},
+        {"name": "InfiniteLoop", "syllables": 4, "meaning": "Endless cycle"}
+      ]
+    }
+  ]
+}
