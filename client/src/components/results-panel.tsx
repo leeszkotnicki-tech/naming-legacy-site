@@ -140,9 +140,16 @@ export function ResultsPanel({ results, isLoading, error, onClearFilters, favori
             <span className="text-xs font-mono text-muted-foreground w-8">
               #{index + 1}
             </span>
-            <span className="font-medium text-lg" data-testid={`text-name-${index}`}>
-              {name.name}
-            </span>
+            <div className="flex flex-col">
+              <span className="font-medium text-lg" data-testid={`text-name-${index}`}>
+                {name.name}
+              </span>
+              {name.meaning && /[\u4E00-\u9FFF]/.test(name.meaning) && (
+                <span className="text-sm text-muted-foreground">
+                  {name.meaning}
+                </span>
+              )}
+            </div>
           </div>
           <div className="flex items-center gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
             <Button
