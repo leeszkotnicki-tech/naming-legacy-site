@@ -21,25 +21,25 @@ export default function FAQ() {
 
         <h1 className="text-4xl font-bold mb-4">Frequently Asked Questions</h1>
         <p className="text-muted-foreground mb-12">
-          Find answers to common questions about Random Name Chaos
+          Find answers to common questions about Naming Legacy
         </p>
         
         <Accordion type="single" collapsible className="space-y-4">
           <AccordionItem value="item-1" className="border rounded-lg px-6">
             <AccordionTrigger className="text-left" data-testid="faq-what-is">
-              What is Random Name Chaos?
+              What is Naming Legacy?
             </AccordionTrigger>
             <AccordionContent className="text-muted-foreground">
-              Random Name Chaos is a free, privacy-first name generator that helps you create unique names across multiple categories including baby names, fantasy characters, sci-fi personas, pets, superheroes, mythological figures, and more. All generation happens in your browser with no data sent to servers.
+              Naming Legacy is a free, privacy-first baby name generator that helps you discover authentic names from 8 rich cultural traditions including Indian, Chinese, Japanese, Arabic, African, Irish, Biblical, and English/American heritage. All generation happens in your browser with no data sent to servers.
             </AccordionContent>
           </AccordionItem>
 
           <AccordionItem value="item-2" className="border rounded-lg px-6">
             <AccordionTrigger className="text-left" data-testid="faq-categories">
-              What categories are available?
+              What cultural traditions are available?
             </AccordionTrigger>
             <AccordionContent className="text-muted-foreground">
-              We offer 11+ categories: Baby Names, Fantasy, Sci-Fi/Space, Pets, Superheroes, Mythological, Usernames, Surnames, Pirates, Steampunk, and Comedy. Each category contains carefully curated names with meanings and origins.
+              We offer 8 cultural traditions: Indian (1,143 names), Chinese (400 names with Hanzi characters), Japanese (216 names with Kanji characters), Arabic (400 names), African (374 names), Irish, Biblical, and English/American names. Each name includes meanings and cultural origins.
             </AccordionContent>
           </AccordionItem>
 
@@ -48,7 +48,7 @@ export default function FAQ() {
               How do the filters work?
             </AccordionTrigger>
             <AccordionContent className="text-muted-foreground">
-              You can filter names by gender (male, female, neutral), starting letter, syllable count (1-5), and quantity (1-50 names). Combine multiple filters to find exactly what you need. The "Clear Filters" button resets everything to defaults.
+              You can filter names by cultural tradition, gender (boy, girl, any), starting letter, syllable count (1-5), and quantity (1-50 names). Combine multiple filters to find exactly what you need. The "Clear Filters" button resets everything to defaults.
             </AccordionContent>
           </AccordionItem>
 
@@ -75,7 +75,7 @@ export default function FAQ() {
               Is my data private?
             </AccordionTrigger>
             <AccordionContent className="text-muted-foreground">
-              Absolutely! Random Name Chaos runs entirely in your browser. We don't collect, store, or transmit any personal data. Your favorites and preferences are saved only in your browser's local storage and never leave your device.
+              Absolutely! Naming Legacy runs entirely in your browser. We don't collect, store, or transmit any personal data. Your favorites and preferences are saved only in your browser's local storage and never leave your device.
             </AccordionContent>
           </AccordionItem>
 
@@ -111,7 +111,7 @@ export default function FAQ() {
               Is it mobile-friendly?
             </AccordionTrigger>
             <AccordionContent className="text-muted-foreground">
-              Absolutely! Random Name Chaos is fully responsive and works great on phones, tablets, and desktops. All features including filters, favorites, and exports work seamlessly on mobile devices.
+              Absolutely! Naming Legacy is fully responsive and works great on phones, tablets, and desktops. All features including filters, favorites, and exports work seamlessly on mobile devices.
             </AccordionContent>
           </AccordionItem>
         </Accordion>

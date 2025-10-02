@@ -18,14 +18,14 @@ export default function Home() {
     {
       icon: Zap,
       title: "Lightning Fast",
-      description: "Generate hundreds of names in seconds with our optimized algorithm.",
+      description: "Generate hundreds of baby names in seconds with our optimized algorithm.",
       color: "text-primary",
       bgColor: "bg-primary/10",
     },
     {
       icon: Settings,
       title: "Advanced Filters",
-      description: "Fine-tune results with gender, syllables, and starting letter filters.",
+      description: "Filter by culture, gender, syllables, and starting letter to find your perfect name.",
       color: "text-secondary",
       bgColor: "bg-secondary/10",
     },
@@ -39,7 +39,7 @@ export default function Home() {
     {
       icon: Download,
       title: "Easy Export",
-      description: "Download your names as TXT or CSV files for use anywhere.",
+      description: "Download your favorite names as TXT or CSV files for use anywhere.",
       color: "text-accent-foreground",
       bgColor: "bg-accent",
     },
@@ -52,8 +52,8 @@ export default function Home() {
     },
     {
       icon: Lightbulb,
-      title: "Multiple Categories",
-      description: "From fantasy to sci-fi, pets to superheroes - we've got you covered.",
+      title: "Cultural Diversity",
+      description: "Explore 2,600+ authentic names from 8 global cultural traditions.",
       color: "text-secondary",
       bgColor: "bg-secondary/10",
     },
@@ -83,9 +83,9 @@ export default function Home() {
               </div>
               <div>
                 <h1 className="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-                  Random Name Chaos
+                  Naming Legacy
                 </h1>
-                <p className="text-xs text-muted-foreground hidden sm:block">Generate unique names instantly</p>
+                <p className="text-xs text-muted-foreground hidden sm:block">Discover global baby names</p>
               </div>
             </div>
 
@@ -114,14 +114,14 @@ export default function Home() {
           </div>
           
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4 bg-gradient-to-r from-primary via-secondary to-primary bg-clip-text text-transparent">
-            Generate Random Names
+            Discover Baby Names
             <br className="hidden sm:block" />
-            <span className="text-foreground">in Seconds</span>
+            <span className="text-foreground">From Around the World</span>
           </h2>
           
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
-            Create unique names for characters, pets, babies, usernames, and more. 
-            With advanced filters and multiple categories, find the perfect name every time.
+            Explore authentic baby names from 8 rich cultural traditions including Indian, Chinese, Japanese, Arabic, African, Irish, Biblical, and English/American heritage. 
+            Find the perfect name with meanings, origins, and cultural significance.
           </p>
 
           {/* Category Quick Stats */}
@@ -160,7 +160,7 @@ export default function Home() {
 
         {/* Features Section */}
         <section className="mt-16 mb-12">
-          <h2 className="text-3xl font-bold text-center mb-12">Why Choose Random Name Chaos?</h2>
+          <h2 className="text-3xl font-bold text-center mb-12">Why Choose Naming Legacy?</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {features.map((feature, index) => (
               <Card key={index} className="hover:shadow-lg transition-shadow">
@@ -178,9 +178,9 @@ export default function Home() {
 
         {/* Categories Overview */}
         <section id="categories" className="mt-16 mb-12">
-          <h2 className="text-3xl font-bold text-center mb-4">Explore Our Categories</h2>
+          <h2 className="text-3xl font-bold text-center mb-4">Explore Cultural Traditions</h2>
           <p className="text-center text-muted-foreground max-w-2xl mx-auto mb-12">
-            From mythological heroes to futuristic warriors, find the perfect name for any character, project, or pet.
+            From ancient traditions to modern favorites, discover baby names from diverse cultures around the world.
           </p>
           
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -205,7 +205,7 @@ export default function Home() {
             <div>
               <h4 className="font-semibold mb-4">About</h4>
               <p className="text-sm text-muted-foreground">
-                Random Name Chaos helps you generate unique names for any purpose - from fantasy characters to real-world applications.
+                Naming Legacy helps you discover authentic baby names from rich cultural traditions around the world.
               </p>
             </div>
 
@@ -317,7 +317,7 @@ export default function Home() {
 
           <div className="border-t border-border mt-8 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
             <p className="text-sm text-muted-foreground">
-              © 2024 Random Name Chaos. All rights reserved.
+              © 2024 Naming Legacy. All rights reserved.
             </p>
             <div className="flex items-center gap-2 text-sm text-muted-foreground">
               <span>Made with</span>

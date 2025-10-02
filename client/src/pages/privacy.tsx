@@ -19,7 +19,7 @@ export default function Privacy() {
           <section>
             <h2 className="text-2xl font-semibold text-foreground mb-4">Your Privacy Matters</h2>
             <p>
-              Random Name Chaos is committed to protecting your privacy. This application is designed with privacy at its core.
+              Naming Legacy is committed to protecting your privacy. This application is designed with privacy at its core.
             </p>
           </section>
 

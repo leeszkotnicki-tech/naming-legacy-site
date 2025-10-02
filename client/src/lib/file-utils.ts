@@ -66,5 +66,5 @@ export async function copyToClipboard(text: string): Promise<boolean> {
 // Function to create shareable text
 export function createShareText(names: GeneratedName[]): string {
   const nameList = names.map(name => `• ${name.name}`).join('\n');
-  return `Check out these awesome names I generated:\n\n${nameList}\n\nGenerated with Random Name Chaos - randomnamechaos.com`;
+  return `Check out these awesome baby names I discovered:\n\n${nameList}\n\nDiscovered with Naming Legacy - randomnamechaos.com`;
 }

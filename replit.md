@@ -1,8 +1,8 @@
-# Random Name Chaos
+# Naming Legacy
 
 ## Overview
 
-Random Name Chaos is a privacy-first, client-side random name generator web application that generates names across multiple categories (baby names, fantasy characters, sci-fi names, pets, superheroes, mythological figures, and more). The application runs entirely in the browser with no backend dependencies, storing all user data locally via localStorage. Built with React, TypeScript, and Vite, it features a modern UI using shadcn/ui components and Tailwind CSS.
+Naming Legacy is a privacy-first, client-side baby name generator web application that helps users discover authentic names from 8 rich cultural traditions (Indian, Chinese, Japanese, Arabic, African, Irish, Biblical, and English/American heritage). The application runs entirely in the browser with no backend dependencies, storing all user data locally via localStorage. Built with React, TypeScript, and Vite, it features a modern UI using shadcn/ui components and Tailwind CSS with 2,600+ curated baby names.
 
 ## User Preferences
 

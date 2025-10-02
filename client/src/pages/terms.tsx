@@ -19,14 +19,14 @@ export default function Terms() {
           <section>
             <h2 className="text-2xl font-semibold text-foreground mb-4">Acceptance of Terms</h2>
             <p>
-              By accessing and using Random Name Chaos, you agree to be bound by these terms of service. If you do not agree with any part of these terms, please do not use our service.
+              By accessing and using Naming Legacy, you agree to be bound by these terms of service. If you do not agree with any part of these terms, please do not use our service.
             </p>
           </section>
 
           <section>
             <h2 className="text-2xl font-semibold text-foreground mb-4">Use of Service</h2>
             <p>
-              Random Name Chaos is a free name generation tool for personal and commercial use. You may use the generated names for any legal purpose including characters, products, pets, usernames, and creative projects.
+              Naming Legacy is a free baby name discovery tool for personal use. You may use the discovered names for any legal purpose including naming your baby, creative projects, or research.
             </p>
           </section>
 
@@ -40,7 +40,7 @@ export default function Terms() {
           <section>
             <h2 className="text-2xl font-semibold text-foreground mb-4">Intellectual Property</h2>
             <p>
-              Generated names are not copyrighted by us. You are free to use them as you wish. However, the website design, code, and name database remain the property of Random Name Chaos.
+              Names discovered through our service are not copyrighted by us. You are free to use them as you wish. However, the website design, code, and name database remain the property of Naming Legacy.
             </p>
           </section>
 
@@ -54,7 +54,7 @@ export default function Terms() {
           <section>
             <h2 className="text-2xl font-semibold text-foreground mb-4">Limitation of Liability</h2>
             <p>
-              Random Name Chaos is provided free of charge and without warranties. We are not liable for any damages arising from the use of generated names or the service itself.
+              Naming Legacy is provided free of charge and without warranties. We are not liable for any damages arising from the use of discovered names or the service itself.
             </p>
           </section>
 
