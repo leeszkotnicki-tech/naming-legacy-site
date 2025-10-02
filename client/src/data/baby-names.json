@@ -15142,143 +15142,2621 @@
       "subcategory": "african",
       "names": [
         {
-          "name": "Amari",
+          "name": "Kwame",
           "gender": "male",
-          "syllables": 3,
-          "meaning": "Strength",
-          "origin": "African"
-        },
-        {
-          "name": "Jabari",
-          "gender": "male",
-          "syllables": 3,
-          "meaning": "Brave",
-          "origin": "African"
-        },
-        {
-          "name": "Kamau",
-          "gender": "male",
-          "syllables": 2,
-          "meaning": "Quiet warrior",
-          "origin": "African"
-        },
-        {
-          "name": "Kazi",
-          "gender": "male",
-          "syllables": 2,
-          "meaning": "Work",
+          "syllables": 1,
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
           "name": "Kofi",
           "gender": "male",
           "syllables": 2,
-          "meaning": "Born on Friday",
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
-          "name": "Kwame",
+          "name": "Kojo",
           "gender": "male",
           "syllables": 2,
-          "meaning": "Born on Saturday",
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
-          "name": "Makena",
+          "name": "Kwabena",
           "gender": "male",
           "syllables": 3,
-          "meaning": "Happy one",
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Yaw",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kwesi",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kwaku",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kwadwo",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Afriyie",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ade",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Oba",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Olu",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Femi",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Segun",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ayodele",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Oluwaseun",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Babatunde",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Oladipo",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Adebayo",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chike",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chima",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ifeanyi",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Uche",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Emeka",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Obinna",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nnamdi",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Obiora",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chukwuemeka",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Idris",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Abubakar",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Amadou",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Moussa",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ibrahim",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ismaila",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Alioune",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Sekou",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ousmane",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Babacar",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Cheikh",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Issa",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Boubacar",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Hamidou",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Khalifa",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mamadou",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Fallou",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Serigne",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Demba",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Gibril",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Juma",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
           "name": "Omari",
           "gender": "male",
           "syllables": 3,
-          "meaning": "God the highest",
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
-          "name": "Tafari",
+          "name": "Bakari",
           "gender": "male",
           "syllables": 3,
-          "meaning": "He who inspires awe",
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
-          "name": "Zuri",
+          "name": "Baraka",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Abdulrahman",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Jabari",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Zuberi",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Hamisi",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mtumwa",
           "gender": "male",
           "syllables": 2,
-          "meaning": "Beautiful",
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
-          "name": "Aaliyah",
+          "name": "Maalik",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Tesfaye",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Abebe",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Haile",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kebede",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Tsegaye",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mekonnen",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kidane",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Yohannes",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Dawit",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Getachew",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Habte",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Meles",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Alemayehu",
+          "gender": "male",
+          "syllables": 5,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mesfin",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Tekle",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Fitsum",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Zewdu",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Eshetu",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Abdullahi",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Farah",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Hassan",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nur",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ahmednur",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Abshir",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Isse",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Warsame",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mohamud",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Roble",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Liban",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Faysal",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Jibril",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Abdirizak",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Osman",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Sharmarke",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Yasin",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Sipho",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Bongani",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Sibusiso",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Thabo",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mandela",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Luthando",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Xolani",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nhlanhla",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Themba",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mandla",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kagiso",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Tshepo",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Lesego",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Tumi",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Neo",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Vuyo",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Siyabonga",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Gugu",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mfundo",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ayanda",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nkosi",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Lwazi",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Phumlani",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Khaya",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Sanele",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Andile",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Bhekizizwe",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Zwelakhe",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Anwar",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Karim",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ahmed",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mustafa",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Youssef",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Amine",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Reda",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nabil",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Samir",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Hicham",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Omar",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Walid",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Lotfi",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Said",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Tahar",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Hakim",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Aziz",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mounir",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Abdelkader",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Rachid",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Slimane",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Idriss",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Rami",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Yassine",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Zahir",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Tewfik",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kwamina",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kweku",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kojo Mensah",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Yaw Boateng",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kwesi Appiah",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Adekunle",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Adedayo",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Adeola",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Adewale",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Adeyemi",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Oluwatobi",
+          "gender": "male",
+          "syllables": 5,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Oluwafemi",
+          "gender": "male",
+          "syllables": 5,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Olumide",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Olujimi",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chibuzo",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chidiebere",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chinedu",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chisom",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chijioke",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chukwudi",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chinonso",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Usman",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Yahaya",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Shehu",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Sanusi",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kabir",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Gambo",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Umaru",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kamau",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mwangi",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Otieno",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Okello",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Obote",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Jelani",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Sekouba",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Solomon",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Belay",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Fekadu",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ayalew",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Birhanu",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Tilahun",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Hussein",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ismail",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Abukar",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mohamed",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Yusuf",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nuradin",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Lindokuhle",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Siphesihle",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Thulani",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mpho",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Pule",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Karabo",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Katlego",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Sibusiso Junior",
+          "gender": "male",
+          "syllables": 6,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nkanyiso",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Sifiso",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Majid",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Abdelrahim",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mustapha",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Othman",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Abdelaziz",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Cherif",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mehdi",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Noureddine",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Tarik",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Imad",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Bilal",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Fouad",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Amina",
           "gender": "female",
           "syllables": 3,
-          "meaning": "Exalted",
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Zainab",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Fatou",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Fatoumata",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mariam",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mariama",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ngozi",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
           "name": "Amara",
           "gender": "female",
           "syllables": 3,
-          "meaning": "Grace",
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
-          "name": "Asha",
+          "name": "Ify",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Yetunde",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Life",
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
-          "name": "Imani",
+          "name": "Sade",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Abiola",
           "gender": "female",
           "syllables": 3,
-          "meaning": "Faith",
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Folake",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Adebisi",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Omotola",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Simisola",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Temitope",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Funke",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Adanna",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Olufunmilayo",
+          "gender": "female",
+          "syllables": 6,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ajoke",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Oyinkan",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ezinne",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chinwe",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ifeoma",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Onyeka",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Adaeze",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chidinma",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Oluchi",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nkechi",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ayo",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Morounkeji",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ronke",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nia",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Makena",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Achieng",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Atieno",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Eshe",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ayana",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kidist",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Meron",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Liya",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Genet",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Hirut",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Senait",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Hana",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Selam",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Yordanos",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Samrawit",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Tsion",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Winta",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Saba",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Rahwa",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Fozia",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Halima",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ayaan",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ifrah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nasra",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Amal",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Maryan",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Lindiwe",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Thandiwe",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nomsa",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Zola",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Naledi",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Palesa",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kgomotso",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Boitumelo",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Refilwe",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kganya",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mmabatho",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Lebogang",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Tshepiso",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Boniswa",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nosipho",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ayanda",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nombuso",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nonhlanhla",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Zandile",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Phumzile",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Gugulethu",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ntombenhle",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Thobeka",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Thembeka",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Khanyisile",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Sibongile",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Karima",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Samira",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Amel",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Noura",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Imane",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Yasmina",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Salma",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Souad",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Rania",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Loubna",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Hanane",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Aicha",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Naima",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Latifa",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
           "name": "Jamila",
           "gender": "female",
           "syllables": 3,
-          "meaning": "Beautiful",
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
-          "name": "Kamilah",
+          "name": "Malika",
           "gender": "female",
           "syllables": 3,
-          "meaning": "Perfect",
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
-          "name": "Nala",
+          "name": "Safia",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Successful",
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
-          "name": "Nia",
+          "name": "Hajar",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Purpose",
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
-          "name": "Sanaa",
+          "name": "Ilham",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Art",
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Amira",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nawal",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Farida",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nabila",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Zahra",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Khadija",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Modupe",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ireti",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Anuoluwapo",
+          "gender": "female",
+          "syllables": 5,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ariyike",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Omolara",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Oluwakemi",
+          "gender": "female",
+          "syllables": 5,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Titilayo",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chinaza",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chimamanda",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ogechi",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Amarachi",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Kosisochukwu",
+          "gender": "female",
+          "syllables": 5,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Onyekachi",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chisom",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Asha",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Subira",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Saida",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Tatu",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Neema",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
           "origin": "African"
         },
         {
           "name": "Zuri",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Beautiful",
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Bahati",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mekdes",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Eden",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Rahel",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Mulu",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Almaz",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Bezawit",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Rediet",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Hodan",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Faduma",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nasteha",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Shukri",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Hibo",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nokuthula",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nomvula",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nokwanda",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Zanele",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Sinethemba",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nokuphiwa",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Fatima",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Houda",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ghada",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Meriem",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Nisrine",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Ikram",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Chaima",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
+          "origin": "African"
+        },
+        {
+          "name": "Manal",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional African name",
           "origin": "African"
         }
       ]
