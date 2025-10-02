@@ -12336,143 +12336,2803 @@
       "subcategory": "arabic",
       "names": [
         {
-          "name": "Ahmed",
+          "name": "ʿAbdullāh",
           "gender": "male",
           "syllables": 2,
-          "meaning": "Most commendable",
+          "meaning": "Traditional Arabic name",
           "origin": "Arabic"
         },
         {
-          "name": "Ali",
+          "name": "ʿUmar",
           "gender": "male",
           "syllables": 2,
-          "meaning": "Exalted",
+          "meaning": "Traditional Arabic name",
           "origin": "Arabic"
         },
         {
-          "name": "Hassan",
-          "gender": "male",
-          "syllables": 2,
-          "meaning": "Handsome",
-          "origin": "Arabic"
-        },
-        {
-          "name": "Ibrahim",
-          "gender": "male",
-          "syllables": 3,
-          "meaning": "Father of nations",
-          "origin": "Arabic"
-        },
-        {
-          "name": "Khalid",
-          "gender": "male",
-          "syllables": 2,
-          "meaning": "Eternal",
-          "origin": "Arabic"
-        },
-        {
-          "name": "Malik",
-          "gender": "male",
-          "syllables": 2,
-          "meaning": "King",
-          "origin": "Arabic"
-        },
-        {
-          "name": "Omar",
-          "gender": "male",
-          "syllables": 2,
-          "meaning": "Flourishing",
-          "origin": "Arabic"
-        },
-        {
-          "name": "Tariq",
-          "gender": "male",
-          "syllables": 2,
-          "meaning": "Morning star",
-          "origin": "Arabic"
-        },
-        {
-          "name": "Yusuf",
-          "gender": "male",
-          "syllables": 2,
-          "meaning": "God increases",
-          "origin": "Arabic"
-        },
-        {
-          "name": "Zaid",
+          "name": "ʿUthmān",
           "gender": "male",
           "syllables": 1,
-          "meaning": "Growth",
+          "meaning": "Traditional Arabic name",
           "origin": "Arabic"
         },
         {
-          "name": "Aisha",
+          "name": "ʿAlī",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥasan",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥusayn",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ibrāhīm",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ismāʿīl",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Yūsuf",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Yaʿqūb",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Sulaymān",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Dāwūd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Muḥammad",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Aḥmad",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Tāriq",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Khālid",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣāliḥ",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Zayd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmir",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Bilāl",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Sālim",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nūḥ",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĪsā",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿImrān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Fayṣal",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀdil",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nāṣir",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥamza",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Maḥmūd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAzīz",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣafwān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Suhayl",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAbbās",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Badr",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ghālib",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Karīm",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Sāmī",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Jalīl",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṭalḥa",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Muʿādh",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿUrwa",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĪṣām",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Raḥīm",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀṣim",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Luʾayy",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿUbaydullāh",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀqil",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rashīd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Anas",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Hishām",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĪd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Yūnus",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Suhayb",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿUbayd",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿUthaymīn",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmirān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Marwān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAmr",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Qāsim",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmirī",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṭāhir",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀdnan",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀbid",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmiru",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀrif",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Saʿīd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Masʿūd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀṭif",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Bashīr",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Yāsir",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Mūsā",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmirz",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀkram",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀrifān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmirūn",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣādiq",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Amīn",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Sharīf",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmirū",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmin",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmirūl",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAbdullāh",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿUmar",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿUthmān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAlī",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥasan",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥusayn",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ibrāhīm",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ismāʿīl",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Yūsuf",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Yaʿqūb",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Sulaymān",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Dāwūd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Muḥammad",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Aḥmad",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Tāriq",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Khālid",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣāliḥ",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Zayd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmir",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Bilāl",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Sālim",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nūḥ",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĪsā",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿImrān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Fayṣal",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀdil",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nāṣir",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥamza",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Maḥmūd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAzīz",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣafwān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Suhayl",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAbbās",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Badr",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ghālib",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Karīm",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Sāmī",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Jalīl",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṭalḥa",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Muʿādh",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿUrwa",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĪṣām",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Raḥīm",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀṣim",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Luʾayy",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿUbaydullāh",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀqil",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rashīd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Anas",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Hishām",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĪd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Yūnus",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Suhayb",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿUbayd",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿUthaymīn",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmirān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Marwān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAmr",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Qāsim",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmirī",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṭāhir",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀdnan",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀbid",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmiru",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀrif",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Saʿīd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Masʿūd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀṭif",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Bashīr",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Yāsir",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Mūsā",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmirz",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀkram",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀrifān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmirūn",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣādiq",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Amīn",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Sharīf",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmirū",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmin",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmirūl",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAbdullāh",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿUmar",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿUthmān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAlī",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥasan",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥusayn",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ibrāhīm",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ismāʿīl",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Yūsuf",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Yaʿqūb",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Sulaymān",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Dāwūd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Muḥammad",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Aḥmad",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Tāriq",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Khālid",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣāliḥ",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Zayd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmir",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Bilāl",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Sālim",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nūḥ",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĪsā",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿImrān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Fayṣal",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀdil",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nāṣir",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥamza",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Maḥmūd",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAzīz",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣafwān",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Suhayl",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAbbās",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Badr",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ghālib",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Karīm",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Sāmī",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Jalīl",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Fāṭimah",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Living",
+          "meaning": "Traditional Arabic name",
           "origin": "Arabic"
         },
         {
-          "name": "Amira",
-          "gender": "female",
-          "syllables": 3,
-          "meaning": "Princess",
-          "origin": "Arabic"
-        },
-        {
-          "name": "Fatima",
-          "gender": "female",
-          "syllables": 3,
-          "meaning": "Captivating",
-          "origin": "Arabic"
-        },
-        {
-          "name": "Layla",
+          "name": "ʿĀʾishah",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Night",
+          "meaning": "Traditional Arabic name",
           "origin": "Arabic"
         },
         {
           "name": "Maryam",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Beloved",
+          "meaning": "Traditional Arabic name",
           "origin": "Arabic"
         },
         {
-          "name": "Noor",
+          "name": "Zaynab",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Khadījah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥafṣah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Asmāʾ",
           "gender": "female",
           "syllables": 1,
-          "meaning": "Light",
+          "meaning": "Traditional Arabic name",
           "origin": "Arabic"
         },
         {
-          "name": "Rania",
+          "name": "Laylā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Āmīnah",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nūr",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣafiyyah",
           "gender": "female",
           "syllables": 3,
-          "meaning": "Queenly",
+          "meaning": "Traditional Arabic name",
           "origin": "Arabic"
         },
         {
-          "name": "Salma",
+          "name": "Ruqayyah",
           "gender": "female",
-          "syllables": 2,
-          "meaning": "Safe",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
           "origin": "Arabic"
         },
         {
-          "name": "Yasmin",
+          "name": "ʿĀliyah",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Jasmine flower",
+          "meaning": "Traditional Arabic name",
           "origin": "Arabic"
         },
         {
-          "name": "Zahra",
+          "name": "Samīrah",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Brilliant",
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Jamīlah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥalīmah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rāniyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Salīmā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Munā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Farīdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ghadā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Lubnā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Hudā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Jannāh",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Najwā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣabīrah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rimā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rawdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀyāh",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥanān",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Thurayyā",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAzīzah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rashīdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nādirah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣādiqah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥusnā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nāsirah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀbidah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmnah",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀshiyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Fāṭimah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀʾishah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Maryam",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Zaynab",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Khadījah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥafṣah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Asmāʾ",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Laylā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Āmīnah",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nūr",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣafiyyah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ruqayyah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀliyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Samīrah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Jamīlah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥalīmah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rāniyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Salīmā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Munā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Farīdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ghadā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Lubnā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Hudā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Jannāh",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Najwā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣabīrah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rimā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rawdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀyāh",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥanān",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Thurayyā",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAzīzah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rashīdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nādirah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣādiqah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥusnā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nāsirah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀbidah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmnah",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀshiyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Fāṭimah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀʾishah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Maryam",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Zaynab",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Khadījah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥafṣah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Asmāʾ",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Laylā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Āmīnah",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nūr",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣafiyyah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ruqayyah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀliyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Samīrah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Jamīlah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥalīmah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rāniyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Salīmā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Munā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Farīdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ghadā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Lubnā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Hudā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Jannāh",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Najwā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣabīrah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rimā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rawdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀyāh",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥanān",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Thurayyā",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAzīzah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rashīdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nādirah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣādiqah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥusnā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nāsirah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀbidah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmnah",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀshiyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Fāṭimah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀʾishah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Maryam",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Zaynab",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Khadījah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥafṣah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Asmāʾ",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Laylā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Āmīnah",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nūr",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣafiyyah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ruqayyah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀliyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Samīrah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Jamīlah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥalīmah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rāniyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Salīmā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Munā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Farīdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ghadā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Lubnā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Hudā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Jannāh",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Najwā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣabīrah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rimā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rawdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀyāh",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥanān",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Thurayyā",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAzīzah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rashīdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nādirah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣādiqah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥusnā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nāsirah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀbidah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmnah",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀshiyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Fāṭimah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀʾishah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Maryam",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Zaynab",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Khadījah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥafṣah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Asmāʾ",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Laylā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Āmīnah",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nūr",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣafiyyah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ruqayyah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀliyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Samīrah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Jamīlah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥalīmah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rāniyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Salīmā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Munā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Farīdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ghadā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Lubnā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Hudā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Jannāh",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Najwā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣabīrah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rimā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rawdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀyāh",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥanān",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Thurayyā",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿAzīzah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Rashīdah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nādirah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ṣādiqah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Ḥusnā",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "Nāsirah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀbidah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀmnah",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Traditional Arabic name",
+          "origin": "Arabic"
+        },
+        {
+          "name": "ʿĀshiyah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Traditional Arabic name",
           "origin": "Arabic"
         }
       ]
