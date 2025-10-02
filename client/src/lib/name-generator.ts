@@ -2,30 +2,10 @@ import { NameCategory, NameEntry, GenerationFilters, GeneratedName, CategoryKey 
 
 // Import all name data
 import babyNamesData from '@/data/baby-names.json';
-import fantasyNamesData from '@/data/fantasy-names.json';
-import scifiNamesData from '@/data/scifi-names.json';
-import petNamesData from '@/data/pet-names.json';
-import superheroNamesData from '@/data/superhero-names.json';
-import mythologicalNamesData from '@/data/mythological-names.json';
-import usernameNamesData from '@/data/username-names.json';
-import surnameNamesData from '@/data/surname-names.json';
-import pirateNamesData from '@/data/pirate-names.json';
-import steampunkNamesData from '@/data/steampunk-names.json';
-import comedyNamesData from '@/data/comedy-names.json';
 
 // Combine all name data
 const allNameData: { [key: string]: NameCategory[] } = {
   baby: babyNamesData.categories,
-  fantasy: fantasyNamesData.categories,
-  scifi: scifiNamesData.categories,
-  pets: petNamesData.categories,
-  superhero: superheroNamesData.categories,
-  mythological: mythologicalNamesData.categories,
-  username: usernameNamesData.categories,
-  surnames: surnameNamesData.categories,
-  pirate: pirateNamesData.categories,
-  steampunk: steampunkNamesData.categories,
-  comedy: comedyNamesData.categories,
 };
 
 // Function to get names by category
@@ -160,19 +140,6 @@ export function getAvailableCategories() {
     { value: 'baby-male', label: '👶 Baby Names (Male)', emoji: '👶' },
     { value: 'baby-female', label: '👧 Baby Names (Female)', emoji: '👧' },
     { value: 'baby-unisex', label: '🧸 Baby Names (Unisex)', emoji: '🧸' },
-    { value: 'fantasy-elf', label: '🧝 Fantasy (Elf)', emoji: '🧝' },
-    { value: 'fantasy-dwarf', label: '⚒️ Fantasy (Dwarf)', emoji: '⚒️' },
-    { value: 'fantasy-dragon', label: '🐉 Fantasy (Dragon)', emoji: '🐉' },
-    { value: 'scifi', label: '🚀 Sci-Fi / Space', emoji: '🚀' },
-    { value: 'superhero', label: '🦸 Superhero', emoji: '🦸' },
-    { value: 'villain', label: '🦹 Villain', emoji: '🦹' },
-    { value: 'pets', label: '🐾 Pet Names', emoji: '🐾' },
-    { value: 'mythological', label: '⚡ Mythological', emoji: '⚡' },
-    { value: 'username', label: '🎮 Username / Gamer Tag', emoji: '🎮' },
-    { value: 'surnames', label: '📛 Surnames', emoji: '📛' },
-    { value: 'pirate', label: '🏴‍☠️ Pirate Names', emoji: '🏴‍☠️' },
-    { value: 'steampunk', label: '⚙️ Steampunk', emoji: '⚙️' },
-    { value: 'comedy', label: '😂 Comedy / Funny', emoji: '😂' },
   ];
 }
 

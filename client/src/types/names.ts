@@ -28,17 +28,4 @@ export interface GeneratedName extends NameEntry {
 export type CategoryKey = 
   | 'baby-male'
   | 'baby-female' 
-  | 'baby-unisex'
-  | 'fantasy-elf'
-  | 'fantasy-dwarf'
-  | 'fantasy-dragon'
-  | 'scifi'
-  | 'superhero'
-  | 'villain'
-  | 'pets'
-  | 'mythological'
-  | 'username'
-  | 'surnames'
-  | 'pirate'
-  | 'steampunk'
-  | 'comedy';
+  | 'baby-unisex';
