@@ -4,11 +4,9 @@ import { Sun, Moon, MessageSquare, Zap, Settings, Shield, Download, Heart, Light
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { NameGenerator } from "@/components/name-generator";
-import { getNameStats } from "@/lib/name-generator";
 
 export default function Home() {
   const { theme, setTheme } = useTheme();
-  const stats = getNameStats();
 
   const toggleDarkMode = () => {
     setTheme(theme === "dark" ? "light" : "dark");
@@ -123,34 +121,6 @@ export default function Home() {
             Explore authentic baby names from 8 rich cultural traditions including Indian, Chinese, Japanese, Arabic, African, Irish, Biblical, and English/American heritage. 
             Find the perfect name with meanings, origins, and cultural significance.
           </p>
-
-          {/* Category Quick Stats */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-3xl mx-auto mb-8">
-            <Card>
-              <CardContent className="p-4 text-center">
-                <div className="text-2xl font-bold text-primary" data-testid="stat-categories">{stats.categories}+</div>
-                <div className="text-sm text-muted-foreground">Categories</div>
-              </CardContent>
-            </Card>
-            <Card>
-              <CardContent className="p-4 text-center">
-                <div className="text-2xl font-bold text-secondary" data-testid="stat-names">{stats.totalNames}+</div>
-                <div className="text-sm text-muted-foreground">Names</div>
-              </CardContent>
-            </Card>
-            <Card>
-              <CardContent className="p-4 text-center">
-                <div className="text-2xl font-bold text-success" data-testid="stat-free">100%</div>
-                <div className="text-sm text-muted-foreground">Free</div>
-              </CardContent>
-            </Card>
-            <Card>
-              <CardContent className="p-4 text-center">
-                <div className="text-2xl font-bold text-accent-foreground" data-testid="stat-possibilities">∞</div>
-                <div className="text-sm text-muted-foreground">Possibilities</div>
-              </CardContent>
-            </Card>
-          </div>
         </section>
 
         {/* Main Generator Interface */}
