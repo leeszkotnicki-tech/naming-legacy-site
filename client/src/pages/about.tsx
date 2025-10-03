@@ -2,10 +2,16 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowLeft, Heart, Globe, Shield, BookOpen, Users, Sparkles } from "lucide-react";
+import { SEO } from "@/components/seo";
 
 export default function About() {
   return (
     <div className="min-h-screen bg-background">
+      <SEO 
+        title="About Us - Naming Legacy | Cultural Baby Name Research"
+        description="Learn about Naming Legacy's mission to preserve global naming traditions. Discover how we curate 3,900+ authentic baby names from 8 cultural heritages."
+        canonical="https://randomnamechaos.com/about"
+      />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>
           <Link href="/">

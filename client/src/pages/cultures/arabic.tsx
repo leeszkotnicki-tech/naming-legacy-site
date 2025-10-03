@@ -2,10 +2,16 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowLeft } from "lucide-react";
+import { SEO } from "@/components/seo";
 
 export default function ArabicCulture() {
   return (
     <div className="min-h-screen bg-background">
+      <SEO 
+        title="400 Arabic Baby Names - Islamic Traditions & Meanings | Naming Legacy"
+        description="Discover 400 Arabic baby names with rich cultural significance. Learn about prophetic names, divine attributes, Islamic ceremonies, and customs."
+        canonical="https://randomnamechaos.com/cultures/arabic"
+      />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>
           <Link href="/">

@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { SEO } from "@/components/seo";
 
 export default function Blog() {
   const articles = [
@@ -49,6 +50,11 @@ export default function Blog() {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEO 
+        title="Blog & Guides - Naming Legacy | Baby Naming Resources"
+        description="Expert guides on choosing culturally significant baby names. Learn about naming traditions, customs from Indian, Japanese, Arabic cultures worldwide."
+        canonical="https://randomnamechaos.com/blog"
+      />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>
           <Link href="/">
