@@ -254,28 +254,6 @@ export default function Home() {
               </ul>
             </div>
 
-            {/* Connect */}
-            <div>
-              <h4 className="font-semibold mb-4">Connect</h4>
-              <div className="flex gap-3">
-                <Button
-                  variant="ghost"
-                  size="sm"
-                  className="w-10 h-10 p-0 bg-accent hover:bg-primary hover:text-primary-foreground"
-                  data-testid="link-twitter"
-                >
-                  <Twitter className="w-5 h-5" />
-                </Button>
-                <Button
-                  variant="ghost"
-                  size="sm"
-                  className="w-10 h-10 p-0 bg-accent hover:bg-primary hover:text-primary-foreground"
-                  data-testid="link-github"
-                >
-                  <Github className="w-5 h-5" />
-                </Button>
-              </div>
-            </div>
           </div>
 
           <div className="border-t border-border mt-8 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
