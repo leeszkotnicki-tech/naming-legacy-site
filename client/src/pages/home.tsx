@@ -57,21 +57,21 @@ export default function Home() {
     },
   ];
 
-  const categoryCards = [
-    { emoji: "🧝", title: "Fantasy Names", description: "Elves, dwarves, dragons, and magical creatures", gradient: "from-primary/10 to-primary/5", border: "border-primary/20" },
-    { emoji: "🚀", title: "Sci-Fi Names", description: "Space explorers, aliens, and futuristic characters", gradient: "from-secondary/10 to-secondary/5", border: "border-secondary/20" },
-    { emoji: "👶", title: "Baby Names", description: "Traditional and modern names for your little one", gradient: "from-success/10 to-success/5", border: "border-success/20" },
-    { emoji: "🐾", title: "Pet Names", description: "Perfect names for cats, dogs, and exotic pets", gradient: "from-accent to-accent/50", border: "border-border" },
-    { emoji: "⚡", title: "Mythological", description: "Names inspired by gods and ancient legends", gradient: "from-primary/10 to-primary/5", border: "border-primary/20" },
-    { emoji: "🦸", title: "Superhero/Villain", description: "Heroic and villainous character names", gradient: "from-secondary/10 to-secondary/5", border: "border-secondary/20" },
-    { emoji: "🎮", title: "Usernames", description: "Cool gamer tags and online identities", gradient: "from-success/10 to-success/5", border: "border-success/20" },
-    { emoji: "🏴‍☠️", title: "Special Collections", description: "Pirates, steampunk, comedy, and more", gradient: "from-accent to-accent/50", border: "border-border" },
+  const culturalTraditions = [
+    { emoji: "🇮🇳", title: "Indian Names", count: "1,143 names", description: "Rich heritage from India with deep spiritual meanings", gradient: "from-orange-500/10 to-orange-500/5", border: "border-orange-500/20" },
+    { emoji: "🇨🇳", title: "Chinese Names", count: "400 names", description: "Traditional names with Hanzi characters and meanings", gradient: "from-red-500/10 to-red-500/5", border: "border-red-500/20" },
+    { emoji: "🇯🇵", title: "Japanese Names", count: "216 names", description: "Elegant names with Kanji characters and cultural significance", gradient: "from-pink-500/10 to-pink-500/5", border: "border-pink-500/20" },
+    { emoji: "🇸🇦", title: "Arabic Names", count: "400 names", description: "Beautiful names from Arabic tradition and heritage", gradient: "from-green-500/10 to-green-500/5", border: "border-green-500/20" },
+    { emoji: "🌍", title: "African Names", count: "374 names", description: "Diverse names from across the African continent", gradient: "from-amber-500/10 to-amber-500/5", border: "border-amber-500/20" },
+    { emoji: "🇮🇪", title: "Irish Names", count: "20 names", description: "Celtic names with rich Irish history and folklore", gradient: "from-emerald-500/10 to-emerald-500/5", border: "border-emerald-500/20" },
+    { emoji: "✝️", title: "Biblical Names", count: "268 names", description: "Traditional names from biblical texts and scripture", gradient: "from-blue-500/10 to-blue-500/5", border: "border-blue-500/20" },
+    { emoji: "🇬🇧🇺🇸", title: "English/American", count: "1,103 names", description: "Classic and modern English and American names", gradient: "from-indigo-500/10 to-indigo-500/5", border: "border-indigo-500/20" },
   ];
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-gradient-to-b from-background via-background to-accent/5 text-foreground">
       {/* Header */}
-      <header className="sticky top-0 z-50 bg-card/80 backdrop-blur-lg border-b border-border">
+      <header className="sticky top-0 z-50 bg-card/95 backdrop-blur-lg border-b border-border shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             {/* Logo and Title */}
@@ -105,7 +105,7 @@ export default function Home() {
 
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {/* Hero Section */}
-        <section className="text-center mb-12 animate-fade-in">
+        <section className="text-center mb-16 animate-fade-in pt-8">
           <div className="inline-flex items-center gap-2 bg-accent/50 px-4 py-2 rounded-full mb-6">
             <div className="w-2 h-2 bg-success rounded-full animate-pulse"></div>
             <span className="text-sm font-medium text-accent-foreground">Free • No Sign-up Required</span>
@@ -119,16 +119,35 @@ export default function Home() {
             Explore authentic baby names from 8 rich cultural traditions including Indian, Chinese, Japanese, Arabic, African, Irish, Biblical, and English/American heritage. 
             Find the perfect name with meanings, origins, and cultural significance.
           </p>
+
+          {/* Trust Indicators */}
+          <div className="flex flex-wrap items-center justify-center gap-8 mt-8 mb-12">
+            <div className="text-center">
+              <div className="text-3xl font-bold text-primary">3,900+</div>
+              <div className="text-sm text-muted-foreground">Baby Names</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-secondary">8</div>
+              <div className="text-sm text-muted-foreground">Cultural Traditions</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl font-bold text-success">100%</div>
+              <div className="text-sm text-muted-foreground">Private & Free</div>
+            </div>
+          </div>
         </section>
 
         {/* Main Generator Interface */}
-        <section id="generator">
+        <section id="generator" className="mb-16">
           <NameGenerator />
         </section>
 
         {/* Features Section */}
-        <section className="mt-16 mb-12">
-          <h2 className="text-3xl font-bold text-center mb-12">Why Choose Naming Legacy?</h2>
+        <section className="mt-20 mb-16 py-12">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center mb-4">Why Choose Naming Legacy?</h2>
+          <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
+            A trusted resource for parents discovering the perfect name for their baby
+          </p>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {features.map((feature, index) => (
               <Card key={index} className="hover:shadow-lg transition-shadow">
@@ -145,19 +164,20 @@ export default function Home() {
         </section>
 
         {/* Categories Overview */}
-        <section id="categories" className="mt-16 mb-12">
-          <h2 className="text-3xl font-bold text-center mb-4">Explore Cultural Traditions</h2>
+        <section id="categories" className="mt-20 mb-16 py-12 bg-accent/5 rounded-3xl px-4 sm:px-6">
+          <h2 className="text-3xl sm:text-4xl font-bold text-center mb-4">Explore Cultural Traditions</h2>
           <p className="text-center text-muted-foreground max-w-2xl mx-auto mb-12">
             From ancient traditions to modern favorites, discover baby names from diverse cultures around the world.
           </p>
           
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {categoryCards.map((card, index) => (
-              <Card key={index} className={`bg-gradient-to-br ${card.gradient} border ${card.border} hover:shadow-lg transition-all hover:-translate-y-1 cursor-pointer`}>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {culturalTraditions.map((tradition, index) => (
+              <Card key={index} className={`bg-gradient-to-br ${tradition.gradient} border ${tradition.border} hover:shadow-lg transition-all hover:-translate-y-1`}>
                 <CardContent className="p-6">
-                  <div className="text-3xl mb-3">{card.emoji}</div>
-                  <h3 className="font-semibold mb-2">{card.title}</h3>
-                  <p className="text-sm text-muted-foreground">{card.description}</p>
+                  <div className="text-4xl mb-3">{tradition.emoji}</div>
+                  <h3 className="font-semibold mb-1">{tradition.title}</h3>
+                  <div className="text-xs font-medium text-primary mb-2">{tradition.count}</div>
+                  <p className="text-sm text-muted-foreground leading-relaxed">{tradition.description}</p>
                 </CardContent>
               </Card>
             ))}
