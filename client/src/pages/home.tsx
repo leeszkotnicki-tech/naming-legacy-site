@@ -58,8 +58,8 @@ export default function Home() {
   ];
 
   const culturalTraditions = [
-    { emoji: "🇮🇳", title: "Indian Names", count: "1,143 names", description: "Rich heritage from India with deep spiritual meanings", gradient: "from-orange-500/10 to-orange-500/5", border: "border-orange-500/20" },
-    { emoji: "🇨🇳", title: "Chinese Names", count: "400 names", description: "Traditional names with Hanzi characters and meanings", gradient: "from-red-500/10 to-red-500/5", border: "border-red-500/20" },
+    { emoji: "🇮🇳", title: "Indian Names", count: "1,143 names", description: "Rich heritage from India with deep spiritual significance", gradient: "from-orange-500/10 to-orange-500/5", border: "border-orange-500/20" },
+    { emoji: "🇨🇳", title: "Chinese Names", count: "400 names", description: "Traditional names with Hanzi characters", gradient: "from-red-500/10 to-red-500/5", border: "border-red-500/20" },
     { emoji: "🇯🇵", title: "Japanese Names", count: "216 names", description: "Elegant names with Kanji characters and cultural significance", gradient: "from-pink-500/10 to-pink-500/5", border: "border-pink-500/20" },
     { emoji: "🇸🇦", title: "Arabic Names", count: "400 names", description: "Beautiful names from Arabic tradition and heritage", gradient: "from-green-500/10 to-green-500/5", border: "border-green-500/20" },
     { emoji: "🌍", title: "African Names", count: "374 names", description: "Diverse names from across the African continent", gradient: "from-amber-500/10 to-amber-500/5", border: "border-amber-500/20" },
@@ -116,8 +116,7 @@ export default function Home() {
           </h1>
           
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
-            Explore authentic baby names from 8 rich cultural traditions including Indian, Chinese, Japanese, Arabic, African, Irish, Biblical, and English/American heritage. 
-            Find the perfect name with meanings, origins, and cultural significance.
+            Explore authentic baby names from 8 rich cultural traditions including Indian, Chinese, Japanese, Arabic, African, Irish, Biblical, and English/American heritage.
           </p>
 
           {/* Trust Indicators */}
@@ -240,13 +239,13 @@ export default function Home() {
                   <a 
                     href="#categories" 
                     className="text-muted-foreground hover:text-foreground transition-colors"
-                    data-testid="link-name-meanings"
+                    data-testid="link-cultural-traditions"
                     onClick={(e) => {
                       e.preventDefault();
                       document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' });
                     }}
                   >
-                    Name Meanings
+                    Cultural Traditions
                   </a>
                 </li>
                 <li>

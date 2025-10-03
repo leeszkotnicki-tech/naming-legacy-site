@@ -39,7 +39,7 @@ export default function FAQ() {
               What cultural traditions are available?
             </AccordionTrigger>
             <AccordionContent className="text-muted-foreground">
-              We offer 8 cultural traditions: Indian (1,143 names), Chinese (400 names with Hanzi characters), Japanese (216 names with Kanji characters), Arabic (400 names), African (374 names), Irish, Biblical, and English/American names. Each name includes meanings and cultural origins.
+              We offer 8 cultural traditions: Indian (1,143 names), Chinese (400 names with Hanzi characters), Japanese (216 names with Kanji characters), Arabic (400 names), African (374 names), Irish (20 names), Biblical (268 names), and English/American (1,103 names).
             </AccordionContent>
           </AccordionItem>
 
@@ -66,7 +66,7 @@ export default function FAQ() {
               Can I export the generated names?
             </AccordionTrigger>
             <AccordionContent className="text-muted-foreground">
-              Yes! You can download names as a TXT file (plain list) or CSV file (with metadata like gender, syllables, meaning, and origin). You can also copy individual names or share all names to clipboard with one click.
+              Yes! You can download names as a TXT file (plain list) or CSV file (with metadata like gender and syllables). You can also copy individual names or share all names to clipboard with one click.
             </AccordionContent>
           </AccordionItem>
 
