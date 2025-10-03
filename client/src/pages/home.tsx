@@ -51,7 +51,7 @@ export default function Home() {
     {
       icon: Lightbulb,
       title: "Cultural Diversity",
-      description: "Explore 2,600+ authentic names from 8 global cultural traditions.",
+      description: "Explore 3,900+ authentic names from 8 global cultural traditions.",
       color: "text-secondary",
       bgColor: "bg-secondary/10",
     },
@@ -80,9 +80,9 @@ export default function Home() {
                 <MessageSquare className="w-6 h-6 text-primary-foreground" />
               </div>
               <div>
-                <h1 className="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+                <div className="text-xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
                   Naming Legacy
-                </h1>
+                </div>
                 <p className="text-xs text-muted-foreground hidden sm:block">Discover global baby names</p>
               </div>
             </div>
@@ -111,11 +111,9 @@ export default function Home() {
             <span className="text-sm font-medium text-accent-foreground">Free • No Sign-up Required</span>
           </div>
           
-          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4 bg-gradient-to-r from-primary via-secondary to-primary bg-clip-text text-transparent">
-            Discover Baby Names
-            <br className="hidden sm:block" />
-            <span className="text-foreground">From Around the World</span>
-          </h2>
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4 bg-gradient-to-r from-primary via-secondary to-primary bg-clip-text text-transparent">
+            Discover Baby Names From Around the World
+          </h1>
           
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
             Explore authentic baby names from 8 rich cultural traditions including Indian, Chinese, Japanese, Arabic, African, Irish, Biblical, and English/American heritage. 
