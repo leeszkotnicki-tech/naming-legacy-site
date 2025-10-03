@@ -1,0 +1,104 @@
+import { Link } from "wouter";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { ArrowLeft, Calendar, Clock } from "lucide-react";
+
+export default function Blog() {
+  const articles = [
+    {
+      slug: "choosing-culturally-significant-baby-name",
+      title: "How to Choose a Culturally Significant Baby Name",
+      description: "A comprehensive guide to selecting a name that honors your heritage while resonating with modern sensibilities.",
+      date: "October 3, 2025",
+      readTime: "8 min read",
+      category: "Naming Guides",
+    },
+    {
+      slug: "indian-baby-names-spiritual-significance",
+      title: "Indian Baby Names: Understanding Spiritual Significance",
+      description: "Explore the deep spiritual roots of Indian names, from Sanskrit origins to regional variations across the subcontinent.",
+      date: "October 3, 2025",
+      readTime: "10 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
+      slug: "japanese-kanji-baby-names-guide",
+      title: "Japanese Baby Names: A Guide to Kanji Characters",
+      description: "Understanding the beautiful art of Japanese naming traditions and the significance of Kanji character combinations.",
+      date: "October 3, 2025",
+      readTime: "9 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
+      slug: "arabic-naming-traditions-customs",
+      title: "Arabic Naming Traditions and Customs Explained",
+      description: "Discover the rich history behind Arabic names, from classical traditions to modern naming practices.",
+      date: "October 3, 2025",
+      readTime: "7 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
+      slug: "multicultural-baby-naming-blended-families",
+      title: "Multicultural Baby Naming for Blended Families",
+      description: "Practical strategies for choosing names that honor multiple cultural backgrounds and family traditions.",
+      date: "October 3, 2025",
+      readTime: "6 min read",
+      category: "Naming Guides",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-background">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>
+          <Link href="/">
+            <ArrowLeft className="w-4 h-4 mr-2" />
+            Back to Home
+          </Link>
+        </Button>
+
+        <div className="mb-12">
+          <h1 className="text-4xl sm:text-5xl font-bold mb-4">Naming Legacy Blog</h1>
+          <p className="text-xl text-muted-foreground max-w-3xl">
+            Expert guides, cultural insights, and naming tips to help you find the perfect name for your baby
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {articles.map((article) => (
+            <Card key={article.slug} className="hover:shadow-lg transition-shadow" data-testid={`article-card-${article.slug}`}>
+              <CardContent className="p-6">
+                <div className="mb-3">
+                  <span className="text-xs font-semibold text-primary bg-primary/10 px-2 py-1 rounded">
+                    {article.category}
+                  </span>
+                </div>
+                <h2 className="text-xl font-bold mb-3 line-clamp-2">
+                  {article.title}
+                </h2>
+                <p className="text-muted-foreground mb-4 line-clamp-3 text-sm">
+                  {article.description}
+                </p>
+                <div className="flex items-center gap-4 text-xs text-muted-foreground mb-4">
+                  <div className="flex items-center gap-1">
+                    <Calendar className="w-3 h-3" />
+                    {article.date}
+                  </div>
+                  <div className="flex items-center gap-1">
+                    <Clock className="w-3 h-3" />
+                    {article.readTime}
+                  </div>
+                </div>
+                <Button variant="outline" size="sm" asChild data-testid={`button-read-${article.slug}`}>
+                  <Link href={`/blog/${article.slug}`}>
+                    Read Article
+                  </Link>
+                </Button>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
