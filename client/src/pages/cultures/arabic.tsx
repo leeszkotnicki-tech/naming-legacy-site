@@ -10,7 +10,7 @@ export default function ArabicCulture() {
       <SEO 
         title="400 Arabic Baby Names - Islamic Traditions & Meanings | Naming Legacy"
         description="Discover 400 Arabic baby names with rich cultural significance. Learn about prophetic names, divine attributes, Islamic ceremonies, and customs."
-        canonical="https://randomnamechaos.com/cultures/arabic"
+        canonical="https://naminglegacy.com/cultures/arabic"
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

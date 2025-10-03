@@ -9,7 +9,7 @@ export default function ArabicNamingTraditionsCustoms() {
       <SEO 
         title="Arabic Naming Traditions & Customs Explained | Naming Legacy"
         description="Discover rich history behind Arabic names. Learn about Islamic naming ceremonies, prophetic names, and traditional customs across the Middle East."
-        canonical="https://randomnamechaos.com/blog/arabic-naming-traditions-customs"
+        canonical="https://naminglegacy.com/blog/arabic-naming-traditions-customs"
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

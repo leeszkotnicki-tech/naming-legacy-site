@@ -10,7 +10,7 @@ export default function IrishCulture() {
       <SEO 
         title="20 Irish Baby Names - Celtic Heritage & Gaelic Traditions | Naming Legacy"
         description="Explore 20 authentic Irish baby names with deep Celtic roots. Learn Gaelic mythology, pronunciation guide, Irish saints, and traditional customs."
-        canonical="https://randomnamechaos.com/cultures/irish"
+        canonical="https://naminglegacy.com/cultures/irish"
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

@@ -10,7 +10,7 @@ export default function IndianCulture() {
       <SEO 
         title="1,143 Indian Baby Names - Sanskrit, Hindu & Regional Traditions | Naming Legacy"
         description="Explore 1,143 authentic Indian baby names with spiritual significance. Discover Sanskrit origins, Hindu mythology, and regional variations across India."
-        canonical="https://randomnamechaos.com/cultures/indian"
+        canonical="https://naminglegacy.com/cultures/indian"
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

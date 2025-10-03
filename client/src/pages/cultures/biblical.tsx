@@ -10,7 +10,7 @@ export default function BiblicalCulture() {
       <SEO 
         title="268 Biblical Baby Names from Scripture | Naming Legacy"
         description="Discover 268 biblical baby names from Old and New Testament. Learn about prophets, patriarchs, apostles, and spiritual significance of scriptural names."
-        canonical="https://randomnamechaos.com/cultures/biblical"
+        canonical="https://naminglegacy.com/cultures/biblical"
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

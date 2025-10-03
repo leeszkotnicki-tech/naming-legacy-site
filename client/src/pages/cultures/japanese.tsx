@@ -10,7 +10,7 @@ export default function JapaneseCulture() {
       <SEO 
         title="216 Japanese Baby Names with Kanji Characters | Naming Legacy"
         description="Explore 216 elegant Japanese names with beautiful Kanji. Discover seasonal associations, nature-inspired meanings, and traditional naming customs."
-        canonical="https://randomnamechaos.com/cultures/japanese"
+        canonical="https://naminglegacy.com/cultures/japanese"
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

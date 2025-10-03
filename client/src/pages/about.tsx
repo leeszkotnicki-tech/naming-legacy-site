@@ -10,7 +10,7 @@ export default function About() {
       <SEO 
         title="About Us - Naming Legacy | Cultural Baby Name Research"
         description="Learn about Naming Legacy's mission to preserve global naming traditions. Discover how we curate 3,900+ authentic baby names from 8 cultural heritages."
-        canonical="https://randomnamechaos.com/about"
+        canonical="https://naminglegacy.com/about"
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

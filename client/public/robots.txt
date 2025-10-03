@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://randomnamechaos.com/sitemap.xml
+Sitemap: https://naminglegacy.com/sitemap.xml

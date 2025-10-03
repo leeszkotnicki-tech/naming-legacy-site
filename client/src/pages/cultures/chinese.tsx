@@ -10,7 +10,7 @@ export default function ChineseCulture() {
       <SEO 
         title="400 Chinese Baby Names with Hanzi Characters & Meanings | Naming Legacy"
         description="Discover 400 traditional Chinese names with beautiful Hanzi characters. Learn about Five Elements philosophy, generational naming, and character meanings."
-        canonical="https://randomnamechaos.com/cultures/chinese"
+        canonical="https://naminglegacy.com/cultures/chinese"
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

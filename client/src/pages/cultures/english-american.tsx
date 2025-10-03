@@ -10,7 +10,7 @@ export default function EnglishAmericanCulture() {
       <SEO 
         title="1,103 English & American Baby Names - Classic to Modern | Naming Legacy"
         description="Explore 1,103 English and American baby names from Anglo-Saxon roots to modern innovations. Discover classic, vintage, and contemporary trends."
-        canonical="https://randomnamechaos.com/cultures/english-american"
+        canonical="https://naminglegacy.com/cultures/english-american"
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

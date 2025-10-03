@@ -14,7 +14,7 @@ export function SEO({
   description, 
   ogTitle, 
   ogDescription,
-  ogImage = "https://randomnamechaos.com/og-image.png",
+  ogImage = "https://naminglegacy.com/og-image.png",
   canonical 
 }: SEOProps) {
   useEffect(() => {

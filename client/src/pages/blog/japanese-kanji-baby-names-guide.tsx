@@ -9,7 +9,7 @@ export default function JapaneseKanjiBabyNamesGuide() {
       <SEO 
         title="Japanese Baby Names: Kanji Characters Guide | Naming Legacy"
         description="Learn the art of Japanese naming traditions. Discover how Kanji characters create meaningful names, pronunciation guide, and popular combinations."
-        canonical="https://randomnamechaos.com/blog/japanese-kanji-baby-names-guide"
+        canonical="https://naminglegacy.com/blog/japanese-kanji-baby-names-guide"
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

@@ -9,7 +9,7 @@ export default function IndianBabyNamesSpiritualSignificance() {
       <SEO 
         title="Indian Baby Names: Spiritual Significance & Sanskrit Origins | Naming Legacy"
         description="Explore spiritual roots of Indian baby names. Learn about Sanskrit origins, Hindu deities, regional variations, and sacred meanings of traditional names."
-        canonical="https://randomnamechaos.com/blog/indian-baby-names-spiritual-significance"
+        canonical="https://naminglegacy.com/blog/indian-baby-names-spiritual-significance"
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>
