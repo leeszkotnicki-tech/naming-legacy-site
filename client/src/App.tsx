@@ -8,12 +8,42 @@ import Home from "./pages/home";
 import Privacy from "./pages/privacy";
 import Terms from "./pages/terms";
 import FAQ from "./pages/faq";
+import About from "./pages/about";
+import Blog from "./pages/blog";
+import ChoosingCulturallySignificantBabyName from "./pages/blog/choosing-culturally-significant-baby-name";
+import IndianBabyNamesSpiritualSignificance from "./pages/blog/indian-baby-names-spiritual-significance";
+import JapaneseKanjiBabyNamesGuide from "./pages/blog/japanese-kanji-baby-names-guide";
+import ArabicNamingTraditionsCustoms from "./pages/blog/arabic-naming-traditions-customs";
+import MulticulturalBabyNamingBlendedFamilies from "./pages/blog/multicultural-baby-naming-blended-families";
+import IndianCulture from "./pages/cultures/indian";
+import ChineseCulture from "./pages/cultures/chinese";
+import JapaneseCulture from "./pages/cultures/japanese";
+import ArabicCulture from "./pages/cultures/arabic";
+import AfricanCulture from "./pages/cultures/african";
+import IrishCulture from "./pages/cultures/irish";
+import BiblicalCulture from "./pages/cultures/biblical";
+import EnglishAmericanCulture from "./pages/cultures/english-american";
 import NotFound from "./pages/not-found";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/about" component={About} />
+      <Route path="/blog" component={Blog} />
+      <Route path="/blog/choosing-culturally-significant-baby-name" component={ChoosingCulturallySignificantBabyName} />
+      <Route path="/blog/indian-baby-names-spiritual-significance" component={IndianBabyNamesSpiritualSignificance} />
+      <Route path="/blog/japanese-kanji-baby-names-guide" component={JapaneseKanjiBabyNamesGuide} />
+      <Route path="/blog/arabic-naming-traditions-customs" component={ArabicNamingTraditionsCustoms} />
+      <Route path="/blog/multicultural-baby-naming-blended-families" component={MulticulturalBabyNamingBlendedFamilies} />
+      <Route path="/cultures/indian" component={IndianCulture} />
+      <Route path="/cultures/chinese" component={ChineseCulture} />
+      <Route path="/cultures/japanese" component={JapaneseCulture} />
+      <Route path="/cultures/arabic" component={ArabicCulture} />
+      <Route path="/cultures/african" component={AfricanCulture} />
+      <Route path="/cultures/irish" component={IrishCulture} />
+      <Route path="/cultures/biblical" component={BiblicalCulture} />
+      <Route path="/cultures/english-american" component={EnglishAmericanCulture} />
       <Route path="/privacy" component={Privacy} />
       <Route path="/terms" component={Terms} />
       <Route path="/faq" component={FAQ} />

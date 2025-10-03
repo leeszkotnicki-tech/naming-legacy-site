@@ -235,6 +235,8 @@ export default function Home() {
             <div>
               <h4 className="font-semibold mb-4">Resources</h4>
               <ul className="space-y-2 text-sm">
+                <li><Link href="/about" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-about">About Us</Link></li>
+                <li><Link href="/blog" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-blog">Blog & Guides</Link></li>
                 <li>
                   <a 
                     href="#categories" 
@@ -246,32 +248,6 @@ export default function Home() {
                     }}
                   >
                     Cultural Traditions
-                  </a>
-                </li>
-                <li>
-                  <a 
-                    href="#generator" 
-                    className="text-muted-foreground hover:text-foreground transition-colors"
-                    data-testid="link-naming-guide"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      document.getElementById('generator')?.scrollIntoView({ behavior: 'smooth' });
-                    }}
-                  >
-                    Naming Guide
-                  </a>
-                </li>
-                <li>
-                  <a 
-                    href="#categories" 
-                    className="text-muted-foreground hover:text-foreground transition-colors"
-                    data-testid="link-blog"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      document.getElementById('categories')?.scrollIntoView({ behavior: 'smooth' });
-                    }}
-                  >
-                    Blog
                   </a>
                 </li>
                 <li><Link href="/faq" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-faq">FAQ</Link></li>
