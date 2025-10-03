@@ -1,9 +1,9 @@
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
-import { FileText, Download, Copy, Heart, Lightbulb } from 'lucide-react';
+import { FileText, Download, Share2, Copy, Heart, Lightbulb } from 'lucide-react';
 import { GeneratedName } from '@/types/names';
-import { downloadAsText, downloadAsCSV, copyToClipboard } from '@/lib/file-utils';
+import { downloadAsText, downloadAsCSV, copyToClipboard, createShareText } from '@/lib/file-utils';
 import { useToast } from '@/hooks/use-toast';
 
 interface ResultsPanelProps {
@@ -34,6 +34,26 @@ export function ResultsPanel({ results, isLoading, error, onClearFilters, favori
       title: "Download Started", 
       description: "Your names are being downloaded as a CSV file.",
     });
+  };
+
+  const handleShare = async () => {
+    if (results.length === 0) return;
+    
+    const shareText = createShareText(results);
+    const success = await copyToClipboard(shareText);
+    
+    if (success) {
+      toast({
+        title: "Copied to Clipboard",
+        description: "Share text has been copied to your clipboard.",
+      });
+    } else {
+      toast({
+        title: "Copy Failed",
+        description: "Unable to copy to clipboard. Please try again.",
+        variant: "destructive",
+      });
+    }
   };
 
   const handleCopyName = async (name: string) => {
@@ -196,6 +216,15 @@ export function ResultsPanel({ results, isLoading, error, onClearFilters, favori
               >
                 <Download className="w-4 h-4" />
                 CSV
+              </Button>
+              <Button 
+                size="sm"
+                onClick={handleShare}
+                className="inline-flex items-center gap-2 bg-secondary hover:bg-secondary/90 text-secondary-foreground"
+                data-testid="button-share"
+              >
+                <Share2 className="w-4 h-4" />
+                Share
               </Button>
             </div>
           )}
