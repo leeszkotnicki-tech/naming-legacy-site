@@ -17915,140 +17915,1876 @@
           "name": "Aaron",
           "gender": "male",
           "syllables": 2,
-          "meaning": "Exalted",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abaddon",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abda",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abdeel",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abdon",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abednego",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Azariah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abel",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abiasaph",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abiathar",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abiel",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abihail",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abijah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abia",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abimelech",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abinadab",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abinoam",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abiram",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abishai",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abner",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Abraham",
           "gender": "male",
           "syllables": 3,
-          "meaning": "Father of many",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abram",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Absalom",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Absolom",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Achan",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Achar",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Adaiah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Adlai",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Adonijah",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Adonikam",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Adoniram",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Adoram",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Adonizedek",
+          "gender": "male",
+          "syllables": 5,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Adoni-zedek",
+          "gender": "male",
+          "syllables": 5,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Ahab",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Ahasuerus",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Xerxes",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Ahaz",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Ahaziah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Ahijah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Ahiah",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Ahimelech",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Ahithophel",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Amaziah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Amminadab",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Aminadab",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Amos",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Amram",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Andrew",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Andreas",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Barnabas",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Joses",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Bartholomew",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Nathanael",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Benjamin",
           "gender": "male",
           "syllables": 3,
-          "meaning": "Son of the right hand",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Bezalel",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Bezaleel",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Caleb",
           "gender": "male",
           "syllables": 2,
-          "meaning": "Faithful",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Kalev",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Cornelius",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Cyrus",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Koresh",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Daniel",
           "gender": "male",
           "syllables": 2,
-          "meaning": "God is my judge",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Belteshazzar",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "David",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Didymus",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Thomas",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Eleazar",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Lazarus",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Elijah",
           "gender": "male",
           "syllables": 3,
-          "meaning": "My God is Yahweh",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Elias",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Emmanuel",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Immanuel",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Enoch",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Hanoch",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Enos",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Enosh",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Esau",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Edom",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Esdras",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Ezra",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Gideon",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jerubbaal",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Hezekiah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Ezekias",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Hiram",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Huram",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Hosea",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Osee",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Isaac",
           "gender": "male",
           "syllables": 2,
-          "meaning": "Laughter",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Ishmael",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Ismael",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Israel",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Jacob",
           "gender": "male",
           "syllables": 2,
-          "meaning": "Supplanter",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "James",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jacob (Iakobos)",
+          "gender": "male",
+          "syllables": 5,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jedidiah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Solomon",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jehoiachin",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jeconiah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Coniah",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jehoram",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Joram",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jeremiah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jeremy",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jethro",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Reuel",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jesus",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Yeshua",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Joshua",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "John",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Yohanan",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jonah",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jonas",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Yehoshua",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Josiah",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Josias",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Judas",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jude",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Thaddaeus",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Judah",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Judas (Greek)",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Luke",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Lucas",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Malachi",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Mark",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Marcus",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "John Mark",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Matthew",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Levi",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Melchizedek",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Melchisedec",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Meshach",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Mishael",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Micah",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Micaiah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Moses",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Moshe",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Nahum",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Noah",
           "gender": "male",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Noe",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Obadiah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abdias",
+          "gender": "male",
           "syllables": 2,
-          "meaning": "Rest",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Paul",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Saul of Tarsus",
+          "gender": "male",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Peter",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Simon",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Cephas",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Phinehas",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Phinees",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Rehoboam",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Samuel",
           "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Saul",
+          "gender": "male",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Shadrach",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Hananiah",
+          "gender": "male",
           "syllables": 3,
-          "meaning": "Name of God",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Shealtiel",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Salathiel",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Silas",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Silvanus",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Stephen",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Stephanos",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Thaddeus",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Judas son of James",
+          "gender": "male",
+          "syllables": 5,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Timothy",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Timotheus",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Uzziah",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Zacchaeus",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Zaccheus",
+          "gender": "male",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Zechariah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Zachariah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Zephaniah",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Sophonias",
+          "gender": "male",
+          "syllables": 3,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Abigail",
           "gender": "female",
           "syllables": 3,
-          "meaning": "Father's joy",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Abishag",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Achsah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Adah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Ahinoam",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Apphia",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Asenath",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Athaliah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Basemath",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Basmath",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Bathsheba",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Bath-shua",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Bernice",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Berenice",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Bilhah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Candace",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Chloe",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Damaris",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Deborah",
           "gender": "female",
           "syllables": 3,
-          "meaning": "Bee",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Delilah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Dinah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Dorcas",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Tabitha",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Drusilla",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Elizabeth",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Elisabeth",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Esther",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Star",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Hadassah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Eunice",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Euodia",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Euodias",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Eve",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Chavah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Gomer",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Hagar",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Haggith",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Hannah",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Favor",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Anna",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Herodias",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Huldah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Hulda",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jael",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jemimah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Jezebel",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Joanna",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Judith",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Julia",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Junia",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Keren-happuch",
+          "gender": "female",
+          "syllables": 4,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Keziah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Leah",
           "gender": "female",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Lois",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Lydia",
+          "gender": "female",
           "syllables": 2,
-          "meaning": "Weary",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Maacah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Maakah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Martha",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Mary",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Mariam",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Maria",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Miryam",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Mary Magdalene",
+          "gender": "female",
+          "syllables": 5,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Miriam of Magdala",
+          "gender": "female",
+          "syllables": 6,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Merab",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Michal",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Miriam",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Wished-for child",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Naamah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Naomi",
           "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Mara",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Orpah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Peninnah",
+          "gender": "female",
           "syllables": 3,
-          "meaning": "Pleasantness",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Persis",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Phoebe",
+          "gender": "female",
+          "syllables": 1,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Priscilla",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Prisca",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Rahab",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Rachab",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Rachel",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Ewe",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Rebekah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Rebecca",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Rivkah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Rizpah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Ruth",
           "gender": "female",
           "syllables": 1,
-          "meaning": "Companion",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Salome",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Sapphira",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         },
         {
           "name": "Sarah",
           "gender": "female",
           "syllables": 2,
-          "meaning": "Princess",
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Sarai",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Shelomith",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Shiphrah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Susanna",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Tamar",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Tirzah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Tryphena",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Tryphosa",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Vashti",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Zipporah",
+          "gender": "female",
+          "syllables": 3,
+          "meaning": "Biblical name",
+          "origin": "Biblical"
+        },
+        {
+          "name": "Zilpah",
+          "gender": "female",
+          "syllables": 2,
+          "meaning": "Biblical name",
           "origin": "Biblical"
         }
       ]
