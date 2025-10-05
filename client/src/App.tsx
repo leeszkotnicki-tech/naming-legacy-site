@@ -16,6 +16,7 @@ import JapaneseKanjiBabyNamesGuide from "./pages/blog/japanese-kanji-baby-names-
 import ArabicNamingTraditionsCustoms from "./pages/blog/arabic-naming-traditions-customs";
 import MulticulturalBabyNamingBlendedFamilies from "./pages/blog/multicultural-baby-naming-blended-families";
 import NamingCeremoniesAcrossCultures from "./pages/blog/naming-ceremonies-across-cultures";
+import NavigatingFamilyPressureNamingBaby from "./pages/blog/navigating-family-pressure-naming-baby";
 import IndianCulture from "./pages/cultures/indian";
 import ChineseCulture from "./pages/cultures/chinese";
 import JapaneseCulture from "./pages/cultures/japanese";
@@ -32,6 +33,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/about" component={About} />
       <Route path="/blog" component={Blog} />
+      <Route path="/blog/navigating-family-pressure-naming-baby" component={NavigatingFamilyPressureNamingBaby} />
       <Route path="/blog/naming-ceremonies-across-cultures" component={NamingCeremoniesAcrossCultures} />
       <Route path="/blog/choosing-culturally-significant-baby-name" component={ChoosingCulturallySignificantBabyName} />
       <Route path="/blog/indian-baby-names-spiritual-significance" component={IndianBabyNamesSpiritualSignificance} />

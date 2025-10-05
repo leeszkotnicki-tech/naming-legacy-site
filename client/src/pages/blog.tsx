@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "navigating-family-pressure-naming-baby",
+      title: "Navigating Family Pressure When Naming Your Baby",
+      description: "Handle family pressure with confidence when choosing your baby's name. Learn communication strategies to balance tradition with personal choice.",
+      date: "October 5, 2025",
+      readTime: "8 min read",
+      category: "Naming Guides",
+    },
+    {
       slug: "naming-ceremonies-across-cultures",
       title: "Naming Ceremonies Across Cultures: Sacred Traditions and Celebrations",
       description: "Discover how cultures worldwide celebrate baby naming ceremonies, from Hindu Namakarana to Islamic Aqiqah and beyond.",

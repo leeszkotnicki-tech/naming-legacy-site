@@ -2,7 +2,13 @@
 
 ## Overview
 
-Naming Legacy is a privacy-first, client-side baby name generator web application that helps users discover authentic names from 8 rich cultural traditions (Indian, Chinese, Japanese, Arabic, African, Irish, Biblical, and English/American heritage). The application runs entirely in the browser with no backend dependencies, storing all user data locally via localStorage. Built with React, TypeScript, and Vite, it features a modern UI using shadcn/ui components and Tailwind CSS with 2,600+ curated baby names.
+Naming Legacy is a privacy-first, client-side baby name generator web application that helps users discover authentic names from 8 rich cultural traditions (Indian, Chinese, Japanese, Arabic, African, Irish, Biblical, and English/American heritage). The application runs entirely in the browser with no backend dependencies, storing all user data locally via localStorage. Built with React, TypeScript, and Vite, it features a modern UI using shadcn/ui components and Tailwind CSS with 3,900+ curated baby names.
+
+**Recent Updates (October 2025)**
+- Site domain: naminglegacy.com
+- Content: 22 pages including 7 published blog articles (~12,200+ words)
+- Header navigation with Blog, About, and FAQ links
+- Comprehensive SEO optimization with proper meta descriptions
 
 ## User Preferences
 
