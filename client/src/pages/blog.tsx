@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "naming-ceremonies-across-cultures",
+      title: "Naming Ceremonies Across Cultures: Sacred Traditions and Celebrations",
+      description: "Discover how cultures worldwide celebrate baby naming ceremonies, from Hindu Namakarana to Islamic Aqiqah and beyond.",
+      date: "October 3, 2025",
+      readTime: "12 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "choosing-culturally-significant-baby-name",
       title: "How to Choose a Culturally Significant Baby Name",
       description: "A comprehensive guide to selecting a name that honors your heritage while resonating with modern sensibilities.",
