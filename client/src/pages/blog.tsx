@@ -10,7 +10,7 @@ export default function Blog() {
       slug: "naming-ceremonies-across-cultures",
       title: "Naming Ceremonies Across Cultures: Sacred Traditions and Celebrations",
       description: "Discover how cultures worldwide celebrate baby naming ceremonies, from Hindu Namakarana to Islamic Aqiqah and beyond.",
-      date: "October 3, 2025",
+      date: "October 4, 2025",
       readTime: "12 min read",
       category: "Cultural Deep Dive",
     },
