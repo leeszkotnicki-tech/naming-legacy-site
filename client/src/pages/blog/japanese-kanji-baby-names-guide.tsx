@@ -163,6 +163,7 @@ export default function JapaneseKanjiBabyNamesGuide() {
             <li><strong>International Appeal:</strong> Names that sound pleasant in both Japanese and English, like Ren, Mei, or Rina</li>
             <li><strong>Gender-Neutral Options:</strong> Moving away from strictly gendered endings toward more flexible options</li>
             <li><strong>Simplified Characters:</strong> Using simpler Kanji for easier writing and international recognition</li>
+            <li><strong>Hiragana Names:</strong> Some modern parents choose to write names in Hiragana (e.g., さくら instead of 桜 for Sakura) for a softer, simpler, or more modern aesthetic</li>
           </ul>
 
           <h2>The Importance of Name Meanings</h2>
