@@ -87,6 +87,19 @@ export default function Home() {
               </div>
             </div>
 
+            {/* Navigation Links */}
+            <nav className="hidden md:flex items-center gap-6">
+              <Link href="/blog" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors" data-testid="nav-link-blog">
+                Blog
+              </Link>
+              <Link href="/about" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors" data-testid="nav-link-about">
+                About
+              </Link>
+              <Link href="/faq" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors" data-testid="nav-link-faq">
+                FAQ
+              </Link>
+            </nav>
+
             {/* Dark Mode Toggle */}
             <Button
               variant="ghost"
