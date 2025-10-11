@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "modern-naming-trends-america",
+      title: "Modern Naming Trends in America: Why Today's Parents Are Rethinking What a 'Normal' Name Sounds Like",
+      description: "Discover why American parents are rethinking traditional names. Explore gender-neutral trends, vintage revivals, pop culture influences, and what modern baby names reveal.",
+      date: "October 11, 2025",
+      readTime: "6 min read",
+      category: "Naming Guides",
+    },
+    {
       slug: "navigating-family-pressure-naming-baby",
       title: "Navigating Family Pressure When Naming Your Baby",
       description: "Handle family pressure with confidence when choosing your baby's name. Learn communication strategies to balance tradition with personal choice.",

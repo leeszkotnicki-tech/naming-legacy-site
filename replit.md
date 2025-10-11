@@ -6,7 +6,7 @@ Naming Legacy is a privacy-first, client-side baby name generator web applicatio
 
 **Recent Updates (October 2025)**
 - Site domain: naminglegacy.com
-- Content: 22 pages including 7 published blog articles (~12,200+ words)
+- Content: 23 pages including 8 published blog articles (~12,800+ words)
 - Header navigation with Blog, About, and FAQ links
 - Comprehensive SEO optimization with proper meta descriptions
 
