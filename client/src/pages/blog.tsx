@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "naming-children-science",
+      title: "Naming Children: What Science Reveals About How We Choose and Why It Matters",
+      description: "Discover what research reveals about baby naming. Explore the science behind naming trends, unconscious bias, life outcomes, and how names shape identity.",
+      date: "October 11, 2025",
+      readTime: "7 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "modern-naming-trends-america",
       title: "Modern Naming Trends in America: Why Today's Parents Are Rethinking What a 'Normal' Name Sounds Like",
       description: "Discover why American parents are rethinking traditional names. Explore gender-neutral trends, vintage revivals, pop culture influences, and what modern baby names reveal.",
