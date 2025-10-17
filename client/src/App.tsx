@@ -19,6 +19,7 @@ import NamingCeremoniesAcrossCultures from "./pages/blog/naming-ceremonies-acros
 import NavigatingFamilyPressureNamingBaby from "./pages/blog/navigating-family-pressure-naming-baby";
 import ModernNamingTrendsAmerica from "./pages/blog/modern-naming-trends-america";
 import NamingChildrenScience from "./pages/blog/naming-children-science";
+import BabyNameBattlesFamilyDebates from "./pages/blog/baby-name-battles-family-debates";
 import IndianCulture from "./pages/cultures/indian";
 import ChineseCulture from "./pages/cultures/chinese";
 import JapaneseCulture from "./pages/cultures/japanese";
@@ -35,6 +36,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/about" component={About} />
       <Route path="/blog" component={Blog} />
+      <Route path="/blog/baby-name-battles-family-debates" component={BabyNameBattlesFamilyDebates} />
       <Route path="/blog/naming-children-science" component={NamingChildrenScience} />
       <Route path="/blog/modern-naming-trends-america" component={ModernNamingTrendsAmerica} />
       <Route path="/blog/navigating-family-pressure-naming-baby" component={NavigatingFamilyPressureNamingBaby} />

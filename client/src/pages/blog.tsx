@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "baby-name-battles-family-debates",
+      title: "Baby Name Battles: Surviving the Family Debates and Finding 'The One'",
+      description: "Navigate partner disagreements and family pressure when choosing your baby's name. Expert strategies for resolving naming conflicts and finding the perfect name together.",
+      date: "December 16, 2024",
+      readTime: "10 min read",
+      category: "Naming Guides",
+    },
+    {
       slug: "naming-children-science",
       title: "Naming Children: What Science Reveals About How We Choose and Why It Matters",
       description: "Discover what research reveals about baby naming. Explore the science behind naming trends, unconscious bias, life outcomes, and how names shape identity.",
