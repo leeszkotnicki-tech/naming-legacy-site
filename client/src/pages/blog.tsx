@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "names-that-age-well",
+      title: "Names That Age Well vs. Names That Don't",
+      description: "Discover which baby names stand the test of time and which feel dated. Expert insights on choosing names that grow gracefully from childhood to adulthood.",
+      date: "October 20, 2025",
+      readTime: "12 min read",
+      category: "Naming Guides",
+    },
+    {
       slug: "baby-name-battles-family-debates",
       title: "Baby Name Battles: Surviving the Family Debates and Finding 'The One'",
       description: "Navigate partner disagreements and family pressure when choosing your baby's name. Expert strategies for resolving naming conflicts and finding the perfect name together.",
