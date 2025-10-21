@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "chinese-baby-names-tradition-trends",
+      title: "Chinese Baby Names: Tradition, Trends and Tips for Parents",
+      description: "Explore Chinese baby naming traditions, from structure and meaning to modern trends. Learn about generation names, naming etiquette, and the top Chinese names for 2021.",
+      date: "October 21, 2025",
+      readTime: "13 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "names-that-age-well",
       title: "Names That Age Well vs. Names That Don't",
       description: "Discover which baby names stand the test of time and which feel dated. Expert insights on choosing names that grow gracefully from childhood to adulthood.",
