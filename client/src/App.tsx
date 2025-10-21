@@ -22,6 +22,7 @@ import NamingChildrenScience from "./pages/blog/naming-children-science";
 import BabyNameBattlesFamilyDebates from "./pages/blog/baby-name-battles-family-debates";
 import NamesThatAgeWell from "./pages/blog/names-that-age-well";
 import ChineseBabyNamesTraditionTrends from "./pages/blog/chinese-baby-names-tradition-trends";
+import NamingDiwaliBaby from "./pages/blog/naming-diwali-baby";
 import IndianCulture from "./pages/cultures/indian";
 import ChineseCulture from "./pages/cultures/chinese";
 import JapaneseCulture from "./pages/cultures/japanese";
@@ -38,6 +39,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/about" component={About} />
       <Route path="/blog" component={Blog} />
+      <Route path="/blog/naming-diwali-baby" component={NamingDiwaliBaby} />
       <Route path="/blog/chinese-baby-names-tradition-trends" component={ChineseBabyNamesTraditionTrends} />
       <Route path="/blog/names-that-age-well" component={NamesThatAgeWell} />
       <Route path="/blog/baby-name-battles-family-debates" component={BabyNameBattlesFamilyDebates} />

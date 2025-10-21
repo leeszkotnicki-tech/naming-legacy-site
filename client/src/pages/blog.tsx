@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "naming-diwali-baby",
+      title: "Naming Your Diwali Baby: How the Festival of Lights Inspires Meaningful Names",
+      description: "Discover meaningful Diwali-inspired baby names rooted in Hindu tradition. Learn about the Naamkaran ceremony and light-themed names like Diya, Deepak, and Kiran.",
+      date: "October 21, 2025",
+      readTime: "11 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "chinese-baby-names-tradition-trends",
       title: "Chinese Baby Names: Tradition, Trends and Tips for Parents",
       description: "Explore Chinese baby naming traditions, from structure and meaning to modern trends. Learn about generation names, naming etiquette, and the top Chinese names for 2021.",
