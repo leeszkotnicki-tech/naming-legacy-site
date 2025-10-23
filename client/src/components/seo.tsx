@@ -112,7 +112,7 @@ export function SEO({
       linkCanonical.href = canonical;
     }
     
-    let existingSchema = document.querySelector('script[type="application/ld+json"]');
+    let existingSchema = document.querySelector('script[type="application/ld+json"][data-seo-component="true"]');
     if (existingSchema) {
       existingSchema.remove();
     }
@@ -150,6 +150,7 @@ export function SEO({
       
       const schemaScript = document.createElement('script');
       schemaScript.type = 'application/ld+json';
+      schemaScript.setAttribute('data-seo-component', 'true');
       schemaScript.textContent = JSON.stringify(schema);
       document.head.appendChild(schemaScript);
     }
