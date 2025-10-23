@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "digital-age-baby-naming",
+      title: "Hello, World: Baby Naming in the Digital Age",
+      description: "Discover how modern parents are balancing tradition with technology when choosing baby names. Learn about domain availability, Google searches, and digital identity considerations.",
+      date: "October 23, 2025",
+      readTime: "12 min read",
+      category: "Naming Guides",
+    },
+    {
       slug: "naming-diwali-baby",
       title: "Naming Your Diwali Baby: How the Festival of Lights Inspires Meaningful Names",
       description: "Discover meaningful Diwali-inspired baby names rooted in Hindu tradition. Learn about the Naamkaran ceremony and light-themed names like Diya, Deepak, and Kiran.",
