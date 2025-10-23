@@ -1,5 +1,16 @@
 import { useEffect } from "react";
 
+interface ArticleSchema {
+  headline: string;
+  description: string;
+  author: string;
+  datePublished: string;
+  dateModified?: string;
+  image?: string;
+  articleSection?: string;
+  wordCount?: number;
+}
+
 interface SEOProps {
   title: string;
   description: string;
@@ -7,6 +18,8 @@ interface SEOProps {
   ogDescription?: string;
   ogImage?: string;
   canonical?: string;
+  type?: "website" | "article";
+  article?: ArticleSchema;
 }
 
 export function SEO({ 
@@ -15,7 +28,9 @@ export function SEO({
   ogTitle, 
   ogDescription,
   ogImage = "https://naminglegacy.com/og-image.png",
-  canonical 
+  canonical,
+  type = "website",
+  article
 }: SEOProps) {
   useEffect(() => {
     document.title = title;
@@ -24,6 +39,30 @@ export function SEO({
     if (metaDescription) {
       metaDescription.setAttribute('content', description);
     }
+    
+    let ogTypeMeta = document.querySelector('meta[property="og:type"]');
+    if (!ogTypeMeta) {
+      ogTypeMeta = document.createElement('meta');
+      ogTypeMeta.setAttribute('property', 'og:type');
+      document.head.appendChild(ogTypeMeta);
+    }
+    ogTypeMeta.setAttribute('content', type);
+    
+    let ogUrlMeta = document.querySelector('meta[property="og:url"]');
+    if (!ogUrlMeta) {
+      ogUrlMeta = document.createElement('meta');
+      ogUrlMeta.setAttribute('property', 'og:url');
+      document.head.appendChild(ogUrlMeta);
+    }
+    ogUrlMeta.setAttribute('content', canonical || window.location.href);
+    
+    let ogSiteNameMeta = document.querySelector('meta[property="og:site_name"]');
+    if (!ogSiteNameMeta) {
+      ogSiteNameMeta = document.createElement('meta');
+      ogSiteNameMeta.setAttribute('property', 'og:site_name');
+      document.head.appendChild(ogSiteNameMeta);
+    }
+    ogSiteNameMeta.setAttribute('content', 'Naming Legacy');
     
     const ogTitleMeta = document.querySelector('meta[property="og:title"]');
     if (ogTitleMeta) {
@@ -39,6 +78,14 @@ export function SEO({
     if (ogImageMeta) {
       ogImageMeta.setAttribute('content', ogImage);
     }
+    
+    let twitterCardMeta = document.querySelector('meta[name="twitter:card"]');
+    if (!twitterCardMeta) {
+      twitterCardMeta = document.createElement('meta');
+      twitterCardMeta.setAttribute('name', 'twitter:card');
+      document.head.appendChild(twitterCardMeta);
+    }
+    twitterCardMeta.setAttribute('content', 'summary_large_image');
     
     const twitterTitleMeta = document.querySelector('meta[name="twitter:title"]');
     if (twitterTitleMeta) {
@@ -64,7 +111,49 @@ export function SEO({
       }
       linkCanonical.href = canonical;
     }
-  }, [title, description, ogTitle, ogDescription, ogImage, canonical]);
+    
+    let existingSchema = document.querySelector('script[type="application/ld+json"]');
+    if (existingSchema) {
+      existingSchema.remove();
+    }
+    
+    if (article && type === "article") {
+      const schema = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": article.headline,
+        "description": article.description,
+        "image": article.image || ogImage,
+        "datePublished": article.datePublished,
+        "dateModified": article.dateModified || article.datePublished,
+        "author": {
+          "@type": "Organization",
+          "name": article.author,
+          "url": "https://naminglegacy.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Naming Legacy",
+          "url": "https://naminglegacy.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://naminglegacy.com/logo.png"
+          }
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": canonical || window.location.href
+        },
+        ...(article.articleSection && { "articleSection": article.articleSection }),
+        ...(article.wordCount && { "wordCount": article.wordCount })
+      };
+      
+      const schemaScript = document.createElement('script');
+      schemaScript.type = 'application/ld+json';
+      schemaScript.textContent = JSON.stringify(schema);
+      document.head.appendChild(schemaScript);
+    }
+  }, [title, description, ogTitle, ogDescription, ogImage, canonical, type, article]);
   
   return null;
 }
