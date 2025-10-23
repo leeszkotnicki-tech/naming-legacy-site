@@ -1,4 +1,9 @@
+# robots.txt for naminglegacy.com
+# This file tells search engines which pages they can crawl
+
+# Allow all search engines to crawl all content
 User-agent: *
 Allow: /
 
+# Sitemap location for search engine indexing
 Sitemap: https://naminglegacy.com/sitemap.xml
