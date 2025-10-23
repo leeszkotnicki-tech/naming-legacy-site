@@ -10,6 +10,15 @@ export default function NamingCeremoniesAcrossCultures() {
         title="Naming Ceremonies Across Cultures: Traditions & Celebrations | Naming Legacy"
         description="Discover how cultures worldwide celebrate baby naming ceremonies. From Hindu Namakarana to Islamic Aqiqah, explore sacred traditions and rituals."
         canonical="https://naminglegacy.com/blog/naming-ceremonies-across-cultures"
+        type="article"
+        article={{
+          headline: "Naming Ceremonies Across Cultures: Sacred Traditions and Celebrations",
+          description: "Discover how cultures worldwide celebrate baby naming ceremonies. From Hindu Namakarana to Islamic Aqiqah, explore sacred traditions and rituals.",
+          author: "Naming Legacy",
+          datePublished: "2025-10-03",
+          articleSection: "Cultural Deep Dive",
+          wordCount: 2200
+        }}
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

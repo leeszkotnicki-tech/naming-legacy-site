@@ -10,6 +10,15 @@ export default function IndianBabyNamesSpiritualSignificance() {
         title="Indian Baby Names: Spiritual Significance & Sanskrit Origins | Naming Legacy"
         description="Explore spiritual roots of Indian baby names. Learn about Sanskrit origins, Hindu deities, regional variations, and sacred meanings of traditional names."
         canonical="https://naminglegacy.com/blog/indian-baby-names-spiritual-significance"
+        type="article"
+        article={{
+          headline: "Indian Baby Names: Understanding Spiritual Significance",
+          description: "Explore spiritual roots of Indian baby names. Learn about Sanskrit origins, Hindu deities, regional variations, and sacred meanings of traditional names.",
+          author: "Naming Legacy",
+          datePublished: "2025-10-03",
+          articleSection: "Cultural Deep Dive",
+          wordCount: 2300
+        }}
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

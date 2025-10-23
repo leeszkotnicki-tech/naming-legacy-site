@@ -10,6 +10,15 @@ export default function NamingChildrenScience() {
         title="Naming Children: What Science Reveals | Naming Legacy"
         description="Discover what research reveals about baby naming. Explore the science behind naming trends, unconscious bias, life outcomes, and how names shape identity."
         canonical="https://naminglegacy.com/blog/naming-children-science"
+        type="article"
+        article={{
+          headline: "Naming Children: What Science Reveals About How We Choose and Why It Matters",
+          description: "Discover what research reveals about baby naming. Explore the science behind naming trends, unconscious bias, life outcomes, and how names shape identity.",
+          author: "Naming Legacy",
+          datePublished: "2025-10-11",
+          articleSection: "Cultural Deep Dive",
+          wordCount: 1100
+        }}
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

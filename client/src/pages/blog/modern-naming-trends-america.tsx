@@ -10,6 +10,15 @@ export default function ModernNamingTrendsAmerica() {
         title="Modern Naming Trends in America 2025 | Naming Legacy"
         description="Discover why American parents are rethinking traditional names. Explore gender-neutral trends, vintage revivals, pop culture influences, and what modern baby names reveal."
         canonical="https://naminglegacy.com/blog/modern-naming-trends-america"
+        type="article"
+        article={{
+          headline: "Modern Naming Trends in America: Why Today's Parents Are Rethinking What a 'Normal' Name Sounds Like",
+          description: "Discover why American parents are rethinking traditional names. Explore gender-neutral trends, vintage revivals, pop culture influences, and what modern baby names reveal.",
+          author: "Naming Legacy",
+          datePublished: "2025-10-11",
+          articleSection: "Naming Guides",
+          wordCount: 1200
+        }}
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

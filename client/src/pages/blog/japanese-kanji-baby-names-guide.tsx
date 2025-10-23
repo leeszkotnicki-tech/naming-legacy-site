@@ -10,6 +10,15 @@ export default function JapaneseKanjiBabyNamesGuide() {
         title="Japanese Baby Names: Kanji Characters Guide | Naming Legacy"
         description="Learn the art of Japanese naming traditions. Discover how Kanji characters create meaningful names, pronunciation guide, and popular combinations."
         canonical="https://naminglegacy.com/blog/japanese-kanji-baby-names-guide"
+        type="article"
+        article={{
+          headline: "Japanese Baby Names: A Guide to Kanji Characters",
+          description: "Learn the art of Japanese naming traditions. Discover how Kanji characters create meaningful names, pronunciation guide, and popular combinations.",
+          author: "Naming Legacy",
+          datePublished: "2025-10-03",
+          articleSection: "Cultural Deep Dive",
+          wordCount: 2500
+        }}
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

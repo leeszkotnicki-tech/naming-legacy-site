@@ -10,6 +10,15 @@ export default function ChineseBabyNamesTraditionTrends() {
         title="Chinese Baby Names: Tradition, Trends and Tips | Naming Legacy"
         description="Explore Chinese baby naming traditions, from structure and meaning to modern trends. Learn about generation names, naming etiquette, and the top Chinese names for 2021."
         canonical="https://naminglegacy.com/blog/chinese-baby-names-tradition-trends"
+        type="article"
+        article={{
+          headline: "Chinese Baby Names: Tradition, Trends and Tips for Parents",
+          description: "Explore Chinese baby naming traditions, from structure and meaning to modern trends. Learn about generation names, naming etiquette, and the top Chinese names for 2021.",
+          author: "Naming Legacy",
+          datePublished: "2025-10-21",
+          articleSection: "Cultural Deep Dive",
+          wordCount: 1800
+        }}
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

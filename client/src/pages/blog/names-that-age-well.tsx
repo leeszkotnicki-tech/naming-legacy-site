@@ -10,6 +10,15 @@ export default function NamesThatAgeWell() {
         title="Names That Age Well vs. Names That Don't | Naming Legacy"
         description="Discover which baby names stand the test of time and which feel dated. Expert insights on choosing names that grow gracefully from childhood to adulthood."
         canonical="https://naminglegacy.com/blog/names-that-age-well"
+        type="article"
+        article={{
+          headline: "Names That Age Well vs. Names That Don't",
+          description: "Discover which baby names stand the test of time and which feel dated. Expert insights on choosing names that grow gracefully from childhood to adulthood.",
+          author: "Naming Legacy",
+          datePublished: "2025-10-20",
+          articleSection: "Naming Guides",
+          wordCount: 1600
+        }}
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

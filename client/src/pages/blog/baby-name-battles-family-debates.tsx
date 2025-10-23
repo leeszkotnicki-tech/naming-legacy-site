@@ -10,6 +10,15 @@ export default function BabyNameBattlesFamilyDebates() {
         title="Baby Name Battles: Surviving Family Debates | Naming Legacy"
         description="Navigate partner disagreements and family pressure when choosing your baby's name. Expert strategies for resolving naming conflicts and finding the perfect name together."
         canonical="https://naminglegacy.com/blog/baby-name-battles-family-debates"
+        type="article"
+        article={{
+          headline: "Baby Name Battles: Surviving the Family Debates and Finding 'The One'",
+          description: "Navigate partner disagreements and family pressure when choosing your baby's name. Expert strategies for resolving naming conflicts and finding the perfect name together.",
+          author: "Naming Legacy",
+          datePublished: "2024-12-16",
+          articleSection: "Naming Guides",
+          wordCount: 1400
+        }}
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

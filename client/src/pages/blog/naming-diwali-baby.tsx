@@ -10,6 +10,15 @@ export default function NamingDiwaliBaby() {
         title="Naming Your Diwali Baby: Festival of Lights Inspired Names | Naming Legacy"
         description="Discover meaningful Diwali-inspired baby names rooted in Hindu tradition. Learn about the Naamkaran ceremony and light-themed names like Diya, Deepak, and Kiran."
         canonical="https://naminglegacy.com/blog/naming-diwali-baby"
+        type="article"
+        article={{
+          headline: "Naming Your Diwali Baby: How the Festival of Lights Inspires Meaningful Names",
+          description: "Discover meaningful Diwali-inspired baby names rooted in Hindu tradition. Learn about the Naamkaran ceremony and light-themed names like Diya, Deepak, and Kiran.",
+          author: "Naming Legacy",
+          datePublished: "2025-10-21",
+          articleSection: "Cultural Deep Dive",
+          wordCount: 1500
+        }}
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

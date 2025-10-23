@@ -10,6 +10,15 @@ export default function NavigatingFamilyPressureNamingBaby() {
         title="Navigating Family Pressure When Naming Your Baby | Naming Legacy"
         description="Handle family pressure with confidence when choosing your baby's name. Learn communication strategies to balance tradition with personal choice."
         canonical="https://naminglegacy.com/blog/navigating-family-pressure-naming-baby"
+        type="article"
+        article={{
+          headline: "Navigating Family Pressure When Naming Your Baby",
+          description: "Handle family pressure with confidence when choosing your baby's name. Learn communication strategies to balance tradition with personal choice.",
+          author: "Naming Legacy",
+          datePublished: "2025-10-05",
+          articleSection: "Naming Guides",
+          wordCount: 1300
+        }}
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>

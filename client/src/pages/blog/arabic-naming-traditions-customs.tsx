@@ -10,6 +10,15 @@ export default function ArabicNamingTraditionsCustoms() {
         title="Arabic Naming Traditions & Customs Explained | Naming Legacy"
         description="Discover rich history behind Arabic names. Learn about Islamic naming ceremonies, prophetic names, and traditional customs across the Middle East."
         canonical="https://naminglegacy.com/blog/arabic-naming-traditions-customs"
+        type="article"
+        article={{
+          headline: "Arabic Naming Traditions and Customs Explained",
+          description: "Discover rich history behind Arabic names. Learn about Islamic naming ceremonies, prophetic names, and traditional customs across the Middle East.",
+          author: "Naming Legacy",
+          datePublished: "2025-10-03",
+          articleSection: "Cultural Deep Dive",
+          wordCount: 2400
+        }}
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>
