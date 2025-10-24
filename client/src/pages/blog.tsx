@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "north-india-baby-names",
+      title: "North India: A Blend of Tradition and Trend in Baby Names",
+      description: "Explore North Indian baby naming traditions from Naamkaran ceremonies to modern trends. Learn about Hindu, Sikh, and Muslim naming customs across Punjab, UP, and beyond.",
+      date: "October 24, 2025",
+      readTime: "13 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "digital-age-baby-naming",
       title: "Hello, World: Baby Naming in the Digital Age",
       description: "Discover how modern parents are balancing tradition with technology when choosing baby names. Learn about domain availability, Google searches, and digital identity considerations.",
