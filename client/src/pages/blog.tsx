@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "south-india-baby-names",
+      title: "South India: Cherishing Tradition and Embracing Modernity in Baby Names",
+      description: "Discover South Indian baby naming traditions from Tamil, Telugu, Kannada, and Malayalam cultures. Learn about Nāmakaranam ceremonies, astrology, and modern naming trends.",
+      date: "October 24, 2025",
+      readTime: "15 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "north-india-baby-names",
       title: "North India: A Blend of Tradition and Trend in Baby Names",
       description: "Explore North Indian baby naming traditions from Naamkaran ceremonies to modern trends. Learn about Hindu, Sikh, and Muslim naming customs across Punjab, UP, and beyond.",
