@@ -25,6 +25,7 @@ import ChineseBabyNamesTraditionTrends from "./pages/blog/chinese-baby-names-tra
 import NamingDiwaliBaby from "./pages/blog/naming-diwali-baby";
 import DigitalAgeBabyNaming from "./pages/blog/digital-age-baby-naming";
 import NorthIndiaBabyNames from "./pages/blog/north-india-baby-names";
+import SouthIndiaBabyNames from "./pages/blog/south-india-baby-names";
 import IndianCulture from "./pages/cultures/indian";
 import ChineseCulture from "./pages/cultures/chinese";
 import JapaneseCulture from "./pages/cultures/japanese";
@@ -41,6 +42,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/about" component={About} />
       <Route path="/blog" component={Blog} />
+      <Route path="/blog/south-india-baby-names" component={SouthIndiaBabyNames} />
       <Route path="/blog/north-india-baby-names" component={NorthIndiaBabyNames} />
       <Route path="/blog/digital-age-baby-naming" component={DigitalAgeBabyNaming} />
       <Route path="/blog/naming-diwali-baby" component={NamingDiwaliBaby} />
