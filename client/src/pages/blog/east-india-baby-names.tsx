@@ -6,21 +6,19 @@ import { SEO } from "@/components/seo";
 export default function EastIndiaBabyNames() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-background to-muted/20">
-      <SEO
+      <SEO 
         title="East India: Tradition, Literature, and the 'Good Name' Culture | Naming Legacy"
         description="Discover East Indian baby naming traditions from Bengali, Odia, and Assamese cultures. Learn about the unique bhalo naam and daak naam system, literary influences, and Naamkaran ceremonies."
         canonical="https://naminglegacy.com/blog/east-india-baby-names"
-        data-article-headline="East India: Tradition, Literature, and the 'Good Name' Culture"
-        data-article-description="Discover East Indian baby naming traditions from Bengali, Odia, and Assamese cultures. Learn about the unique bhalo naam and daak naam system, literary influences, and Naamkaran ceremonies."
-        data-article-date-published="2025-10-24"
-        data-article-date-modified="2025-10-24"
-        data-article-author="Naming Legacy Team"
-        data-article-section="Cultural Deep Dive"
-        data-article-word-count="2500"
-        data-og-type="article"
-        data-og-url="https://naminglegacy.com/blog/east-india-baby-names"
-        data-og-site-name="Naming Legacy"
-        data-twitter-card="summary_large_image"
+        type="article"
+        article={{
+          headline: "East India: Tradition, Literature, and the 'Good Name' Culture",
+          description: "Discover East Indian baby naming traditions from Bengali, Odia, and Assamese cultures. Learn about the unique bhalo naam and daak naam system, literary influences, and Naamkaran ceremonies.",
+          author: "Naming Legacy",
+          datePublished: "2025-10-24",
+          articleSection: "Cultural Deep Dive",
+          wordCount: 2500
+        }}
       />
 
       <article className="container mx-auto px-4 py-12 max-w-4xl">
