@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "east-india-baby-names",
+      title: "East India: Tradition, Literature, and the 'Good Name' Culture",
+      description: "Discover East Indian baby naming traditions from Bengali, Odia, and Assamese cultures. Learn about the unique bhalo naam and daak naam system, literary influences, and Naamkaran ceremonies.",
+      date: "October 24, 2025",
+      readTime: "18 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "south-india-baby-names",
       title: "South India: Cherishing Tradition and Embracing Modernity in Baby Names",
       description: "Discover South Indian baby naming traditions from Tamil, Telugu, Kannada, and Malayalam cultures. Learn about Nāmakaranam ceremonies, astrology, and modern naming trends.",
