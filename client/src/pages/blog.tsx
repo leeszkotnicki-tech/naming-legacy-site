@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "west-india-baby-names",
+      title: "West India: Heritage and Trendiness in Harmony",
+      description: "Explore West Indian baby naming traditions from Maharashtra, Gujarat, Goa, and Rajasthan. Learn about Barsa ceremonies, Parsi names, Catholic traditions, and modern cosmopolitan trends.",
+      date: "October 25, 2025",
+      readTime: "20 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "east-india-baby-names",
       title: "East India: Tradition, Literature, and the 'Good Name' Culture",
       description: "Discover East Indian baby naming traditions from Bengali, Odia, and Assamese cultures. Learn about the unique bhalo naam and daak naam system, literary influences, and Naamkaran ceremonies.",
