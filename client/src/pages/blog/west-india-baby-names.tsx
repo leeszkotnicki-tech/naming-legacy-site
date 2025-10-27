@@ -30,7 +30,7 @@ export default function WestIndiaBabyNames() {
         </Link>
 
         <header className="mb-8">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
+          <h1 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
             West India: Heritage and Trendiness in Harmony
           </h1>
           <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
