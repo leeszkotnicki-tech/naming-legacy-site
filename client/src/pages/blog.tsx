@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "african-baby-naming-traditions",
+      title: "African Baby Naming Traditions by Region",
+      description: "Explore African baby naming traditions across West, East, North, Central, and Southern Africa. Learn about day names, Aqiqah ceremonies, symbolic meanings, and cultural customs from Yoruba, Akan, Somali, Zulu traditions and more.",
+      date: "October 26, 2025",
+      readTime: "25 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "west-india-baby-names",
       title: "West India: Heritage and Trendiness in Harmony",
       description: "Explore West Indian baby naming traditions from Maharashtra, Gujarat, Goa, and Rajasthan. Learn about Barsa ceremonies, Parsi names, Catholic traditions, and modern cosmopolitan trends.",
