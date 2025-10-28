@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "irish-baby-names-guide",
+      title: "Irish Baby Names: A Guide for Global Parents",
+      description: "Discover traditional Gaelic baby names with meanings and pronunciations. Learn about Irish naming trends, from Aoife and Cillian to Saoirse and Fionn, with tips for using Irish names worldwide.",
+      date: "October 27, 2025",
+      readTime: "20 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "african-baby-naming-traditions",
       title: "African Baby Naming Traditions by Region",
       description: "Explore African baby naming traditions across West, East, North, Central, and Southern Africa. Learn about day names, Aqiqah ceremonies, symbolic meanings, and cultural customs from Yoruba, Akan, Somali, Zulu traditions and more.",
