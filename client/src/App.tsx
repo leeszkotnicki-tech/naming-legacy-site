@@ -30,6 +30,7 @@ import EastIndiaBabyNames from "./pages/blog/east-india-baby-names";
 import WestIndiaBabyNames from "./pages/blog/west-india-baby-names";
 import AfricanBabyNamingTraditions from "./pages/blog/african-baby-naming-traditions";
 import IrishBabyNamesGuide from "./pages/blog/irish-baby-names-guide";
+import ArabicBabyNamesTraditionModernity from "./pages/blog/arabic-baby-names-tradition-modernity";
 import IndianCulture from "./pages/cultures/indian";
 import ChineseCulture from "./pages/cultures/chinese";
 import JapaneseCulture from "./pages/cultures/japanese";
@@ -46,6 +47,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/about" component={About} />
       <Route path="/blog" component={Blog} />
+      <Route path="/blog/arabic-baby-names-tradition-modernity" component={ArabicBabyNamesTraditionModernity} />
       <Route path="/blog/irish-baby-names-guide" component={IrishBabyNamesGuide} />
       <Route path="/blog/african-baby-naming-traditions" component={AfricanBabyNamingTraditions} />
       <Route path="/blog/west-india-baby-names" component={WestIndiaBabyNames} />

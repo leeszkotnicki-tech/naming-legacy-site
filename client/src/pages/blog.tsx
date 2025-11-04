@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "arabic-baby-names-tradition-modernity",
+      title: "Arabic Baby Names: A Blend of Tradition and Modernity",
+      description: "Explore traditional and modern Arabic baby names with meanings, pronunciations, and cultural significance. From Muhammad and Fatima to Zayn and Layla, discover names from Islamic history and contemporary trends.",
+      date: "October 28, 2025",
+      readTime: "22 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "irish-baby-names-guide",
       title: "Irish Baby Names: A Guide for Global Parents",
       description: "Discover traditional Gaelic baby names with meanings and pronunciations. Learn about Irish naming trends, from Aoife and Cillian to Saoirse and Fionn, with tips for using Irish names worldwide.",
