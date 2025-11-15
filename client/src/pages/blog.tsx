@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "whispers-emerald-isle-irish-names",
+      title: "Whispers of the Emerald Isle: The Magic Behind Irish Baby Names",
+      description: "Discover the enchanting stories behind Irish baby names from ancient myths, saintly devotion, and nature's poetry. Explore how names like Aoife, Fionn, Saoirse, and Fiadh carry Ireland's cultural magic.",
+      date: "October 29, 2025",
+      readTime: "18 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "arabic-baby-names-tradition-modernity",
       title: "Arabic Baby Names: A Blend of Tradition and Modernity",
       description: "Explore traditional and modern Arabic baby names with meanings, pronunciations, and cultural significance. From Muhammad and Fatima to Zayn and Layla, discover names from Islamic history and contemporary trends.",
