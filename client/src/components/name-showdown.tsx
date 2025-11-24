@@ -22,6 +22,7 @@ export function NameShowdown({ names, onClose, onSaveWinner }: NameShowdownProps
   const [round, setRound] = useState(1);
   const [totalRounds, setTotalRounds] = useState(0);
   const [selectedCard, setSelectedCard] = useState<'left' | 'right' | null>(null);
+  const [roundStartSize, setRoundStartSize] = useState(0);
 
   useEffect(() => {
     // Initialize contestants with shuffled names
@@ -33,6 +34,7 @@ export function NameShowdown({ names, onClose, onSaveWinner }: NameShowdownProps
   const startGame = () => {
     if (contestants.length >= 2) {
       setCurrentPair([contestants[0], contestants[1]]);
+      setRoundStartSize(contestants.length);
       setGameState('battle');
     }
   };
@@ -55,15 +57,20 @@ export function NameShowdown({ names, onClose, onSaveWinner }: NameShowdownProps
           origin: { y: 0.6 },
         });
       } else {
-        // Next round
+        // Update contestants
         setContestants(newContestants);
-        if (remaining.length >= 1) {
-          setCurrentPair([newContestants[0], newContestants[1]]);
-        } else {
-          // Need to cycle through, start new round
+        
+        // Check if we completed a full round
+        // A round is complete when we've reduced the contestants to half the starting size
+        const nextRoundSize = Math.ceil(roundStartSize / 2);
+        if (newContestants.length <= nextRoundSize && roundStartSize > nextRoundSize) {
+          // Completed this round, start next round
           setRound(round + 1);
-          setCurrentPair([newContestants[0], newContestants[1]]);
+          setRoundStartSize(newContestants.length);
         }
+        
+        // Set next pair (always the first two from the updated contestants)
+        setCurrentPair([newContestants[0], newContestants[1]]);
       }
       setSelectedCard(null);
     }, 600);
@@ -73,6 +80,7 @@ export function NameShowdown({ names, onClose, onSaveWinner }: NameShowdownProps
     const shuffled = [...names].sort(() => Math.random() - 0.5);
     setContestants(shuffled);
     setRound(1);
+    setRoundStartSize(0);
     setWinner(null);
     setGameState('intro');
   };
@@ -195,34 +203,42 @@ export function NameShowdown({ names, onClose, onSaveWinner }: NameShowdownProps
                     animate={{ x: 0, opacity: 1, scale: selectedCard === 'right' ? 0.95 : 1 }}
                     exit={{ x: -200, opacity: 0, rotate: -5 }}
                     transition={{ duration: 0.3 }}
+                    style={{ pointerEvents: selectedCard ? 'none' : 'auto' }}
                   >
-                    <Card
-                      className={`p-8 md:p-12 cursor-pointer transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${
-                        selectedCard === 'left'
-                          ? 'scale-105 rotate-1 shadow-2xl ring-2 ring-primary'
-                          : selectedCard === 'right'
-                          ? 'opacity-50'
-                          : ''
-                      }`}
+                    <button
                       onClick={() => selectWinner(leftName, 'left')}
+                      disabled={selectedCard !== null}
+                      className="w-full text-left"
                       data-testid="card-left-name"
                     >
-                      <div className="text-center">
-                        <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-medium mb-4">
-                          {leftName.category}
+                      <Card
+                        className={`p-8 md:p-12 cursor-pointer transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${
+                          selectedCard === 'left'
+                            ? 'scale-105 rotate-1 shadow-2xl ring-2 ring-primary'
+                            : selectedCard === 'right'
+                            ? 'opacity-50'
+                            : ''
+                        }`}
+                      >
+                        <div className="text-center">
+                          {leftName.category && (
+                            <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-medium mb-4">
+                              {leftName.category}
+                            </div>
+                          )}
+                          <h4 className="text-4xl md:text-5xl font-bold mb-4">{leftName.name}</h4>
+                          {leftName.meaning && (
+                            <p className="text-sm text-muted-foreground mb-2">{leftName.meaning}</p>
+                          )}
+                          {leftName.origin && (
+                            <p className="text-xs text-muted-foreground">Origin: {leftName.origin}</p>
+                          )}
+                          <div className="mt-4 text-xs text-muted-foreground">
+                            {leftName.syllables} syllable{leftName.syllables !== 1 ? 's' : ''}
+                          </div>
                         </div>
-                        <h4 className="text-4xl md:text-5xl font-bold mb-4">{leftName.name}</h4>
-                        {leftName.meaning && (
-                          <p className="text-sm text-muted-foreground mb-2">{leftName.meaning}</p>
-                        )}
-                        {leftName.origin && (
-                          <p className="text-xs text-muted-foreground">Origin: {leftName.origin}</p>
-                        )}
-                        <div className="mt-4 text-xs text-muted-foreground">
-                          {leftName.syllables} syllable{leftName.syllables !== 1 ? 's' : ''}
-                        </div>
-                      </div>
-                    </Card>
+                      </Card>
+                    </button>
                   </motion.div>
                 </AnimatePresence>
 
@@ -233,34 +249,42 @@ export function NameShowdown({ names, onClose, onSaveWinner }: NameShowdownProps
                     animate={{ x: 0, opacity: 1, scale: selectedCard === 'left' ? 0.95 : 1 }}
                     exit={{ x: 200, opacity: 0, rotate: 5 }}
                     transition={{ duration: 0.3 }}
+                    style={{ pointerEvents: selectedCard ? 'none' : 'auto' }}
                   >
-                    <Card
-                      className={`p-8 md:p-12 cursor-pointer transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${
-                        selectedCard === 'right'
-                          ? 'scale-105 -rotate-1 shadow-2xl ring-2 ring-secondary'
-                          : selectedCard === 'left'
-                          ? 'opacity-50'
-                          : ''
-                      }`}
+                    <button
                       onClick={() => selectWinner(rightName, 'right')}
+                      disabled={selectedCard !== null}
+                      className="w-full text-left"
                       data-testid="card-right-name"
                     >
-                      <div className="text-center">
-                        <div className="inline-flex items-center gap-2 bg-secondary/10 text-secondary px-3 py-1 rounded-full text-xs font-medium mb-4">
-                          {rightName.category}
+                      <Card
+                        className={`p-8 md:p-12 cursor-pointer transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 ${
+                          selectedCard === 'right'
+                            ? 'scale-105 -rotate-1 shadow-2xl ring-2 ring-secondary'
+                            : selectedCard === 'left'
+                            ? 'opacity-50'
+                            : ''
+                        }`}
+                      >
+                        <div className="text-center">
+                          {rightName.category && (
+                            <div className="inline-flex items-center gap-2 bg-secondary/10 text-secondary px-3 py-1 rounded-full text-xs font-medium mb-4">
+                              {rightName.category}
+                            </div>
+                          )}
+                          <h4 className="text-4xl md:text-5xl font-bold mb-4">{rightName.name}</h4>
+                          {rightName.meaning && (
+                            <p className="text-sm text-muted-foreground mb-2">{rightName.meaning}</p>
+                          )}
+                          {rightName.origin && (
+                            <p className="text-xs text-muted-foreground">Origin: {rightName.origin}</p>
+                          )}
+                          <div className="mt-4 text-xs text-muted-foreground">
+                            {rightName.syllables} syllable{rightName.syllables !== 1 ? 's' : ''}
+                          </div>
                         </div>
-                        <h4 className="text-4xl md:text-5xl font-bold mb-4">{rightName.name}</h4>
-                        {rightName.meaning && (
-                          <p className="text-sm text-muted-foreground mb-2">{rightName.meaning}</p>
-                        )}
-                        {rightName.origin && (
-                          <p className="text-xs text-muted-foreground">Origin: {rightName.origin}</p>
-                        )}
-                        <div className="mt-4 text-xs text-muted-foreground">
-                          {rightName.syllables} syllable{rightName.syllables !== 1 ? 's' : ''}
-                        </div>
-                      </div>
-                    </Card>
+                      </Card>
+                    </button>
                   </motion.div>
                 </AnimatePresence>
               </div>
@@ -304,9 +328,11 @@ export function NameShowdown({ names, onClose, onSaveWinner }: NameShowdownProps
                 transition={{ delay: 0.4 }}
                 className="mb-8"
               >
-                <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium mb-4">
-                  {winner.category}
-                </div>
+                {winner.category && (
+                  <div className="inline-flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium mb-4">
+                    {winner.category}
+                  </div>
+                )}
                 <h3 className="text-6xl md:text-7xl font-bold bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent mb-4">
                   {winner.name}
                 </h3>
