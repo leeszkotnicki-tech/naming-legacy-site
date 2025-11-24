@@ -23,6 +23,7 @@ export interface GenerationFilters {
 export interface GeneratedName extends NameEntry {
   id: string;
   isFavorite?: boolean;
+  category?: string;
 }
 
 export type CategoryKey = 

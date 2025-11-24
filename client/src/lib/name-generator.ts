@@ -101,6 +101,21 @@ function capitalizeName(name: string): string {
   ).join(' ');
 }
 
+// Function to get category label
+function getCategoryLabel(category: CategoryKey): string {
+  const labels: Record<CategoryKey, string> = {
+    'baby-indian': 'Indian',
+    'baby-chinese': 'Chinese',
+    'baby-japanese': 'Japanese',
+    'baby-arabic': 'Arabic',
+    'baby-african': 'African',
+    'baby-irish': 'Irish',
+    'baby-biblical': 'Biblical',
+    'baby-english': 'English/American',
+  };
+  return labels[category] || 'Unknown';
+}
+
 // Main generation function
 export function generateNames(filters: GenerationFilters): GeneratedName[] {
   let names: NameEntry[] = [];
@@ -130,6 +145,7 @@ export function generateNames(filters: GenerationFilters): GeneratedName[] {
     id: `${Date.now()}-${index}`,
     name: capitalizeName(name.name),
     syllables: name.syllables || countSyllables(name.name),
+    category: filters.category === 'any' ? undefined : getCategoryLabel(filters.category as CategoryKey),
   }));
 }
 
