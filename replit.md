@@ -4,7 +4,14 @@
 
 Naming Legacy is a privacy-first, client-side baby name generator web application that helps users discover authentic names from 8 rich cultural traditions (Indian, Chinese, Japanese, Arabic, African, Irish, Biblical, and English/American heritage). The application runs entirely in the browser with no backend dependencies, storing all user data locally via localStorage. Built with React, TypeScript, and Vite, it features a modern UI using shadcn/ui components and Tailwind CSS with 3,900+ curated baby names.
 
-**Recent Updates (October 2025)**
+**Recent Updates (November 2025)**
+- **NEW: Name Showdown Game** - Interactive tournament-style game to help users choose their favorite name
+  - Face-off names in head-to-head battles
+  - Tournament bracket progression with round tracking
+  - Animated card selections with confetti winner celebration
+  - Can be played with generated results or saved favorites
+  - Built with framer-motion animations and canvas-confetti effects
+- Enhanced GeneratedName type to include category information for better context
 - Site domain: naminglegacy.com
 - Content: 30 pages including 24 published blog articles (~47,400+ words)
 - Header navigation with Blog, About, and FAQ links
@@ -52,6 +59,12 @@ Preferred communication style: Simple, everyday language.
 **Key Features Implementation**
 - Name generation with advanced filtering (category, gender, starting letter, syllable count)
 - Favorites management using browser localStorage
+- **Name Showdown Game**: Interactive tournament to help users choose their favorite name
+  - Tournament bracket with automatic round tracking
+  - Smooth animations using framer-motion
+  - Winner celebration with confetti effects
+  - Can be launched with generated results (requires 2+ names) or favorites (requires 2+ favorites)
+  - Full mobile-responsive with touch-friendly cards
 - Export functionality (TXT and CSV downloads via Blob API)
 - Copy-to-clipboard using Navigator Clipboard API with fallback
 - Fully responsive design with mobile-first approach
@@ -79,6 +92,8 @@ Preferred communication style: Simple, everyday language.
 - class-variance-authority & clsx: Conditional class name management
 - next-themes: Theme management system
 - lucide-react: Icon library
+- framer-motion: Animation library for Name Showdown game
+- canvas-confetti: Confetti effects for winner celebrations
 
 **Frontend Framework**
 - React & React DOM: UI library
