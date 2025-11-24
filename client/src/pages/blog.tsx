@@ -7,6 +7,14 @@ import { SEO } from "@/components/seo";
 export default function Blog() {
   const articles = [
     {
+      slug: "sacred-echoes-biblical-names",
+      title: "Sacred Echoes: The Stories and Meanings Behind Biblical Names",
+      description: "Discover the profound stories behind biblical baby names. From Abraham to Mary, explore how names mark transformation, embed God's presence, and carry timeless meanings of faith, courage, and hope.",
+      date: "October 30, 2025",
+      readTime: "20 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "whispers-emerald-isle-irish-names",
       title: "Whispers of the Emerald Isle: The Magic Behind Irish Baby Names",
       description: "Discover the enchanting stories behind Irish baby names from ancient myths, saintly devotion, and nature's poetry. Explore how names like Aoife, Fionn, Saoirse, and Fiadh carry Ireland's cultural magic.",
