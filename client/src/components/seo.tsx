@@ -11,6 +11,23 @@ interface ArticleSchema {
   wordCount?: number;
 }
 
+interface ItemListSchema {
+  name: string;
+  description: string;
+  numberOfItems: number;
+  itemListElement: Array<{
+    name: string;
+    description?: string;
+    position: number;
+  }>;
+}
+
+interface WebSiteSchema {
+  name: string;
+  description: string;
+  url: string;
+}
+
 interface SEOProps {
   title: string;
   description: string;
@@ -20,6 +37,8 @@ interface SEOProps {
   canonical?: string;
   type?: "website" | "article";
   article?: ArticleSchema;
+  itemList?: ItemListSchema;
+  webSite?: WebSiteSchema;
 }
 
 export function SEO({ 
@@ -30,7 +49,9 @@ export function SEO({
   ogImage = "https://naminglegacy.com/og-image.png",
   canonical,
   type = "website",
-  article
+  article,
+  itemList,
+  webSite
 }: SEOProps) {
   useEffect(() => {
     document.title = title;
@@ -112,13 +133,47 @@ export function SEO({
       linkCanonical.href = canonical;
     }
     
-    let existingSchema = document.querySelector('script[type="application/ld+json"][data-seo-component="true"]');
-    if (existingSchema) {
-      existingSchema.remove();
+    const existingSchemas = document.querySelectorAll('script[type="application/ld+json"][data-seo-component="true"]');
+    existingSchemas.forEach(schema => schema.remove());
+    
+    const schemas: object[] = [];
+    
+    if (webSite) {
+      schemas.push({
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": webSite.name,
+        "description": webSite.description,
+        "url": webSite.url,
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": `${webSite.url}?search={search_term_string}`
+          },
+          "query-input": "required name=search_term_string"
+        }
+      });
+    }
+    
+    if (itemList) {
+      schemas.push({
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": itemList.name,
+        "description": itemList.description,
+        "numberOfItems": itemList.numberOfItems,
+        "itemListElement": itemList.itemListElement.map((item, index) => ({
+          "@type": "ListItem",
+          "position": item.position || index + 1,
+          "name": item.name,
+          ...(item.description && { "description": item.description })
+        }))
+      });
     }
     
     if (article && type === "article") {
-      const schema = {
+      schemas.push({
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": article.headline,
@@ -146,15 +201,17 @@ export function SEO({
         },
         ...(article.articleSection && { "articleSection": article.articleSection }),
         ...(article.wordCount && { "wordCount": article.wordCount })
-      };
-      
+      });
+    }
+    
+    schemas.forEach((schema) => {
       const schemaScript = document.createElement('script');
       schemaScript.type = 'application/ld+json';
       schemaScript.setAttribute('data-seo-component', 'true');
       schemaScript.textContent = JSON.stringify(schema);
       document.head.appendChild(schemaScript);
-    }
-  }, [title, description, ogTitle, ogDescription, ogImage, canonical, type, article]);
+    });
+  }, [title, description, ogTitle, ogDescription, ogImage, canonical, type, article, itemList, webSite]);
   
   return null;
 }

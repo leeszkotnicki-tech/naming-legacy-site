@@ -4,6 +4,7 @@ import { Sun, Moon, MessageSquare, Zap, Settings, Shield, Download, Heart, Light
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { NameGenerator } from "@/components/name-generator";
+import { SEO } from "@/components/seo";
 
 export default function Home() {
   const { theme, setTheme } = useTheme();
@@ -70,6 +71,33 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-background via-background to-accent/5 text-foreground">
+      <SEO 
+        title="3,900+ Unique Baby Names from 8 Cultures You've Never Heard Of | Naming Legacy"
+        description="Tired of the same overused names? Discover rare, meaningful baby names from Indian, Chinese, Japanese, Arabic, African, Irish, Biblical & English traditions. Free generator with meanings - no signup needed!"
+        ogTitle="Find Your Baby's Perfect Name from 8 World Cultures"
+        ogDescription="Explore 3,900+ authentic names with deep cultural meanings. From Sanskrit to Swahili - discover the name that tells your child's unique story."
+        canonical="https://naminglegacy.com"
+        webSite={{
+          name: "Naming Legacy",
+          description: "Discover authentic baby names from 8 rich cultural traditions around the world. Free, private, no sign-up required.",
+          url: "https://naminglegacy.com"
+        }}
+        itemList={{
+          name: "Cultural Baby Name Collections",
+          description: "Explore baby names from 8 diverse cultural traditions",
+          numberOfItems: 8,
+          itemListElement: [
+            { name: "Indian Baby Names", description: "1,143 names with Sanskrit origins and spiritual meanings", position: 1 },
+            { name: "English & American Baby Names", description: "1,103 classic and modern Western names", position: 2 },
+            { name: "Chinese Baby Names", description: "400 names with traditional Hanzi characters", position: 3 },
+            { name: "Arabic Baby Names", description: "400 names from Arabic heritage and tradition", position: 4 },
+            { name: "African Baby Names", description: "374 diverse names from across the African continent", position: 5 },
+            { name: "Biblical Baby Names", description: "268 names from sacred scriptures with timeless meanings", position: 6 },
+            { name: "Japanese Baby Names", description: "216 elegant names with Kanji significance", position: 7 },
+            { name: "Irish Baby Names", description: "20 Celtic names with rich folklore connections", position: 8 }
+          ]
+        }}
+      />
       {/* Header */}
       <header className="sticky top-0 z-50 bg-card/95 backdrop-blur-lg border-b border-border shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

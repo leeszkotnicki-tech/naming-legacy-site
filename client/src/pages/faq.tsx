@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { SEO } from "@/components/seo";
 import {
   Accordion,
   AccordionContent,
@@ -11,6 +12,13 @@ import {
 export default function FAQ() {
   return (
     <div className="min-h-screen bg-background">
+      <SEO 
+        title="Baby Name Generator FAQ: Your Questions Answered | Naming Legacy"
+        description="How does the free name generator work? Are names really private? Can you filter by culture? Get instant answers to everything parents ask before choosing their baby's name."
+        ogTitle="Got Questions About Finding the Perfect Baby Name?"
+        ogDescription="Privacy, filters, cultural authenticity - everything you need to know before using our free baby name generator."
+        canonical="https://naminglegacy.com/faq"
+      />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>
           <Link href="/">

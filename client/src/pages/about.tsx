@@ -8,8 +8,10 @@ export default function About() {
   return (
     <div className="min-h-screen bg-background">
       <SEO 
-        title="About Us - Naming Legacy | Cultural Baby Name Research"
-        description="Learn about Naming Legacy's mission to preserve global naming traditions. Discover how we curate 3,900+ authentic baby names from 8 cultural heritages."
+        title="Why We Created the World's Most Diverse Baby Name Database | About Naming Legacy"
+        description="Obsessed parents spent 2 years researching 3,900+ names from Sanskrit scrolls to Celtic legends. Here's the story behind each hand-picked name - and why your baby deserves one with meaning."
+        ogTitle="The Story Behind 3,900+ Carefully Researched Baby Names"
+        ogDescription="From ancient texts to cultural experts - discover how we built a baby name resource that honors every tradition."
         canonical="https://naminglegacy.com/about"
       />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">

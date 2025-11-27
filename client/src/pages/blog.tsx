@@ -4,6 +4,14 @@ import { Card, CardContent } from "@/components/ui/card";
 import { ArrowLeft, Calendar, Clock } from "lucide-react";
 import { SEO } from "@/components/seo";
 
+const blogSeoProps = {
+  title: "Baby Naming Secrets: Cultural Stories, Science & Expert Tips | Naming Legacy Blog",
+  description: "Why do some names age badly? What do Indian naming ceremonies involve? How does your baby's name affect their life? Discover research-backed insights and cultural deep dives.",
+  ogTitle: "The Baby Naming Blog Parents Actually Want to Read",
+  ogDescription: "24 in-depth articles on naming traditions, cultural meanings, and the psychology behind names. No fluff - just fascinating insights.",
+  canonical: "https://naminglegacy.com/blog"
+};
+
 export default function Blog() {
   const articles = [
     {
@@ -194,11 +202,7 @@ export default function Blog() {
 
   return (
     <div className="min-h-screen bg-background">
-      <SEO 
-        title="Blog & Guides - Naming Legacy | Baby Naming Resources"
-        description="Expert guides on choosing culturally significant baby names. Learn about naming traditions, customs from Indian, Japanese, Arabic cultures worldwide."
-        canonical="https://naminglegacy.com/blog"
-      />
+      <SEO {...blogSeoProps} />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <Button variant="ghost" className="mb-8" data-testid="button-back" asChild>
           <Link href="/">
