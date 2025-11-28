@@ -33,6 +33,7 @@ import IrishBabyNamesGuide from "./pages/blog/irish-baby-names-guide";
 import ArabicBabyNamesTraditionModernity from "./pages/blog/arabic-baby-names-tradition-modernity";
 import WhispersEmeraldIsleIrishNames from "./pages/blog/whispers-emerald-isle-irish-names";
 import SacredEchoesBiblicalNames from "./pages/blog/sacred-echoes-biblical-names";
+import TrendyBabyNames2025 from "./pages/blog/trendy-baby-names-2025";
 import IndianCulture from "./pages/cultures/indian";
 import ChineseCulture from "./pages/cultures/chinese";
 import JapaneseCulture from "./pages/cultures/japanese";
@@ -72,6 +73,7 @@ function Router() {
       <Route path="/blog/japanese-kanji-baby-names-guide" component={JapaneseKanjiBabyNamesGuide} />
       <Route path="/blog/arabic-naming-traditions-customs" component={ArabicNamingTraditionsCustoms} />
       <Route path="/blog/multicultural-baby-naming-blended-families" component={MulticulturalBabyNamingBlendedFamilies} />
+      <Route path="/blog/trendy-baby-names-2025" component={TrendyBabyNames2025} />
       <Route path="/cultures/indian" component={IndianCulture} />
       <Route path="/cultures/chinese" component={ChineseCulture} />
       <Route path="/cultures/japanese" component={JapaneseCulture} />

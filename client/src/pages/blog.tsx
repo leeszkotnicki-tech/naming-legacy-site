@@ -8,12 +8,20 @@ const blogSeoProps = {
   title: "Baby Naming Secrets: Cultural Stories, Science & Expert Tips | Naming Legacy Blog",
   description: "Why do some names age badly? What do Indian naming ceremonies involve? How does your baby's name affect their life? Discover research-backed insights and cultural deep dives.",
   ogTitle: "The Baby Naming Blog Parents Actually Want to Read",
-  ogDescription: "24 in-depth articles on naming traditions, cultural meanings, and the psychology behind names. No fluff - just fascinating insights.",
+  ogDescription: "25 in-depth articles on naming traditions, cultural meanings, and the psychology behind names. No fluff - just fascinating insights.",
   canonical: "https://naminglegacy.com/blog"
 };
 
 export default function Blog() {
   const articles = [
+    {
+      slug: "trendy-baby-names-2025",
+      title: "Trendy Baby-Naming: Fresh Trends for 2025",
+      description: "Discover the hottest baby naming trends for 2025. From nature-inspired cottage-core names to vintage grandpa chic, celestial dreamers to gender-neutral picks.",
+      date: "November 28, 2025",
+      readTime: "12 min read",
+      category: "Naming Trends",
+    },
     {
       slug: "sacred-echoes-biblical-names",
       title: "Sacred Echoes: The Stories and Meanings Behind Biblical Names",
