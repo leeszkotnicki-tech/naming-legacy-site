@@ -8,12 +8,20 @@ const blogSeoProps = {
   title: "Baby Naming Secrets: Cultural Stories, Science & Expert Tips | Naming Legacy Blog",
   description: "Why do some names age badly? What do Indian naming ceremonies involve? How does your baby's name affect their life? Discover research-backed insights and cultural deep dives.",
   ogTitle: "The Baby Naming Blog Parents Actually Want to Read",
-  ogDescription: "25 in-depth articles on naming traditions, cultural meanings, and the psychology behind names. No fluff - just fascinating insights.",
+  ogDescription: "26 in-depth articles on naming traditions, cultural meanings, and the psychology behind names. No fluff - just fascinating insights.",
   canonical: "https://naminglegacy.com/blog"
 };
 
 export default function Blog() {
   const articles = [
+    {
+      slug: "algorithmic-self-west-african-naming",
+      title: "The Algorithmic Self: Temporal Determinism in West African Naming",
+      description: "Discover how Akan and Yoruba cultures use day of birth and birth order as deterministic naming systems. Learn about Kra Din soul names, twin naming protocols, and the profound cosmology behind West African names.",
+      date: "December 20, 2025",
+      readTime: "8 min read",
+      category: "Cultural Deep Dive",
+    },
     {
       slug: "trendy-baby-names-2025",
       title: "Trendy Baby-Naming: Fresh Trends for 2025",
