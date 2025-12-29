@@ -8,12 +8,20 @@ const blogSeoProps = {
   title: "Baby Naming Secrets: Cultural Stories, Science & Expert Tips | Naming Legacy Blog",
   description: "Why do some names age badly? What do Indian naming ceremonies involve? How does your baby's name affect their life? Discover research-backed insights and cultural deep dives.",
   ogTitle: "The Baby Naming Blog Parents Actually Want to Read",
-  ogDescription: "26 in-depth articles on naming traditions, cultural meanings, and the psychology behind names. No fluff - just fascinating insights.",
+  ogDescription: "27 in-depth articles on naming traditions, cultural meanings, and the psychology behind names. No fluff - just fascinating insights.",
   canonical: "https://naminglegacy.com/blog"
 };
 
 export default function Blog() {
   const articles = [
+    {
+      slug: "names-meaning-strength-hope-resilience",
+      title: "20 Baby Names That Mean Strength, Hope & Resilience",
+      description: "Discover 20 beautiful baby names from cultures around the world that mean strength, courage, hope, and resilience. From Hebrew Ethan to Swahili Imara, find the perfect meaningful name.",
+      date: "December 29, 2025",
+      readTime: "6 min read",
+      category: "Naming Guides",
+    },
     {
       slug: "algorithmic-self-west-african-naming",
       title: "The Algorithmic Self: Temporal Determinism in West African Naming",

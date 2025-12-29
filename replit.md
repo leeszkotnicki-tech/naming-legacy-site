@@ -13,10 +13,10 @@ Naming Legacy is a privacy-first, client-side baby name generator web applicatio
   - Built with framer-motion animations and canvas-confetti effects
 - Enhanced GeneratedName type to include category information for better context
 - Site domain: naminglegacy.com
-- Content: 32 pages including 26 published blog articles (~51,000+ words)
+- Content: 33 pages including 27 published blog articles (~52,100+ words)
 - Header navigation with Blog, About, and FAQ links
 - **Comprehensive SEO enhancements:**
-  - JSON-LD Article schema markup on all 26 blog articles
+  - JSON-LD Article schema markup on all 27 blog articles
   - Enhanced Open Graph tags (og:type, og:url, og:site_name)
   - Twitter Card meta tags (twitter:card)
   - Proper robots.txt for search engine crawling
