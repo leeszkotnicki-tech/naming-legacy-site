@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function ArabicBabyNamesTraditionModernity() {
   return (
@@ -14,7 +15,7 @@ export default function ArabicBabyNamesTraditionModernity() {
         article={{
           headline: "Arabic Baby Names: A Blend of Tradition and Modernity",
           description: "Explore traditional and modern Arabic baby names with meanings, pronunciations, and cultural significance. From Muhammad and Fatima to Zayn and Layla, discover names from Islamic history and contemporary trends.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-28",
           articleSection: "Cultural Deep Dive",
           wordCount: 3500
@@ -33,13 +34,7 @@ export default function ArabicBabyNamesTraditionModernity() {
           <h1 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
             Arabic Baby Names: A Blend of Tradition and Modernity
           </h1>
-          <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
-            <span data-testid="text-article-date">October 28, 2025</span>
-            <span>•</span>
-            <span data-testid="text-article-read-time">22 min read</span>
-            <span>•</span>
-            <span data-testid="text-article-category">Cultural Deep Dive</span>
-          </div>
+          <AuthorByline date="October 28, 2025" readTime="22 min read" />
         </header>
 
         <div className="prose prose-lg dark:prose-invert max-w-none">

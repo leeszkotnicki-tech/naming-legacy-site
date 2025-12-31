@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function NavigatingFamilyPressureNamingBaby() {
   return (
@@ -14,7 +15,7 @@ export default function NavigatingFamilyPressureNamingBaby() {
         article={{
           headline: "Navigating Family Pressure When Naming Your Baby",
           description: "Handle family pressure with confidence when choosing your baby's name. Learn communication strategies to balance tradition with personal choice.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-05",
           articleSection: "Naming Guides",
           wordCount: 1300
@@ -37,16 +38,7 @@ export default function NavigatingFamilyPressureNamingBaby() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Navigating Family Pressure When Naming Your Baby</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              October 5, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              8 min read
-            </div>
-          </div>
+          <AuthorByline date="October 5, 2025" readTime="8 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Becoming a new parent is exciting, but choosing a name for your child can unexpectedly turn into a source of stress—especially when well-meaning family members have strong opinions. If you're feeling overwhelmed by relatives pushing for a certain name or tradition, you're not alone. Many parents experience anxiety and even conflict around baby naming. The good news? With understanding and clear communication, you can honor both your child's identity and your family ties.

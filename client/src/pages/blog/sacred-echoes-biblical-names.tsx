@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function SacredEchoesBiblicalNames() {
   return (
@@ -14,7 +15,7 @@ export default function SacredEchoesBiblicalNames() {
         article={{
           headline: "Sacred Echoes: The Stories and Meanings Behind Biblical Names",
           description: "Discover the profound stories behind biblical baby names. From Abraham to Mary, explore how names mark transformation, embed God's presence, and carry timeless meanings of faith, courage, and hope.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-30",
           articleSection: "Cultural Deep Dive",
           wordCount: 3200
@@ -33,13 +34,7 @@ export default function SacredEchoesBiblicalNames() {
           <h1 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
             Sacred Echoes: The Stories and Meanings Behind Biblical Names
           </h1>
-          <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
-            <span data-testid="text-article-date">October 30, 2025</span>
-            <span>•</span>
-            <span data-testid="text-article-read-time">20 min read</span>
-            <span>•</span>
-            <span data-testid="text-article-category">Cultural Deep Dive</span>
-          </div>
+          <AuthorByline date="October 30, 2025" readTime="20 min read" />
         </header>
 
         <div className="prose prose-lg dark:prose-invert max-w-none">

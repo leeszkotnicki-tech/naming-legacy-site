@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function AfricanBabyNamingTraditions() {
   return (
@@ -14,7 +15,7 @@ export default function AfricanBabyNamingTraditions() {
         article={{
           headline: "African Baby Naming Traditions by Region",
           description: "Explore African baby naming traditions across West, East, North, Central, and Southern Africa. Learn about day names, Aqiqah ceremonies, symbolic meanings, and cultural customs from Yoruba, Akan, Somali, Zulu traditions and more.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-26",
           articleSection: "Cultural Deep Dive",
           wordCount: 3800
@@ -33,13 +34,7 @@ export default function AfricanBabyNamingTraditions() {
           <h1 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
             African Baby Naming Traditions by Region
           </h1>
-          <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
-            <span data-testid="text-article-date">October 26, 2025</span>
-            <span>•</span>
-            <span data-testid="text-article-read-time">25 min read</span>
-            <span>•</span>
-            <span data-testid="text-article-category">Cultural Deep Dive</span>
-          </div>
+          <AuthorByline date="October 26, 2025" readTime="25 min read" />
         </header>
 
         <div className="prose prose-lg dark:prose-invert max-w-none">

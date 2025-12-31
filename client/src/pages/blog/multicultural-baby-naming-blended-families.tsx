@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function MulticulturalBabyNamingBlendedFamilies() {
   return (
@@ -14,7 +15,7 @@ export default function MulticulturalBabyNamingBlendedFamilies() {
         article={{
           headline: "Multicultural Baby Naming for Blended Families",
           description: "Strategies for choosing baby names honoring multiple cultures. Learn to blend naming traditions, balance heritage, and create meaningful multicultural names.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-03",
           articleSection: "Naming Guides",
           wordCount: 2400
@@ -37,16 +38,7 @@ export default function MulticulturalBabyNamingBlendedFamilies() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Multicultural Baby Naming for Blended Families</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              October 3, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              6 min read
-            </div>
-          </div>
+          <AuthorByline date="October 3, 2025" readTime="6 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             In our increasingly connected world, many families blend multiple cultural backgrounds, creating beautiful opportunities—and unique challenges—in choosing a baby name. Finding a name that honors different heritages while creating a unified family identity requires thoughtfulness, creativity, and open communication.

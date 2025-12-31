@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function NamingDiwaliBaby() {
   return (
@@ -14,7 +15,7 @@ export default function NamingDiwaliBaby() {
         article={{
           headline: "Naming Your Diwali Baby: How the Festival of Lights Inspires Meaningful Names",
           description: "Discover meaningful Diwali-inspired baby names rooted in Hindu tradition. Learn about the Naamkaran ceremony and light-themed names like Diya, Deepak, and Kiran.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-21",
           articleSection: "Cultural Deep Dive",
           wordCount: 1500
@@ -37,16 +38,7 @@ export default function NamingDiwaliBaby() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Naming Your Diwali Baby: How the Festival of Lights Inspires Meaningful Names</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              October 21, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              11 min read
-            </div>
-          </div>
+          <AuthorByline date="October 21, 2025" readTime="11 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Diwali, the festival of lights and new beginnings, celebrates the victory of good over evil. For families welcoming a baby during this sacred time, choosing a name that reflects light, prosperity, and divine grace creates a beautiful connection between the child and the festival's timeless values.

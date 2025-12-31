@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function AlgorithmicSelfWestAfricanNaming() {
   return (
@@ -14,7 +15,7 @@ export default function AlgorithmicSelfWestAfricanNaming() {
         article={{
           headline: "The Algorithmic Self: Temporal Determinism in West African Naming",
           description: "Discover how Akan and Yoruba cultures use day of birth and birth order as deterministic naming systems.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-12-20",
           articleSection: "Cultural Deep Dive",
           wordCount: 1400
@@ -37,16 +38,7 @@ export default function AlgorithmicSelfWestAfricanNaming() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">The Algorithmic Self: Temporal Determinism in West African Naming</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              December 20, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              8 min read
-            </div>
-          </div>
+          <AuthorByline date="December 20, 2025" readTime="8 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             In many Western societies, the assignment of a name is often treated as an aesthetic choice or a sentimental homage. It is a variable determined by parental preference, subject to trends, fashions, and personal whims. However, when we shift our observational focus to West Africa—specifically the Akan of Ghana and the Yoruba of Nigeria—we encounter a naming architecture that functions less like art and more like a deterministic algorithm. In these cultures, a name is not merely chosen; it is computed from cosmic and biological inputs.

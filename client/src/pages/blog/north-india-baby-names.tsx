@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function NorthIndiaBabyNames() {
   return (
@@ -14,7 +15,7 @@ export default function NorthIndiaBabyNames() {
         article={{
           headline: "North India: A Blend of Tradition and Trend in Baby Names",
           description: "Explore North Indian baby naming traditions from Naamkaran ceremonies to modern trends. Learn about Hindu, Sikh, and Muslim naming customs across Punjab, UP, and beyond.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-24",
           articleSection: "Cultural Deep Dive",
           wordCount: 1800
@@ -37,16 +38,7 @@ export default function NorthIndiaBabyNames() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">North India: A Blend of Tradition and Trend in Baby Names</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              October 24, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              13 min read
-            </div>
-          </div>
+          <AuthorByline date="October 24, 2025" readTime="13 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             North India's baby naming practices reflect a rich cultural tapestry spanning from Punjab to Bihar. Traditional ceremonies blend with modern trends as parents balance ancestral wisdom with contemporary aspirations for their children.

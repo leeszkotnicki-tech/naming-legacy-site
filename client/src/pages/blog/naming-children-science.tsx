@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function NamingChildrenScience() {
   return (
@@ -14,7 +15,7 @@ export default function NamingChildrenScience() {
         article={{
           headline: "Naming Children: What Science Reveals About How We Choose and Why It Matters",
           description: "Discover what research reveals about baby naming. Explore the science behind naming trends, unconscious bias, life outcomes, and how names shape identity.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-11",
           articleSection: "Cultural Deep Dive",
           wordCount: 1100
@@ -37,16 +38,7 @@ export default function NamingChildrenScience() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Naming Children: What Science Reveals About How We Choose and Why It Matters</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              October 11, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              7 min read
-            </div>
-          </div>
+          <AuthorByline date="October 11, 2025" readTime="7 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Naming a child might feel like an act of love and creativity—and it is. But beneath every name lies a story shaped by culture, psychology, and even economics. From the rise of unique baby names to the subtle biases that influence how we perceive one another, the science of naming is a fascinating window into who we are and how society evolves.

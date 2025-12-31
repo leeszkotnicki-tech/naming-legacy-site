@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function BabyNameBattlesFamilyDebates() {
   return (
@@ -14,7 +15,7 @@ export default function BabyNameBattlesFamilyDebates() {
         article={{
           headline: "Baby Name Battles: Surviving the Family Debates and Finding 'The One'",
           description: "Navigate partner disagreements and family pressure when choosing your baby's name. Expert strategies for resolving naming conflicts and finding the perfect name together.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2024-12-16",
           articleSection: "Naming Guides",
           wordCount: 1400
@@ -37,16 +38,7 @@ export default function BabyNameBattlesFamilyDebates() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Baby Name Battles: Surviving the Family Debates and Finding "The One"</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              December 16, 2024
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              10 min read
-            </div>
-          </div>
+          <AuthorByline date="December 16, 2024" readTime="10 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Choosing a baby's name might seem like a fun exercise in creativity—until you find yourselves navigating a minefield of opinions, emotions, and traditions. From well-meaning grandparents demanding a classic family name to partners deadlocked over stylistic differences, the process can feel like the first true test of diplomatic parenting.

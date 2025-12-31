@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function WestIndiaBabyNames() {
   return (
@@ -14,7 +15,7 @@ export default function WestIndiaBabyNames() {
         article={{
           headline: "West India: Heritage and Trendiness in Harmony",
           description: "Explore West Indian baby naming traditions from Maharashtra, Gujarat, Goa, and Rajasthan. Learn about Barsa ceremonies, Parsi names, Catholic traditions, and modern cosmopolitan trends.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-25",
           articleSection: "Cultural Deep Dive",
           wordCount: 2700
@@ -33,13 +34,7 @@ export default function WestIndiaBabyNames() {
           <h1 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
             West India: Heritage and Trendiness in Harmony
           </h1>
-          <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
-            <span data-testid="text-article-date">October 25, 2025</span>
-            <span>•</span>
-            <span data-testid="text-article-read-time">20 min read</span>
-            <span>•</span>
-            <span data-testid="text-article-category">Cultural Deep Dive</span>
-          </div>
+          <AuthorByline date="October 25, 2025" readTime="20 min read" />
         </header>
 
         <div className="prose prose-lg dark:prose-invert max-w-none">

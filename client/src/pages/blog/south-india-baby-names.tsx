@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function SouthIndiaBabyNames() {
   return (
@@ -14,7 +15,7 @@ export default function SouthIndiaBabyNames() {
         article={{
           headline: "South India: Cherishing Tradition and Embracing Modernity in Baby Names",
           description: "Discover South Indian baby naming traditions from Tamil, Telugu, Kannada, and Malayalam cultures. Learn about Nāmakaranam ceremonies, astrology, and modern naming trends.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-24",
           articleSection: "Cultural Deep Dive",
           wordCount: 2100
@@ -37,16 +38,7 @@ export default function SouthIndiaBabyNames() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">South India: Cherishing Tradition and Embracing Modernity in Baby Names</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              October 24, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              15 min read
-            </div>
-          </div>
+          <AuthorByline date="October 24, 2025" readTime="15 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             South India's baby naming traditions reflect the region's linguistic diversity and ancient heritage. From Tamil Nadu to Kerala, from Telugu to Kannada cultures, parents weave together astrology, family lineage, and meaningful language to create names that honor the past while embracing modernity.

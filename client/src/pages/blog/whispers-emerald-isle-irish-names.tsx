@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function WhispersEmeraldIsleIrishNames() {
   return (
@@ -14,7 +15,7 @@ export default function WhispersEmeraldIsleIrishNames() {
         article={{
           headline: "Whispers of the Emerald Isle: The Magic Behind Irish Baby Names",
           description: "Discover the enchanting stories behind Irish baby names from ancient myths, saintly devotion, and nature's poetry. Explore how names like Aoife, Fionn, Saoirse, and Fiadh carry Ireland's cultural magic.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-29",
           articleSection: "Cultural Deep Dive",
           wordCount: 2800
@@ -33,13 +34,7 @@ export default function WhispersEmeraldIsleIrishNames() {
           <h1 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
             Whispers of the Emerald Isle: The Magic Behind Irish Baby Names
           </h1>
-          <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
-            <span data-testid="text-article-date">October 29, 2025</span>
-            <span>•</span>
-            <span data-testid="text-article-read-time">18 min read</span>
-            <span>•</span>
-            <span data-testid="text-article-category">Cultural Deep Dive</span>
-          </div>
+          <AuthorByline date="October 29, 2025" readTime="18 min read" />
         </header>
 
         <div className="prose prose-lg dark:prose-invert max-w-none">

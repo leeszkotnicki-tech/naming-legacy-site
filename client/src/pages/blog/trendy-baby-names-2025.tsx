@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function TrendyBabyNames2025() {
   return (
@@ -14,7 +15,7 @@ export default function TrendyBabyNames2025() {
         article={{
           headline: "Trendy Baby-Naming: Fresh Trends for 2025",
           description: "Discover the hottest baby naming trends for 2025. From nature-inspired cottage-core names to vintage grandpa chic, celestial dreamers to gender-neutral picks.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-11-28",
           articleSection: "Naming Trends",
           wordCount: 2200
@@ -37,16 +38,7 @@ export default function TrendyBabyNames2025() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Trendy Baby-Naming: Fresh Trends for 2025</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              November 28, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              12 min read
-            </div>
-          </div>
+          <AuthorByline date="November 28, 2025" readTime="12 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Choosing a name for a new baby is both exciting and daunting. Names carry family histories, cultural influences and hopes for the future. As Generation Beta arrives in 2025, parents have more inspiration than ever, blending nature, history, global influences and pop culture into distinctive name choices. Below is an in-depth look at what's trending right now and why these trends resonate with modern parents.

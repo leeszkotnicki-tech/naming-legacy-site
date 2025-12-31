@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function ChineseBabyNamesTraditionTrends() {
   return (
@@ -14,7 +15,7 @@ export default function ChineseBabyNamesTraditionTrends() {
         article={{
           headline: "Chinese Baby Names: Tradition, Trends and Tips for Parents",
           description: "Explore Chinese baby naming traditions, from structure and meaning to modern trends. Learn about generation names, naming etiquette, and the top Chinese names for 2021.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-21",
           articleSection: "Cultural Deep Dive",
           wordCount: 1800
@@ -37,16 +38,7 @@ export default function ChineseBabyNamesTraditionTrends() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Chinese Baby Names: Tradition, Trends and Tips for Parents</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              October 21, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              13 min read
-            </div>
-          </div>
+          <AuthorByline date="October 21, 2025" readTime="13 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Choosing a name is one of the most meaningful decisions new parents make. In China, this decision carries particular cultural weight because a name is believed to influence a child's fortunes and reflects the family's hopes for their future. Many Chinese parents feel a strong sense of responsibility when choosing a child's name and believe that a good name will bring luck and happiness.

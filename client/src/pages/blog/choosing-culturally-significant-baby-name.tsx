@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function ChoosingCulturallySignificantBabyName() {
   return (
@@ -14,7 +15,7 @@ export default function ChoosingCulturallySignificantBabyName() {
         article={{
           headline: "How to Choose a Culturally Significant Baby Name",
           description: "Guide to selecting meaningful baby names that honor your heritage. Learn to research origins, understand cultural context, and choose with confidence.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-03",
           articleSection: "Naming Guides",
           wordCount: 1900
@@ -37,16 +38,7 @@ export default function ChoosingCulturallySignificantBabyName() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">How to Choose a Culturally Significant Baby Name</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              October 3, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              8 min read
-            </div>
-          </div>
+          <AuthorByline date="October 3, 2025" readTime="8 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Choosing a name for your baby is one of the most meaningful decisions you'll make as a parent. When you opt for a culturally significant name, you're not just selecting a label—you're giving your child a connection to heritage, history, and identity that will last a lifetime.

@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function NamesThatAgeWell() {
   return (
@@ -14,7 +15,7 @@ export default function NamesThatAgeWell() {
         article={{
           headline: "Names That Age Well vs. Names That Don't",
           description: "Discover which baby names stand the test of time and which feel dated. Expert insights on choosing names that grow gracefully from childhood to adulthood.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-20",
           articleSection: "Naming Guides",
           wordCount: 1600
@@ -37,16 +38,7 @@ export default function NamesThatAgeWell() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Names That Age Well vs. Names That Don't</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              October 20, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              12 min read
-            </div>
-          </div>
+          <AuthorByline date="October 20, 2025" readTime="12 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             New parents often wonder how their baby's name will sound not just on a birth announcement, but decades down the line. One day, that cooing baby will grow into an adult introducing themselves in a boardroom or on a dating app. This thought has many moms and dads asking: does our chosen name age well, or will it feel awkward when our child is 45?

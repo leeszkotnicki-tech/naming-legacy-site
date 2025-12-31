@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function EastIndiaBabyNames() {
   return (
@@ -14,7 +15,7 @@ export default function EastIndiaBabyNames() {
         article={{
           headline: "East India: Tradition, Literature, and the 'Good Name' Culture",
           description: "Discover East Indian baby naming traditions from Bengali, Odia, and Assamese cultures. Learn about the unique bhalo naam and daak naam system, literary influences, and Naamkaran ceremonies.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-24",
           articleSection: "Cultural Deep Dive",
           wordCount: 2500
@@ -33,13 +34,7 @@ export default function EastIndiaBabyNames() {
           <h1 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
             East India: Tradition, Literature, and the "Good Name" Culture
           </h1>
-          <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
-            <span data-testid="text-article-date">October 24, 2025</span>
-            <span>•</span>
-            <span data-testid="text-article-read-time">18 min read</span>
-            <span>•</span>
-            <span data-testid="text-article-category">Cultural Deep Dive</span>
-          </div>
+          <AuthorByline date="October 24, 2025" readTime="18 min read" />
         </header>
 
         <div className="prose prose-lg dark:prose-invert max-w-none">

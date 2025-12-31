@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function DigitalAgeBabyNaming() {
   return (
@@ -14,7 +15,7 @@ export default function DigitalAgeBabyNaming() {
         article={{
           headline: "Hello, World: Baby Naming in the Digital Age",
           description: "Discover how modern parents are balancing tradition with technology when choosing baby names. Learn about domain availability, Google searches, and digital identity considerations.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-23",
           articleSection: "Naming Guides",
           wordCount: 1650
@@ -37,16 +38,7 @@ export default function DigitalAgeBabyNaming() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Hello, World: Baby Naming in the Digital Age</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              October 23, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              12 min read
-            </div>
-          </div>
+          <AuthorByline date="October 23, 2025" readTime="12 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Naming a child has always been meaningful, but today's parents face a new consideration: How will their child's name exist in the digital world? From domain availability to Google searches, the internet has added a fresh dimension to the age-old tradition of choosing a baby name.

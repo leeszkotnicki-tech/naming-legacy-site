@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function ModernNamingTrendsAmerica() {
   return (
@@ -14,7 +15,7 @@ export default function ModernNamingTrendsAmerica() {
         article={{
           headline: "Modern Naming Trends in America: Why Today's Parents Are Rethinking What a 'Normal' Name Sounds Like",
           description: "Discover why American parents are rethinking traditional names. Explore gender-neutral trends, vintage revivals, pop culture influences, and what modern baby names reveal.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-11",
           articleSection: "Naming Guides",
           wordCount: 1200
@@ -37,16 +38,7 @@ export default function ModernNamingTrendsAmerica() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Modern Naming Trends in America: Why Today's Parents Are Rethinking What a "Normal" Name Sounds Like</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              October 11, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              6 min read
-            </div>
-          </div>
+          <AuthorByline date="October 11, 2025" readTime="6 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Names have always told stories—about who we are, where we come from, and what kind of future our parents imagine for us. But lately, those stories have been changing.

@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function NamingCeremoniesAcrossCultures() {
   return (
@@ -14,7 +15,7 @@ export default function NamingCeremoniesAcrossCultures() {
         article={{
           headline: "Naming Ceremonies Across Cultures: Sacred Traditions and Celebrations",
           description: "Discover how cultures worldwide celebrate baby naming ceremonies. From Hindu Namakarana to Islamic Aqiqah, explore sacred traditions and rituals.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-03",
           articleSection: "Cultural Deep Dive",
           wordCount: 2200
@@ -31,6 +32,8 @@ export default function NamingCeremoniesAcrossCultures() {
         <article className="prose prose-slate dark:prose-invert max-w-none">
           <h1 className="text-4xl font-bold mb-4">Naming Ceremonies Across Cultures: Sacred Traditions and Celebrations</h1>
           
+          <AuthorByline date="October 3, 2025" readTime="10 min read" />
+
           <p className="text-lg text-muted-foreground mb-8">
             Across the world, the act of naming a child is more than just selecting words from a list. It's a sacred ritual, a community celebration, and a profound spiritual act that welcomes a new life into the world. From elaborate multi-day ceremonies to intimate family gatherings, naming traditions reflect our deepest values about family, faith, and identity.
           </p>

@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function ArabicNamingTraditionsCustoms() {
   return (
@@ -14,7 +15,7 @@ export default function ArabicNamingTraditionsCustoms() {
         article={{
           headline: "Arabic Naming Traditions and Customs Explained",
           description: "Discover rich history behind Arabic names. Learn about Islamic naming ceremonies, prophetic names, and traditional customs across the Middle East.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-03",
           articleSection: "Cultural Deep Dive",
           wordCount: 2400
@@ -37,16 +38,7 @@ export default function ArabicNamingTraditionsCustoms() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Arabic Naming Traditions and Customs Explained</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              October 3, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              7 min read
-            </div>
-          </div>
+          <AuthorByline date="October 3, 2025" readTime="7 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Arabic naming traditions reflect centuries of cultural heritage, religious devotion, and familial pride. Understanding these customs reveals a sophisticated system where names do more than identify—they connect individuals to family lineage, express faith, and carry profound meanings that shape identity across generations.

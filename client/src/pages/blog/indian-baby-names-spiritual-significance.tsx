@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function IndianBabyNamesSpiritualSignificance() {
   return (
@@ -14,7 +15,7 @@ export default function IndianBabyNamesSpiritualSignificance() {
         article={{
           headline: "Indian Baby Names: Understanding Spiritual Significance",
           description: "Explore spiritual roots of Indian baby names. Learn about Sanskrit origins, Hindu deities, regional variations, and sacred meanings of traditional names.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-03",
           articleSection: "Cultural Deep Dive",
           wordCount: 2300
@@ -37,16 +38,7 @@ export default function IndianBabyNamesSpiritualSignificance() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Indian Baby Names: Understanding Spiritual Significance</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              October 3, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              10 min read
-            </div>
-          </div>
+          <AuthorByline date="October 3, 2025" readTime="10 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Indian naming traditions represent one of the world's most ancient and spiritually rich systems of nomenclature. With roots stretching back thousands of years through Sanskrit, Hindu philosophy, and diverse regional cultures, Indian names carry profound meanings that often reflect spiritual aspirations, divine qualities, and cosmic principles.

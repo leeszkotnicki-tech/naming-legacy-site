@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function IrishBabyNamesGuide() {
   return (
@@ -14,7 +15,7 @@ export default function IrishBabyNamesGuide() {
         article={{
           headline: "Irish Baby Names: A Guide for Global Parents",
           description: "Discover traditional Gaelic baby names with meanings and pronunciations. Learn about Irish naming trends, from Aoife and Cillian to Saoirse and Fionn, with tips for using Irish names worldwide.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-27",
           articleSection: "Cultural Deep Dive",
           wordCount: 2900
@@ -33,13 +34,7 @@ export default function IrishBabyNamesGuide() {
           <h1 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
             Irish Baby Names: A Guide for Global Parents
           </h1>
-          <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
-            <span data-testid="text-article-date">October 27, 2025</span>
-            <span>•</span>
-            <span data-testid="text-article-read-time">20 min read</span>
-            <span>•</span>
-            <span data-testid="text-article-category">Cultural Deep Dive</span>
-          </div>
+          <AuthorByline date="October 27, 2025" readTime="20 min read" />
         </header>
 
         <div className="prose prose-lg dark:prose-invert max-w-none">
