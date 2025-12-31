@@ -4,7 +4,11 @@
 
 Naming Legacy is a privacy-first, client-side baby name generator web application that helps users discover authentic names from 8 rich cultural traditions (Indian, Chinese, Japanese, Arabic, African, Irish, Biblical, and English/American heritage). The application runs entirely in the browser with no backend dependencies, storing all user data locally via localStorage. Built with React, TypeScript, and Vite, it features a modern UI using shadcn/ui components and Tailwind CSS with 3,900+ curated baby names.
 
-**Recent Updates (November 2025)**
+**Recent Updates (December 2025)**
+- **E-E-A-T Improvements for AdSense Approval:**
+  - About page now features founder bio: Lee Szkotnicki, PhD in Genetics from Duke University
+  - AuthorByline component added to all 27 blog articles with author credentials
+  - SEO article schema updated with proper author attribution ("Lee Szkotnicki, PhD")
 - **NEW: Name Showdown Game** - Interactive tournament-style game to help users choose their favorite name
   - Face-off names in head-to-head battles
   - Tournament bracket progression with round tracking
@@ -21,6 +25,11 @@ Naming Legacy is a privacy-first, client-side baby name generator web applicatio
   - Twitter Card meta tags (twitter:card)
   - Proper robots.txt for search engine crawling
   - Structured data with article metadata (headline, datePublished, author, articleSection, wordCount)
+
+**Founder Information**
+- Lee Szkotnicki, PhD in Genetics from Duke University
+- Passion for names and their cultural importance
+- Content author for all blog articles
 
 ## User Preferences
 
