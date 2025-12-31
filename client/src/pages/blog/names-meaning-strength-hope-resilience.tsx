@@ -1,7 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
+import { AuthorByline } from "@/components/author-byline";
 
 export default function NamesMeaningStrengthHopeResilience() {
   return (
@@ -14,7 +15,7 @@ export default function NamesMeaningStrengthHopeResilience() {
         article={{
           headline: "20 Baby Names That Mean Strength, Hope & Resilience — From Cultures Around the World",
           description: "Discover 20 beautiful baby names from cultures around the world that mean strength, courage, hope, and resilience.",
-          author: "Naming Legacy",
+          author: "Lee Szkotnicki, PhD",
           datePublished: "2025-12-29",
           articleSection: "Naming Guides",
           wordCount: 1100
@@ -37,16 +38,7 @@ export default function NamesMeaningStrengthHopeResilience() {
 
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">20 Baby Names That Mean Strength, Hope & Resilience — From Cultures Around the World</h1>
           
-          <div className="flex items-center gap-4 text-sm text-muted-foreground mb-8">
-            <div className="flex items-center gap-1">
-              <Calendar className="w-4 h-4" />
-              December 29, 2025
-            </div>
-            <div className="flex items-center gap-1">
-              <Clock className="w-4 h-4" />
-              6 min read
-            </div>
-          </div>
+          <AuthorByline date="December 29, 2025" readTime="6 min read" />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Choosing your baby's name is one of the first big parenting moments — and one that carries a lifetime of meaning. Beyond how a name sounds, it can also be a wish, a story, or a quiet message of courage and hope for your child's future.

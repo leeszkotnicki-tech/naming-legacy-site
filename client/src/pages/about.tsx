@@ -46,6 +46,30 @@ export default function About() {
           </section>
 
           <section className="mb-12">
+            <h2 className="text-3xl font-bold mb-4 flex items-center gap-2">
+              <Users className="w-8 h-8 text-secondary" />
+              Meet the Founder
+            </h2>
+            <div className="bg-gradient-to-br from-primary/5 to-secondary/5 border border-primary/20 rounded-lg p-6 mb-6">
+              <div className="flex flex-col sm:flex-row gap-6 items-start">
+                <div className="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center text-3xl font-bold text-primary shrink-0">
+                  LS
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold mb-1">Lee Szkotnicki, PhD</h3>
+                  <p className="text-sm text-primary font-medium mb-3">Founder & Lead Researcher</p>
+                  <p className="text-muted-foreground leading-relaxed mb-3">
+                    Lee holds a PhD in Genetics from Duke University, bringing a unique scientific perspective to the study of names and their cultural significance. With a deep passion for understanding how names carry meaning across generations and cultures, Lee founded Naming Legacy to help parents discover authentic, meaningful names for their children.
+                  </p>
+                  <p className="text-muted-foreground leading-relaxed">
+                    "Names are more than just labels — they're the first gift we give our children, carrying hopes, heritage, and identity. My goal with Naming Legacy is to make culturally rich, authentic names accessible to every parent, no matter their background."
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section className="mb-12">
             <h2 className="text-3xl font-bold mb-6 flex items-center gap-2">
               <Globe className="w-8 h-8 text-secondary" />
               Our Collection
