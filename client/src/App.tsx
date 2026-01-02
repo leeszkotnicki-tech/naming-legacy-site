@@ -36,6 +36,7 @@ import SacredEchoesBiblicalNames from "./pages/blog/sacred-echoes-biblical-names
 import TrendyBabyNames2025 from "./pages/blog/trendy-baby-names-2025";
 import AlgorithmicSelfWestAfricanNaming from "./pages/blog/algorithmic-self-west-african-naming";
 import NamesMeaningStrengthHopeResilience from "./pages/blog/names-meaning-strength-hope-resilience";
+import StateOfBabyNames2025 from "./pages/blog/state-of-baby-names-2025";
 import IndianCulture from "./pages/cultures/indian";
 import ChineseCulture from "./pages/cultures/chinese";
 import JapaneseCulture from "./pages/cultures/japanese";
@@ -78,6 +79,7 @@ function Router() {
       <Route path="/blog/trendy-baby-names-2025" component={TrendyBabyNames2025} />
       <Route path="/blog/algorithmic-self-west-african-naming" component={AlgorithmicSelfWestAfricanNaming} />
       <Route path="/blog/names-meaning-strength-hope-resilience" component={NamesMeaningStrengthHopeResilience} />
+      <Route path="/blog/state-of-baby-names-2025" component={StateOfBabyNames2025} />
       <Route path="/cultures/indian" component={IndianCulture} />
       <Route path="/cultures/chinese" component={ChineseCulture} />
       <Route path="/cultures/japanese" component={JapaneseCulture} />

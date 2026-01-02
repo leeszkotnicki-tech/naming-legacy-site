@@ -8,12 +8,20 @@ const blogSeoProps = {
   title: "Baby Naming Secrets: Cultural Stories, Science & Expert Tips | Naming Legacy Blog",
   description: "Why do some names age badly? What do Indian naming ceremonies involve? How does your baby's name affect their life? Discover research-backed insights and cultural deep dives.",
   ogTitle: "The Baby Naming Blog Parents Actually Want to Read",
-  ogDescription: "27 in-depth articles on naming traditions, cultural meanings, and the psychology behind names. No fluff - just fascinating insights.",
+  ogDescription: "28 in-depth articles on naming traditions, cultural meanings, and the psychology behind names. No fluff - just fascinating insights.",
   canonical: "https://naminglegacy.com/blog"
 };
 
 export default function Blog() {
   const articles = [
+    {
+      slug: "state-of-baby-names-2025",
+      title: "The State of Baby Names in 2025: Where Style, Meaning, and Culture Collide",
+      description: "From Zohran to Amy, 2025 baby names reveal two powerful trends: parents chasing bold mythic energy and others seeking calm, grounded comfort. Explore the top names and cultural forces shaping this unforgettable naming year.",
+      date: "January 2, 2026",
+      readTime: "8 min read",
+      category: "Naming Trends",
+    },
     {
       slug: "names-meaning-strength-hope-resilience",
       title: "20 Baby Names That Mean Strength, Hope & Resilience",
