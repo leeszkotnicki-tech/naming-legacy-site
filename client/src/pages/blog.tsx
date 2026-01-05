@@ -8,12 +8,20 @@ const blogSeoProps = {
   title: "Baby Naming Secrets: Cultural Stories, Science & Expert Tips | Naming Legacy Blog",
   description: "Why do some names age badly? What do Indian naming ceremonies involve? How does your baby's name affect their life? Discover research-backed insights and cultural deep dives.",
   ogTitle: "The Baby Naming Blog Parents Actually Want to Read",
-  ogDescription: "28 in-depth articles on naming traditions, cultural meanings, and the psychology behind names. No fluff - just fascinating insights.",
+  ogDescription: "29 in-depth articles on naming traditions, cultural meanings, and the psychology behind names. No fluff - just fascinating insights.",
   canonical: "https://naminglegacy.com/blog"
 };
 
 export default function Blog() {
   const articles = [
+    {
+      slug: "pop-culture-baby-names-2025",
+      title: "From Feed to First Breath: Why Pop Culture is Dominating the 2025 Nursery",
+      description: "Discover how Wicked, Taylor Swift, and viral moments are shaping 2025 baby names. From Galinda to Lavender, explore the Screen-to-Crib Pipeline and learn the pros and cons of pop culture naming.",
+      date: "January 5, 2026",
+      readTime: "7 min read",
+      category: "Naming Trends",
+    },
     {
       slug: "state-of-baby-names-2025",
       title: "The State of Baby Names in 2025: Where Style, Meaning, and Culture Collide",
