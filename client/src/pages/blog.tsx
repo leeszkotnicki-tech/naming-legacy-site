@@ -8,12 +8,20 @@ const blogSeoProps = {
   title: "Baby Naming Secrets: Cultural Stories, Science & Expert Tips | Naming Legacy Blog",
   description: "Why do some names age badly? What do Indian naming ceremonies involve? How does your baby's name affect their life? Discover research-backed insights and cultural deep dives.",
   ogTitle: "The Baby Naming Blog Parents Actually Want to Read",
-  ogDescription: "29 in-depth articles on naming traditions, cultural meanings, and the psychology behind names. No fluff - just fascinating insights.",
+  ogDescription: "30 in-depth articles on naming traditions, cultural meanings, and the psychology behind names. No fluff - just fascinating insights.",
   canonical: "https://naminglegacy.com/blog"
 };
 
 export default function Blog() {
   const articles = [
+    {
+      slug: "sibling-naming-strategies-architecture-of-identity",
+      title: "The Architecture of Identity: A Comprehensive Onomastic Analysis of Sibling Naming Strategies",
+      description: "An in-depth exploration of how modern families curate harmonious sibling name sets—balancing phonology, psychology, and cultural identity.",
+      date: "January 6, 2026",
+      readTime: "18 min read",
+      category: "Onomastics",
+    },
     {
       slug: "pop-culture-baby-names-2025",
       title: "From Feed to First Breath: Why Pop Culture is Dominating the 2025 Nursery",
