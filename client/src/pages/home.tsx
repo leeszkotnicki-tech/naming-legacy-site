@@ -1,10 +1,12 @@
+import { useState } from "react";
 import { useTheme } from "next-themes";
 import { Link } from "wouter";
-import { Sun, Moon, MessageSquare, Zap, Settings, Shield, Download, Heart, Lightbulb, Twitter, Github } from "lucide-react";
+import { Sun, Moon, MessageSquare, Zap, Settings, Shield, Download, Heart, Lightbulb, Twitter, Github, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { NameGenerator } from "@/components/name-generator";
 import { SEO } from "@/components/seo";
+import { Sheet, SheetContent, SheetTrigger, SheetClose } from "@/components/ui/sheet";
 
 export default function Home() {
   const { theme, setTheme } = useTheme();
@@ -115,7 +117,7 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Navigation Links */}
+            {/* Navigation Links - Desktop */}
             <nav className="hidden md:flex items-center gap-6">
               <Link href="/blog" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors" data-testid="nav-link-blog">
                 Blog
@@ -128,18 +130,59 @@ export default function Home() {
               </Link>
             </nav>
 
-            {/* Dark Mode Toggle */}
-            <Button
-              variant="ghost"
-              size="sm"
-              onClick={toggleDarkMode}
-              className="p-2 rounded-lg hover:bg-accent transition-colors"
-              data-testid="button-toggle-theme"
-            >
-              <Sun className="w-5 h-5 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
-              <Moon className="absolute w-5 h-5 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
-              <span className="sr-only">Toggle theme</span>
-            </Button>
+            <div className="flex items-center gap-2">
+              {/* Dark Mode Toggle */}
+              <Button
+                variant="ghost"
+                size="sm"
+                onClick={toggleDarkMode}
+                className="p-2 rounded-lg hover:bg-accent transition-colors"
+                data-testid="button-toggle-theme"
+              >
+                <Sun className="w-5 h-5 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
+                <Moon className="absolute w-5 h-5 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
+                <span className="sr-only">Toggle theme</span>
+              </Button>
+
+              {/* Mobile Menu */}
+              <Sheet>
+                <SheetTrigger asChild>
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    className="p-2 rounded-lg hover:bg-accent transition-colors md:hidden"
+                    data-testid="button-mobile-menu"
+                  >
+                    <Menu className="w-5 h-5" />
+                    <span className="sr-only">Open menu</span>
+                  </Button>
+                </SheetTrigger>
+                <SheetContent side="right" className="w-[280px] sm:w-[320px]">
+                  <nav className="flex flex-col gap-4 mt-8">
+                    <SheetClose asChild>
+                      <Link href="/" className="flex items-center gap-3 text-lg font-medium text-foreground hover:text-primary transition-colors py-2" data-testid="mobile-nav-home">
+                        Home
+                      </Link>
+                    </SheetClose>
+                    <SheetClose asChild>
+                      <Link href="/blog" className="flex items-center gap-3 text-lg font-medium text-foreground hover:text-primary transition-colors py-2" data-testid="mobile-nav-blog">
+                        Blog
+                      </Link>
+                    </SheetClose>
+                    <SheetClose asChild>
+                      <Link href="/about" className="flex items-center gap-3 text-lg font-medium text-foreground hover:text-primary transition-colors py-2" data-testid="mobile-nav-about">
+                        About
+                      </Link>
+                    </SheetClose>
+                    <SheetClose asChild>
+                      <Link href="/faq" className="flex items-center gap-3 text-lg font-medium text-foreground hover:text-primary transition-colors py-2" data-testid="mobile-nav-faq">
+                        FAQ
+                      </Link>
+                    </SheetClose>
+                  </nav>
+                </SheetContent>
+              </Sheet>
+            </div>
           </div>
         </div>
       </header>
