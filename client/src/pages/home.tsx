@@ -322,6 +322,8 @@ export default function Home() {
               <ul className="space-y-2 text-sm">
                 <li><Link href="/about" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-about">About Us</Link></li>
                 <li><Link href="/blog" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-blog">Blog & Guides</Link></li>
+                <li><Link href="/editorial-guidelines" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-editorial">Editorial Guidelines</Link></li>
+                <li><Link href="/research-methodology" className="text-muted-foreground hover:text-foreground transition-colors" data-testid="link-research">Research Methodology</Link></li>
                 <li>
                   <a 
                     href="#categories" 

@@ -49,6 +49,8 @@ import BiblicalCulture from "./pages/cultures/biblical";
 import EnglishAmericanCulture from "./pages/cultures/english-american";
 import NotFound from "./pages/not-found";
 import AdvertisingDisclosure from "./pages/advertising-disclosure";
+import EditorialGuidelines from "./pages/editorial-guidelines";
+import ResearchMethodology from "./pages/research-methodology";
 
 function Router() {
   return (
@@ -97,6 +99,8 @@ function Router() {
       <Route path="/terms" component={Terms} />
       <Route path="/faq" component={FAQ} />
       <Route path="/advertising-disclosure" component={AdvertisingDisclosure} />
+      <Route path="/editorial-guidelines" component={EditorialGuidelines} />
+      <Route path="/research-methodology" component={ResearchMethodology} />
       <Route component={NotFound} />
     </Switch>
   );
