@@ -262,8 +262,8 @@ export default function About() {
             <div className="bg-muted/30 rounded-lg p-6">
               <p className="text-muted-foreground mb-2">
                 <strong>Email:</strong>{" "}
-                <a href="mailto:hello@naminglegacy.com" className="text-primary hover:underline" data-testid="link-contact-email">
-                  hello@naminglegacy.com
+                <a href="mailto:leeszkotnicki@gmail.com" className="text-primary hover:underline" data-testid="link-contact-email">
+                  leeszkotnicki@gmail.com
                 </a>
               </p>
               <p className="text-sm text-muted-foreground">

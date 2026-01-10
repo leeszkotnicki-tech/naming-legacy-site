@@ -197,12 +197,12 @@ export default function ResearchMethodology() {
 
           <h2>Community Feedback</h2>
           <p>
-            We welcome input from cultural community members, linguists, and parents who can help us improve accuracy. If you have expertise in any of our covered traditions and notice an error or have suggestions, please contact us at <a href="mailto:hello@naminglegacy.com" className="text-primary hover:underline">hello@naminglegacy.com</a>.
+            We welcome input from cultural community members, linguists, and parents who can help us improve accuracy. If you have expertise in any of our covered traditions and notice an error or have suggestions, please contact us at <a href="mailto:leeszkotnicki@gmail.com" className="text-primary hover:underline">leeszkotnicki@gmail.com</a>.
           </p>
 
           <div className="border-t border-border pt-8 mt-8">
             <p className="text-sm text-muted-foreground">
-              Our commitment to rigorous research reflects our respect for the families we serve and the cultures whose traditions we document. For questions about our methodology, please <a href="mailto:hello@naminglegacy.com" className="text-primary hover:underline">contact us</a>.
+              Our commitment to rigorous research reflects our respect for the families we serve and the cultures whose traditions we document. For questions about our methodology, please <a href="mailto:leeszkotnicki@gmail.com" className="text-primary hover:underline">contact us</a>.
             </p>
           </div>
         </article>

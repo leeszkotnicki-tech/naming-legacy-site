@@ -142,7 +142,7 @@ export default function EditorialGuidelines() {
             <li>Thank readers who help us improve accuracy</li>
           </ul>
           <p>
-            To report an error or suggest a correction, please email us at <a href="mailto:hello@naminglegacy.com" className="text-primary hover:underline">hello@naminglegacy.com</a>.
+            To report an error or suggest a correction, please email us at <a href="mailto:leeszkotnicki@gmail.com" className="text-primary hover:underline">leeszkotnicki@gmail.com</a>.
           </p>
 
           <h2>Content Updates</h2>
@@ -158,7 +158,7 @@ export default function EditorialGuidelines() {
 
           <div className="border-t border-border pt-8 mt-8">
             <p className="text-sm text-muted-foreground">
-              These guidelines reflect our commitment to serving families with integrity. If you have questions about our editorial practices, please <a href="mailto:hello@naminglegacy.com" className="text-primary hover:underline">contact us</a>.
+              These guidelines reflect our commitment to serving families with integrity. If you have questions about our editorial practices, please <a href="mailto:leeszkotnicki@gmail.com" className="text-primary hover:underline">contact us</a>.
             </p>
           </div>
         </article>

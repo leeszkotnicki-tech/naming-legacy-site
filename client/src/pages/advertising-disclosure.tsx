@@ -135,8 +135,8 @@ export default function AdvertisingDisclosure() {
           </p>
           <div className="bg-muted/30 rounded-lg p-4 my-4 flex items-center gap-3">
             <Mail className="w-5 h-5 text-primary" />
-            <a href="mailto:hello@naminglegacy.com" className="text-primary hover:underline" data-testid="link-contact-email">
-              hello@naminglegacy.com
+            <a href="mailto:leeszkotnicki@gmail.com" className="text-primary hover:underline" data-testid="link-contact-email">
+              leeszkotnicki@gmail.com
             </a>
           </div>
 
