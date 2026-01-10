@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import irishNamingImage from "@assets/generated_images/irish_celtic_naming_traditions.png";
 
 export default function WhispersEmeraldIsleIrishNames() {
   return (
@@ -36,6 +37,17 @@ export default function WhispersEmeraldIsleIrishNames() {
           </h1>
           <AuthorByline date="October 29, 2025" readTime="18 min read" />
         </header>
+
+        <figure className="my-8">
+          <img 
+            src={irishNamingImage} 
+            alt="Mystical Irish Celtic scene with intricate knotwork patterns, rolling green hills, and ancient stone circles representing the magic of Irish naming traditions"
+            className="w-full rounded-lg shadow-lg"
+          />
+          <figcaption className="text-center text-sm text-muted-foreground mt-3">
+            The magic of Irish names: where myth meets meaning
+          </figcaption>
+        </figure>
 
         <div className="prose prose-lg dark:prose-invert max-w-none">
           <p className="text-xl text-muted-foreground leading-relaxed">

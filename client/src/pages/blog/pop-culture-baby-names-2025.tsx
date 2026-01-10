@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import popCultureImage from "@assets/generated_images/pop_culture_baby_names_trend.png";
 
 export default function PopCultureBabyNames2025() {
   return (
@@ -39,6 +40,17 @@ export default function PopCultureBabyNames2025() {
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">From Feed to First Breath: Why Pop Culture is Dominating the 2025 Nursery</h1>
           
           <AuthorByline date="January 5, 2026" readTime="7 min read" />
+
+          <figure className="my-8">
+            <img 
+              src={popCultureImage} 
+              alt="Modern pop culture aesthetic collage with film reels, musical notes, and trending elements representing the influence of entertainment on baby naming trends"
+              className="w-full rounded-lg shadow-lg"
+            />
+            <figcaption className="text-center text-sm text-muted-foreground mt-3">
+              How movies, music, and viral moments are shaping the 2025 baby name landscape
+            </figcaption>
+          </figure>
 
           <p className="lead text-xl text-muted-foreground mb-8">
             In 2025, the line between our "For You Page" and the birth certificate has officially vanished. We've moved past the era of simply naming a baby after a favorite character. Today, we are living in the Screen-to-Crib Pipeline, where viral moments, musical aesthetics, and cinematic universes aren't just inspirations—they are the primary engines of the Social Security Administration's registry.

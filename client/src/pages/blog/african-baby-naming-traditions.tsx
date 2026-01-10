@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import africanHeritageImage from "@assets/generated_images/african_naming_heritage_art.png";
 
 export default function AfricanBabyNamingTraditions() {
   return (
@@ -36,6 +37,17 @@ export default function AfricanBabyNamingTraditions() {
           </h1>
           <AuthorByline date="October 26, 2025" readTime="25 min read" />
         </header>
+
+        <figure className="my-8">
+          <img 
+            src={africanHeritageImage} 
+            alt="Vibrant African landscape at sunset with acacia trees and traditional African patterns representing the rich diversity of African naming heritage"
+            className="w-full rounded-lg shadow-lg"
+          />
+          <figcaption className="text-center text-sm text-muted-foreground mt-3">
+            Africa's rich naming traditions: a tapestry of cultures and meanings
+          </figcaption>
+        </figure>
 
         <div className="prose prose-lg dark:prose-invert max-w-none">
           <p className="text-xl text-muted-foreground leading-relaxed">

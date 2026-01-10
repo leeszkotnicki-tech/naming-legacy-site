@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import chineseNamingImage from "@assets/generated_images/chinese_naming_traditions_art.png";
 
 export default function ChineseBabyNamesTraditionTrends() {
   return (
@@ -39,6 +40,17 @@ export default function ChineseBabyNamesTraditionTrends() {
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Chinese Baby Names: Tradition, Trends and Tips for Parents</h1>
           
           <AuthorByline date="October 21, 2025" readTime="13 min read" />
+
+          <figure className="my-8">
+            <img 
+              src={chineseNamingImage} 
+              alt="Beautiful Chinese scene with red lanterns, traditional ink painting elements, plum blossoms, and calligraphy representing the art of Chinese naming"
+              className="w-full rounded-lg shadow-lg"
+            />
+            <figcaption className="text-center text-sm text-muted-foreground mt-3">
+              The art of Chinese naming: where tradition meets aspiration
+            </figcaption>
+          </figure>
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Choosing a name is one of the most meaningful decisions new parents make. In China, this decision carries particular cultural weight because a name is believed to influence a child's fortunes and reflects the family's hopes for their future. Many Chinese parents feel a strong sense of responsibility when choosing a child's name and believe that a good name will bring luck and happiness.

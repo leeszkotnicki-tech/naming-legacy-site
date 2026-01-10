@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import biblicalNamesImage from "@assets/generated_images/biblical_names_heritage_art.png";
 
 export default function SacredEchoesBiblicalNames() {
   return (
@@ -36,6 +37,17 @@ export default function SacredEchoesBiblicalNames() {
           </h1>
           <AuthorByline date="October 30, 2025" readTime="20 min read" />
         </header>
+
+        <figure className="my-8">
+          <img 
+            src={biblicalNamesImage} 
+            alt="Ancient Bible with golden light emanating from pages, olive branches, and a dove in flight representing the sacred heritage of biblical names"
+            className="w-full rounded-lg shadow-lg"
+          />
+          <figcaption className="text-center text-sm text-muted-foreground mt-3">
+            Sacred echoes: names that carry the weight of biblical stories
+          </figcaption>
+        </figure>
 
         <div className="prose prose-lg dark:prose-invert max-w-none">
           <p className="text-xl text-muted-foreground leading-relaxed">

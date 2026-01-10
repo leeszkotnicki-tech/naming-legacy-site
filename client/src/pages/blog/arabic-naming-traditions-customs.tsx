@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import arabicNamingImage from "@assets/generated_images/arabic_naming_traditions_art.png";
 
 export default function ArabicNamingTraditionsCustoms() {
   return (
@@ -39,6 +40,17 @@ export default function ArabicNamingTraditionsCustoms() {
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Arabic Naming Traditions and Customs Explained</h1>
           
           <AuthorByline date="October 3, 2025" readTime="7 min read" />
+
+          <figure className="my-8">
+            <img 
+              src={arabicNamingImage} 
+              alt="Beautiful Arabic calligraphy with Islamic geometric patterns and desert landscape silhouette representing the rich heritage of Arabic naming traditions"
+              className="w-full rounded-lg shadow-lg"
+            />
+            <figcaption className="text-center text-sm text-muted-foreground mt-3">
+              The artistry of Arabic naming: where calligraphy meets devotion
+            </figcaption>
+          </figure>
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Arabic naming traditions reflect centuries of cultural heritage, religious devotion, and familial pride. Understanding these customs reveals a sophisticated system where names do more than identify—they connect individuals to family lineage, express faith, and carry profound meanings that shape identity across generations.

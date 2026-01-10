@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import siblingHarmonyImage from "@assets/generated_images/sibling_name_harmony_concept_art.png";
 
 export default function SiblingNamingStrategies() {
   return (
@@ -39,6 +40,17 @@ export default function SiblingNamingStrategies() {
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">The Architecture of Identity: A Comprehensive Onomastic Analysis of Sibling Naming Strategies</h1>
           
           <AuthorByline date="January 6, 2026" readTime="18 min read" />
+
+          <figure className="my-8">
+            <img 
+              src={siblingHarmonyImage} 
+              alt="Abstract visualization of sibling name harmony with interconnected musical notes and flowing ribbons representing the balance between individuality and family cohesion"
+              className="w-full rounded-lg shadow-lg"
+            />
+            <figcaption className="text-center text-sm text-muted-foreground mt-3">
+              The art of sibling naming: creating harmony while preserving individual identity
+            </figcaption>
+          </figure>
 
           <p className="lead text-xl text-muted-foreground mb-8">
             In the modern era, naming siblings has evolved into a deliberate act of identity architecture. Parents now design "sibsets" that sound harmonious, reflect shared heritage, and express aesthetic unity—without erasing individuality. This comprehensive analysis unpacks the phonological, psychological, and cultural mechanics behind cohesive sibling naming.

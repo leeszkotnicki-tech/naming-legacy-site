@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import babyNameTrendsImage from "@assets/generated_images/baby_name_trends_2025_visual.png";
 
 export default function StateOfBabyNames2025() {
   return (
@@ -39,6 +40,17 @@ export default function StateOfBabyNames2025() {
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">The State of Baby Names in 2025: Where Style, Meaning, and Culture Collide</h1>
           
           <AuthorByline date="January 2, 2026" readTime="8 min read" />
+
+          <figure className="my-8">
+            <img 
+              src={babyNameTrendsImage} 
+              alt="Data visualization infographic showing trending baby names with modern gradient colors representing 2025 naming statistics and trends"
+              className="w-full rounded-lg shadow-lg"
+            />
+            <figcaption className="text-center text-sm text-muted-foreground mt-3">
+              The 2025 baby naming landscape: where bold meets calm
+            </figcaption>
+          </figure>
 
           <p className="lead text-xl text-muted-foreground mb-8">
             If 2024 was the year of cozy nostalgia, 2025 is the year of the great naming split. Parents are torn between two impulses — drama and daring versus peace and protection. The result? A baby-naming landscape that's expressive, diverse, and deeply personal.

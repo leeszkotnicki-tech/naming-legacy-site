@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import japaneseNamingImage from "@assets/generated_images/japanese_kanji_naming_art.png";
 
 export default function JapaneseKanjiBabyNamesGuide() {
   return (
@@ -39,6 +40,17 @@ export default function JapaneseKanjiBabyNamesGuide() {
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Japanese Baby Names: A Guide to Kanji Characters</h1>
           
           <AuthorByline date="October 3, 2025" readTime="9 min read" />
+
+          <figure className="my-8">
+            <img 
+              src={japaneseNamingImage} 
+              alt="Elegant Japanese scene with kanji calligraphy, cherry blossoms, and traditional ink painting elements representing the art of Japanese naming"
+              className="w-full rounded-lg shadow-lg"
+            />
+            <figcaption className="text-center text-sm text-muted-foreground mt-3">
+              The art of Japanese naming: where calligraphy meets meaning
+            </figcaption>
+          </figure>
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Japanese naming traditions represent a unique fusion of art, language, and philosophy. Through the elegant system of Kanji characters, Japanese names can convey complex meanings, seasonal associations, and aesthetic values that reflect the culture's deep appreciation for nature, harmony, and beauty.

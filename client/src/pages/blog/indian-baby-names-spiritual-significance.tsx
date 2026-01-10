@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import indianSpiritualImage from "@assets/generated_images/indian_spiritual_naming_traditions.png";
 
 export default function IndianBabyNamesSpiritualSignificance() {
   return (
@@ -39,6 +40,17 @@ export default function IndianBabyNamesSpiritualSignificance() {
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">Indian Baby Names: Understanding Spiritual Significance</h1>
           
           <AuthorByline date="October 3, 2025" readTime="10 min read" />
+
+          <figure className="my-8">
+            <img 
+              src={indianSpiritualImage} 
+              alt="Serene spiritual scene with Indian temple elements, lotus flowers, and sacred geometry patterns representing the divine tradition of Indian naming"
+              className="w-full rounded-lg shadow-lg"
+            />
+            <figcaption className="text-center text-sm text-muted-foreground mt-3">
+              The sacred art of Indian naming: where spirituality meets identity
+            </figcaption>
+          </figure>
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Indian naming traditions represent one of the world's most ancient and spiritually rich systems of nomenclature. With roots stretching back thousands of years through Sanskrit, Hindu philosophy, and diverse regional cultures, Indian names carry profound meanings that often reflect spiritual aspirations, divine qualities, and cosmic principles.

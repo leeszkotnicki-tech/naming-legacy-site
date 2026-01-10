@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import worldCulturesImage from "@assets/generated_images/eight_world_cultures_mosaic_design.png";
 
 export default function ChoosingCulturallySignificantBabyName() {
   return (
@@ -39,6 +40,17 @@ export default function ChoosingCulturallySignificantBabyName() {
           <h1 className="text-4xl sm:text-5xl font-bold mb-4">How to Choose a Culturally Significant Baby Name</h1>
           
           <AuthorByline date="October 3, 2025" readTime="8 min read" />
+
+          <figure className="my-8">
+            <img 
+              src={worldCulturesImage} 
+              alt="Cultural mosaic showing eight world cultures through symbolic elements including Indian mandala, Chinese lantern, Japanese cherry blossom, Arabic geometric pattern, African kente cloth, Irish celtic knot, open Bible, and British crown"
+              className="w-full rounded-lg shadow-lg"
+            />
+            <figcaption className="text-center text-sm text-muted-foreground mt-3">
+              Eight rich cultural traditions: each offering unique naming inspiration
+            </figcaption>
+          </figure>
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Choosing a name for your baby is one of the most meaningful decisions you'll make as a parent. When you opt for a culturally significant name, you're not just selecting a label—you're giving your child a connection to heritage, history, and identity that will last a lifetime.
