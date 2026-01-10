@@ -48,6 +48,7 @@ import IrishCulture from "./pages/cultures/irish";
 import BiblicalCulture from "./pages/cultures/biblical";
 import EnglishAmericanCulture from "./pages/cultures/english-american";
 import NotFound from "./pages/not-found";
+import AdvertisingDisclosure from "./pages/advertising-disclosure";
 
 function Router() {
   return (
@@ -95,6 +96,7 @@ function Router() {
       <Route path="/privacy" component={Privacy} />
       <Route path="/terms" component={Terms} />
       <Route path="/faq" component={FAQ} />
+      <Route path="/advertising-disclosure" component={AdvertisingDisclosure} />
       <Route component={NotFound} />
     </Switch>
   );
