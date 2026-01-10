@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { ArrowLeft, Heart, Globe, Shield, BookOpen, Users, Sparkles } from "lucide-react";
+import { ArrowLeft, Heart, Globe, Shield, BookOpen, Users, Sparkles, Mail } from "lucide-react";
 import { SEO } from "@/components/seo";
 
 export default function About() {
@@ -249,6 +249,27 @@ export default function About() {
             <p className="text-muted-foreground leading-relaxed">
               Thank you for choosing Naming Legacy as your companion in this meaningful journey. We're honored to help you find the perfect name for your little one.
             </p>
+          </section>
+
+          <section className="mb-12">
+            <h2 className="text-3xl font-bold mb-4 flex items-center gap-2">
+              <Mail className="w-8 h-8 text-primary" />
+              Contact Us
+            </h2>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              We love hearing from our community! Whether you have a question, feedback, or want to suggest a name for our database, we'd love to hear from you.
+            </p>
+            <div className="bg-muted/30 rounded-lg p-6">
+              <p className="text-muted-foreground mb-2">
+                <strong>Email:</strong>{" "}
+                <a href="mailto:hello@naminglegacy.com" className="text-primary hover:underline" data-testid="link-contact-email">
+                  hello@naminglegacy.com
+                </a>
+              </p>
+              <p className="text-sm text-muted-foreground">
+                We typically respond within 48 hours.
+              </p>
+            </div>
           </section>
 
           <div className="bg-gradient-to-r from-primary/10 to-secondary/10 border border-primary/20 rounded-lg p-8 text-center">
