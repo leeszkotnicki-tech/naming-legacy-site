@@ -15,6 +15,14 @@ const blogSeoProps = {
 export default function Blog() {
   const articles = [
     {
+      slug: "survivalist-journal-dad-blog-renaissance",
+      title: "The Survivalist's Journal: The Architecture of Chaos, Humor, and the Dad Blog Renaissance",
+      description: "Explore how chaos, humor, and authenticity are reshaping parenting blogs in 2025. From the dad blog renaissance to SEO strategies for honest parenting content.",
+      date: "January 13, 2026",
+      readTime: "8 min read",
+      category: "Parenting Trends",
+    },
+    {
       slug: "sibling-naming-strategies-architecture-of-identity",
       title: "The Architecture of Identity: A Comprehensive Onomastic Analysis of Sibling Naming Strategies",
       description: "An in-depth exploration of how modern families curate harmonious sibling name sets—balancing phonology, psychology, and cultural identity.",

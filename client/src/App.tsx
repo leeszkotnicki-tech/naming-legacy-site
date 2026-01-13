@@ -39,6 +39,7 @@ import NamesMeaningStrengthHopeResilience from "./pages/blog/names-meaning-stren
 import StateOfBabyNames2025 from "./pages/blog/state-of-baby-names-2025";
 import PopCultureBabyNames2025 from "./pages/blog/pop-culture-baby-names-2025";
 import SiblingNamingStrategies from "./pages/blog/sibling-naming-strategies-architecture-of-identity";
+import SurvivalistJournalDadBlogRenaissance from "./pages/blog/survivalist-journal-dad-blog-renaissance";
 import IndianCulture from "./pages/cultures/indian";
 import ChineseCulture from "./pages/cultures/chinese";
 import JapaneseCulture from "./pages/cultures/japanese";
@@ -87,6 +88,7 @@ function Router() {
       <Route path="/blog/state-of-baby-names-2025" component={StateOfBabyNames2025} />
       <Route path="/blog/pop-culture-baby-names-2025" component={PopCultureBabyNames2025} />
       <Route path="/blog/sibling-naming-strategies-architecture-of-identity" component={SiblingNamingStrategies} />
+      <Route path="/blog/survivalist-journal-dad-blog-renaissance" component={SurvivalistJournalDadBlogRenaissance} />
       <Route path="/cultures/indian" component={IndianCulture} />
       <Route path="/cultures/chinese" component={ChineseCulture} />
       <Route path="/cultures/japanese" component={JapaneseCulture} />
