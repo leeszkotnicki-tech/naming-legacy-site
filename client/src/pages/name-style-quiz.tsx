@@ -50,6 +50,16 @@ const questions: Question[] = [
   },
   {
     id: 3,
+    question: "Do you want to stay within a specific cultural tradition?",
+    options: [
+      { text: "Yes—it's important our child's name reflects our heritage", scores: { heritage: 3, classic: 1 } },
+      { text: "We'd like to honor our roots but are open to similar cultures", scores: { heritage: 2, spiritual: 1 } },
+      { text: "We're open to any culture—the right name matters more than origin", scores: { unique: 2, modern: 1 } },
+      { text: "We want to explore cultures different from our own", scores: { creative: 2, unique: 1 } },
+    ],
+  },
+  {
+    id: 4,
     question: "What's most important when choosing a name?",
     options: [
       { text: "It honors family history or cultural roots", scores: { heritage: 2, classic: 1 } },
@@ -59,7 +69,7 @@ const questions: Question[] = [
     ],
   },
   {
-    id: 4,
+    id: 5,
     question: "How do you feel about names with religious or spiritual significance?",
     options: [
       { text: "Love them—faith and meaning are central to our family", scores: { spiritual: 2, heritage: 1 } },
@@ -69,7 +79,7 @@ const questions: Question[] = [
     ],
   },
   {
-    id: 5,
+    id: 6,
     question: "Which name length do you prefer?",
     options: [
       { text: "Short and punchy (1-2 syllables)", scores: { bold: 2, modern: 1 } },
@@ -79,7 +89,7 @@ const questions: Question[] = [
     ],
   },
   {
-    id: 6,
+    id: 7,
     question: "Your child's name should be...",
     options: [
       { text: "Easy to spell and pronounce anywhere in the world", scores: { modern: 2, classic: 1 } },
@@ -89,7 +99,7 @@ const questions: Question[] = [
     ],
   },
   {
-    id: 7,
+    id: 8,
     question: "Pick a word that resonates with you:",
     options: [
       { text: "Legacy", scores: { heritage: 2, classic: 1 } },
@@ -99,7 +109,7 @@ const questions: Question[] = [
     ],
   },
   {
-    id: 8,
+    id: 9,
     question: "How do you feel about names that are currently trending?",
     options: [
       { text: "Love them—popular for a reason!", scores: { modern: 2, classic: 1 } },
