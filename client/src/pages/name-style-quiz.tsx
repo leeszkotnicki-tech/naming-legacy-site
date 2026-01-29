@@ -13,6 +13,7 @@ interface Question {
   options: {
     text: string;
     scores: Record<string, number>;
+    culture?: string | null;
   }[];
 }
 
@@ -50,12 +51,17 @@ const questions: Question[] = [
   },
   {
     id: 3,
-    question: "Do you want to stay within a specific cultural tradition?",
+    question: "Which cultural tradition do you want your baby's name to come from?",
     options: [
-      { text: "Yes—it's important our child's name reflects our heritage", scores: { heritage: 3, classic: 1 } },
-      { text: "We'd like to honor our roots but are open to similar cultures", scores: { heritage: 2, spiritual: 1 } },
-      { text: "We're open to any culture—the right name matters more than origin", scores: { unique: 2, modern: 1 } },
-      { text: "We want to explore cultures different from our own", scores: { creative: 2, unique: 1 } },
+      { text: "Indian", scores: { heritage: 2 }, culture: "Indian" },
+      { text: "Chinese", scores: { heritage: 2 }, culture: "Chinese" },
+      { text: "Japanese", scores: { heritage: 2, nature: 1 }, culture: "Japanese" },
+      { text: "Arabic", scores: { heritage: 2, spiritual: 1 }, culture: "Arabic" },
+      { text: "African", scores: { heritage: 2, bold: 1 }, culture: "African" },
+      { text: "Irish", scores: { heritage: 2, nature: 1 }, culture: "Irish" },
+      { text: "Biblical", scores: { heritage: 2, spiritual: 2 }, culture: "Biblical" },
+      { text: "English/American", scores: { classic: 2, modern: 1 }, culture: "English/American" },
+      { text: "I'm open to names from any culture", scores: { unique: 1, modern: 1 }, culture: null },
     ],
   },
   {
@@ -248,10 +254,16 @@ export default function NameStyleQuiz() {
   const [scores, setScores] = useState<Record<string, number>>({});
   const [showResults, setShowResults] = useState(false);
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
+  const [selectedCulture, setSelectedCulture] = useState<string | null>(null);
 
   const handleAnswer = (optionIndex: number) => {
     setSelectedOption(optionIndex);
     const option = questions[currentQuestion].options[optionIndex];
+    
+    // Check if this question has culture options (question 3)
+    if ('culture' in option) {
+      setSelectedCulture(option.culture || null);
+    }
     
     setTimeout(() => {
       const newScores = { ...scores };
@@ -289,6 +301,77 @@ export default function NameStyleQuiz() {
     setScores({});
     setShowResults(false);
     setSelectedOption(null);
+    setSelectedCulture(null);
+  };
+
+  // Get recommended categories based on user's culture selection
+  const getRecommendedCategories = (): string[] => {
+    if (selectedCulture) {
+      // User selected a specific culture - prioritize that culture
+      return [selectedCulture];
+    }
+    // User is open to any culture - use the style's default recommendations
+    return getTopStyle().recommendedCategories;
+  };
+
+  // Culture-specific sample names
+  const cultureSampleNames: Record<string, { name: string; meaning: string; origin: string }[]> = {
+    "Indian": [
+      { name: "Arjun", meaning: "Bright, shining warrior", origin: "Sanskrit" },
+      { name: "Priya", meaning: "Beloved, dear one", origin: "Sanskrit" },
+      { name: "Aarav", meaning: "Peaceful, calm", origin: "Sanskrit" },
+      { name: "Ananya", meaning: "Unique, matchless", origin: "Sanskrit" },
+    ],
+    "Chinese": [
+      { name: "Wei", meaning: "Greatness, power", origin: "Chinese" },
+      { name: "Mei", meaning: "Beautiful, plum blossom", origin: "Chinese" },
+      { name: "Chen", meaning: "Dawn, morning", origin: "Chinese" },
+      { name: "Ling", meaning: "Spirit, soul", origin: "Chinese" },
+    ],
+    "Japanese": [
+      { name: "Haruki", meaning: "Shining sun", origin: "Japanese" },
+      { name: "Sakura", meaning: "Cherry blossom", origin: "Japanese" },
+      { name: "Yuki", meaning: "Snow, happiness", origin: "Japanese" },
+      { name: "Kenji", meaning: "Wise second son", origin: "Japanese" },
+    ],
+    "Arabic": [
+      { name: "Omar", meaning: "Flourishing, long-lived", origin: "Arabic" },
+      { name: "Fatima", meaning: "Captivating, one who abstains", origin: "Arabic" },
+      { name: "Zayn", meaning: "Beauty, grace", origin: "Arabic" },
+      { name: "Layla", meaning: "Night, dark beauty", origin: "Arabic" },
+    ],
+    "African": [
+      { name: "Kwame", meaning: "Born on Saturday", origin: "Akan (Ghana)" },
+      { name: "Amara", meaning: "Grace, eternal", origin: "Igbo (Nigeria)" },
+      { name: "Zuri", meaning: "Beautiful", origin: "Swahili" },
+      { name: "Jabari", meaning: "Brave one", origin: "Swahili" },
+    ],
+    "Irish": [
+      { name: "Liam", meaning: "Strong-willed warrior", origin: "Irish Gaelic" },
+      { name: "Saoirse", meaning: "Freedom, liberty", origin: "Irish Gaelic" },
+      { name: "Declan", meaning: "Full of goodness", origin: "Irish Gaelic" },
+      { name: "Niamh", meaning: "Bright, radiant", origin: "Irish Gaelic" },
+    ],
+    "Biblical": [
+      { name: "Elijah", meaning: "My God is Yahweh", origin: "Hebrew" },
+      { name: "Naomi", meaning: "Pleasantness", origin: "Hebrew" },
+      { name: "Gabriel", meaning: "God is my strength", origin: "Hebrew" },
+      { name: "Ruth", meaning: "Compassionate friend", origin: "Hebrew" },
+    ],
+    "English/American": [
+      { name: "Charlotte", meaning: "Free woman", origin: "French/English" },
+      { name: "William", meaning: "Resolute protector", origin: "Germanic/English" },
+      { name: "Emma", meaning: "Whole, universal", origin: "Germanic/English" },
+      { name: "James", meaning: "Supplanter", origin: "Hebrew/English" },
+    ],
+  };
+
+  // Get sample names based on selected culture or style
+  const getSampleNames = () => {
+    if (selectedCulture && cultureSampleNames[selectedCulture]) {
+      return cultureSampleNames[selectedCulture];
+    }
+    return getTopStyle().sampleNames;
   };
 
   const progress = ((currentQuestion + 1) / questions.length) * 100;
@@ -402,9 +485,11 @@ export default function NameStyleQuiz() {
                 </div>
 
                 <div>
-                  <h3 className="font-semibold mb-3">Recommended Categories for You:</h3>
+                  <h3 className="font-semibold mb-3">
+                    {selectedCulture ? "Your Chosen Cultural Tradition:" : "Recommended Categories for You:"}
+                  </h3>
                   <div className="flex flex-wrap gap-2">
-                    {getTopStyle().recommendedCategories.map((category, index) => {
+                    {getRecommendedCategories().map((category, index) => {
                       const categorySlug = category.toLowerCase().replace(/[\/\s]+/g, "-").replace("american", "english-american");
                       return (
                         <Link
@@ -426,10 +511,10 @@ export default function NameStyleQuiz() {
               <CardContent className="p-6 sm:p-8">
                 <h3 className="text-xl font-semibold mb-4 flex items-center gap-2">
                   <Sparkles className="w-5 h-5 text-primary" />
-                  Names You'll Love
+                  {selectedCulture ? `${selectedCulture} Names You'll Love` : "Names You'll Love"}
                 </h3>
                 <div className="grid sm:grid-cols-2 gap-4">
-                  {getTopStyle().sampleNames.map((name, index) => (
+                  {getSampleNames().map((name, index) => (
                     <div
                       key={index}
                       className="p-4 rounded-lg bg-muted/30 border border-border"
