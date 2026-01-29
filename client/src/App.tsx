@@ -52,6 +52,7 @@ import NotFound from "./pages/not-found";
 import AdvertisingDisclosure from "./pages/advertising-disclosure";
 import EditorialGuidelines from "./pages/editorial-guidelines";
 import ResearchMethodology from "./pages/research-methodology";
+import NameStyleQuiz from "./pages/name-style-quiz";
 
 function Router() {
   return (
@@ -103,6 +104,7 @@ function Router() {
       <Route path="/advertising-disclosure" component={AdvertisingDisclosure} />
       <Route path="/editorial-guidelines" component={EditorialGuidelines} />
       <Route path="/research-methodology" component={ResearchMethodology} />
+      <Route path="/name-style-quiz" component={NameStyleQuiz} />
       <Route component={NotFound} />
     </Switch>
   );

@@ -119,6 +119,9 @@ export default function Home() {
 
             {/* Navigation Links - Desktop */}
             <nav className="hidden md:flex items-center gap-6">
+              <Link href="/name-style-quiz" className="text-sm font-medium text-primary hover:text-primary/80 transition-colors" data-testid="nav-link-quiz">
+                Name Quiz ✨
+              </Link>
               <Link href="/blog" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors" data-testid="nav-link-blog">
                 Blog
               </Link>
@@ -162,6 +165,11 @@ export default function Home() {
                     <SheetClose asChild>
                       <Link href="/" className="flex items-center gap-3 text-lg font-medium text-foreground hover:text-primary transition-colors py-2" data-testid="mobile-nav-home">
                         Home
+                      </Link>
+                    </SheetClose>
+                    <SheetClose asChild>
+                      <Link href="/name-style-quiz" className="flex items-center gap-3 text-lg font-medium text-primary hover:text-primary/80 transition-colors py-2" data-testid="mobile-nav-quiz">
+                        ✨ Name Style Quiz
                       </Link>
                     </SheetClose>
                     <SheetClose asChild>
@@ -218,6 +226,26 @@ export default function Home() {
               <div className="text-sm text-muted-foreground">Private & Free</div>
             </div>
           </div>
+        </section>
+
+        {/* Quiz CTA Banner */}
+        <section className="mb-12">
+          <Link href="/name-style-quiz">
+            <div className="bg-gradient-to-r from-primary/10 via-secondary/10 to-primary/10 border border-primary/20 rounded-2xl p-6 sm:p-8 hover:shadow-lg transition-all cursor-pointer group" data-testid="banner-quiz">
+              <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div className="flex items-center gap-4">
+                  <div className="text-4xl">✨</div>
+                  <div className="text-center sm:text-left">
+                    <h3 className="text-xl font-bold mb-1">Not Sure Where to Start?</h3>
+                    <p className="text-muted-foreground">Take our free 2-minute quiz to discover your unique naming style</p>
+                  </div>
+                </div>
+                <Button size="lg" className="group-hover:bg-primary/90 transition-colors whitespace-nowrap" data-testid="button-take-quiz">
+                  Take the Quiz
+                </Button>
+              </div>
+            </div>
+          </Link>
         </section>
 
         {/* Main Generator Interface */}
