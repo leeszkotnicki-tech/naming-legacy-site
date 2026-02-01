@@ -15,6 +15,14 @@ const blogSeoProps = {
 export default function Blog() {
   const articles = [
     {
+      slug: "chinese-bazi-five-elements-naming",
+      title: "The Celestial Architecture of Identity: Ba Zi and Five Elements in Chinese Onomastics",
+      description: "Discover how Chinese parents use Ba Zi (Four Pillars of Destiny) and the Five Elements to choose auspicious names. Learn about Heavenly Stems, Earthly Branches, and elemental balance.",
+      date: "February 1, 2026",
+      readTime: "18 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "survivalist-journal-dad-blog-renaissance",
       title: "The Survivalist's Journal: The Architecture of Chaos, Humor, and the Dad Blog Renaissance",
       description: "Explore how chaos, humor, and authenticity are reshaping parenting blogs in 2025. From the dad blog renaissance to SEO strategies for honest parenting content.",
