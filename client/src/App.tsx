@@ -42,6 +42,7 @@ import PopCultureBabyNames2025 from "./pages/blog/pop-culture-baby-names-2025";
 import SiblingNamingStrategies from "./pages/blog/sibling-naming-strategies-architecture-of-identity";
 import SurvivalistJournalDadBlogRenaissance from "./pages/blog/survivalist-journal-dad-blog-renaissance";
 import ChineseBaziFiveElementsNaming from "./pages/blog/chinese-bazi-five-elements-naming";
+import ArabicSurnamesTribalHeritage from "./pages/blog/arabic-surnames-tribal-heritage";
 import IndianCulture from "./pages/cultures/indian";
 import ChineseCulture from "./pages/cultures/chinese";
 import JapaneseCulture from "./pages/cultures/japanese";
@@ -74,6 +75,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/about" component={About} />
       <Route path="/blog" component={Blog} />
+      <Route path="/blog/arabic-surnames-tribal-heritage" component={ArabicSurnamesTribalHeritage} />
       <Route path="/blog/sacred-echoes-biblical-names" component={SacredEchoesBiblicalNames} />
       <Route path="/blog/whispers-emerald-isle-irish-names" component={WhispersEmeraldIsleIrishNames} />
       <Route path="/blog/arabic-baby-names-tradition-modernity" component={ArabicBabyNamesTraditionModernity} />

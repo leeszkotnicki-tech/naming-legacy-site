@@ -15,6 +15,14 @@ const blogSeoProps = {
 export default function Blog() {
   const articles = [
     {
+      slug: "arabic-surnames-tribal-heritage",
+      title: "Arabic Surnames and Tribal Heritage: A Comprehensive Onomastic Study",
+      description: "Explore the five-part Arabic naming system: ism, kunya, nasab, laqab, and nisba. Learn how Arabic surnames preserve lineage, tribal identity, and cultural heritage across the Arab world.",
+      date: "February 1, 2026",
+      readTime: "16 min read",
+      category: "Cultural Deep Dive",
+    },
+    {
       slug: "chinese-bazi-five-elements-naming",
       title: "The Celestial Architecture of Identity: Ba Zi and Five Elements in Chinese Onomastics",
       description: "Discover how Chinese parents use Ba Zi (Four Pillars of Destiny) and the Five Elements to choose auspicious names. Learn about Heavenly Stems, Earthly Branches, and elemental balance.",
