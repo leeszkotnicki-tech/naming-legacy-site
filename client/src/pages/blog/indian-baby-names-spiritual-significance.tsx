@@ -42,7 +42,7 @@ export default function IndianBabyNamesSpiritualSignificance() {
 
           <figure className="my-8">
             <img 
-              src="/images/indian_spiritual_naming_traditions.png" 
+              src="/indian_spiritual_naming_traditions.png" 
               alt="Serene spiritual scene with Indian temple elements, lotus flowers, and sacred geometry patterns representing the divine tradition of Indian naming"
               className="w-full rounded-lg shadow-lg"
             />

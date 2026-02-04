@@ -42,7 +42,7 @@ export default function PopCultureBabyNames2025() {
 
           <figure className="my-8">
             <img 
-              src="/images/pop_culture_baby_names_trend.png" 
+              src="/pop_culture_baby_names_trend.png" 
               alt="Modern pop culture aesthetic collage with film reels, musical notes, and trending elements representing the influence of entertainment on baby naming trends"
               className="w-full rounded-lg shadow-lg"
             />

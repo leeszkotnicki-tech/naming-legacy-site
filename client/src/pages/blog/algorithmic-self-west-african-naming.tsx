@@ -41,7 +41,7 @@ export default function AlgorithmicSelfWestAfricanNaming() {
           <AuthorByline date="December 20, 2025" readTime="8 min read" />
 
           <img 
-            src="/images/west_african_akan_naming_art.png" 
+            src="/west_african_akan_naming_art.png" 
             alt="West African Akan day names calendar wheel" 
             className="w-full rounded-lg mb-8 shadow-lg not-prose"
           />

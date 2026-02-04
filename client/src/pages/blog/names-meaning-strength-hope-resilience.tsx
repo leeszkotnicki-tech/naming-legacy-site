@@ -41,7 +41,7 @@ export default function NamesMeaningStrengthHopeResilience() {
           <AuthorByline date="December 29, 2025" readTime="6 min read" />
 
           <img 
-            src="/images/strength_hope_resilience_names.png" 
+            src="/strength_hope_resilience_names.png" 
             alt="Sunrise representing strength, hope, and resilience" 
             className="w-full rounded-lg mb-8 shadow-lg not-prose"
           />

@@ -36,7 +36,7 @@ export default function NamingCeremoniesAcrossCultures() {
 
           <figure className="my-8">
             <img 
-              src="/images/naming_ceremony_celebration_art.png" 
+              src="/naming_ceremony_celebration_art.png" 
               alt="Beautiful naming ceremony scene with candles, flowers, and sacred elements representing the celebration of welcoming a new life"
               className="w-full rounded-lg shadow-lg"
             />

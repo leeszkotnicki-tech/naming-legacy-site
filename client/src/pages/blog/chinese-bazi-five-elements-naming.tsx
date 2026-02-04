@@ -41,7 +41,7 @@ export default function ChineseBaziFiveElementsNaming() {
           <AuthorByline date="February 1, 2026" readTime="18 min read" />
 
           <img 
-            src="/images/chinese_bazi_five_elements_art.png" 
+            src="/chinese_bazi_five_elements_art.png" 
             alt="Chinese Ba Zi astrology chart with Five Elements" 
             className="w-full rounded-lg mb-8 shadow-lg not-prose"
           />

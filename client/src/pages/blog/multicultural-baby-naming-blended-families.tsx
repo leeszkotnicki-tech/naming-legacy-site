@@ -42,7 +42,7 @@ export default function MulticulturalBabyNamingBlendedFamilies() {
 
           <figure className="my-8">
             <img 
-              src="/images/multicultural_family_with_baby.png" 
+              src="/multicultural_family_with_baby.png" 
               alt="Diverse multicultural family lovingly holding their baby, representing the beautiful blending of cultural heritages"
               className="w-full rounded-lg shadow-lg"
             />

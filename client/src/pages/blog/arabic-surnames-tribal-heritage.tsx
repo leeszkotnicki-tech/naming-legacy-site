@@ -38,7 +38,7 @@ export default function ArabicSurnamesTribalHeritage() {
         </header>
 
         <img 
-          src="/images/arabic_surnames_ancestry_art.png" 
+          src="/arabic_surnames_ancestry_art.png" 
           alt="Arabic calligraphy showing interconnected family lineage" 
           className="w-full rounded-lg mb-8 shadow-lg"
         />

@@ -42,7 +42,7 @@ export default function ArabicNamingTraditionsCustoms() {
 
           <figure className="my-8">
             <img 
-              src="/images/arabic_naming_traditions_art.png" 
+              src="/arabic_naming_traditions_art.png" 
               alt="Beautiful Arabic calligraphy with Islamic geometric patterns and desert landscape silhouette representing the rich heritage of Arabic naming traditions"
               className="w-full rounded-lg shadow-lg"
             />

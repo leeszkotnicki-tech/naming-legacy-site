@@ -38,7 +38,7 @@ export default function ArabicBabyNamesTraditionModernity() {
         </header>
 
         <img 
-          src="/images/arabic_naming_traditions_art.png" 
+          src="/arabic_naming_traditions_art.png" 
           alt="Arabic naming traditions and cultural heritage" 
           className="w-full rounded-lg mb-8 shadow-lg"
         />

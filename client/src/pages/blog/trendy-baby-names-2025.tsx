@@ -41,7 +41,7 @@ export default function TrendyBabyNames2025() {
           <AuthorByline date="November 28, 2025" readTime="12 min read" />
 
           <img 
-            src="/images/trendy_baby_names_nursery_2025.png" 
+            src="/trendy_baby_names_nursery_2025.png" 
             alt="Modern trendy baby nursery 2025" 
             className="w-full rounded-lg mb-8 shadow-lg not-prose"
           />

@@ -42,7 +42,7 @@ export default function JapaneseKanjiBabyNamesGuide() {
 
           <figure className="my-8">
             <img 
-              src="/images/japanese_kanji_naming_art.png" 
+              src="/japanese_kanji_naming_art.png" 
               alt="Elegant Japanese scene with kanji calligraphy, cherry blossoms, and traditional ink painting elements representing the art of Japanese naming"
               className="w-full rounded-lg shadow-lg"
             />

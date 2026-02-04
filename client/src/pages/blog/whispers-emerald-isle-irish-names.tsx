@@ -39,7 +39,7 @@ export default function WhispersEmeraldIsleIrishNames() {
 
         <figure className="my-8">
           <img 
-            src="/images/irish_celtic_naming_traditions.png" 
+            src="/irish_celtic_naming_traditions.png" 
             alt="Mystical Irish Celtic scene with intricate knotwork patterns, rolling green hills, and ancient stone circles representing the magic of Irish naming traditions"
             className="w-full rounded-lg shadow-lg"
           />

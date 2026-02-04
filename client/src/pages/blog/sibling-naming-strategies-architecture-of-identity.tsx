@@ -42,7 +42,7 @@ export default function SiblingNamingStrategies() {
 
           <figure className="my-8">
             <img 
-              src="/images/sibling_name_harmony_concept_art.png" 
+              src="/sibling_name_harmony_concept_art.png" 
               alt="Abstract visualization of sibling name harmony with interconnected musical notes and flowing ribbons representing the balance between individuality and family cohesion"
               className="w-full rounded-lg shadow-lg"
             />

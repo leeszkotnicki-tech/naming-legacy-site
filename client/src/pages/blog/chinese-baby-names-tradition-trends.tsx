@@ -42,7 +42,7 @@ export default function ChineseBabyNamesTraditionTrends() {
 
           <figure className="my-8">
             <img 
-              src="/images/chinese_naming_traditions_art.png" 
+              src="/chinese_naming_traditions_art.png" 
               alt="Beautiful Chinese scene with red lanterns, traditional ink painting elements, plum blossoms, and calligraphy representing the art of Chinese naming"
               className="w-full rounded-lg shadow-lg"
             />

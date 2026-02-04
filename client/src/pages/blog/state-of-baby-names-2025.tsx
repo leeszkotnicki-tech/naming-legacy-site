@@ -42,7 +42,7 @@ export default function StateOfBabyNames2025() {
 
           <figure className="my-8">
             <img 
-              src="/images/baby_name_trends_2025_visual.png" 
+              src="/baby_name_trends_2025_visual.png" 
               alt="Data visualization infographic showing trending baby names with modern gradient colors representing 2025 naming statistics and trends"
               className="w-full rounded-lg shadow-lg"
             />

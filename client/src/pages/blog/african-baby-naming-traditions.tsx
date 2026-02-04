@@ -39,7 +39,7 @@ export default function AfricanBabyNamingTraditions() {
 
         <figure className="my-8">
           <img 
-            src="/images/african_naming_heritage_art.png" 
+            src="/african_naming_heritage_art.png" 
             alt="Vibrant African landscape at sunset with acacia trees and traditional African patterns representing the rich diversity of African naming heritage"
             className="w-full rounded-lg shadow-lg"
           />

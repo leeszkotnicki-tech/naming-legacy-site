@@ -39,7 +39,7 @@ export default function SacredEchoesBiblicalNames() {
 
         <figure className="my-8">
           <img 
-            src="/images/biblical_names_heritage_art.png" 
+            src="/biblical_names_heritage_art.png" 
             alt="Ancient Bible with golden light emanating from pages, olive branches, and a dove in flight representing the sacred heritage of biblical names"
             className="w-full rounded-lg shadow-lg"
           />

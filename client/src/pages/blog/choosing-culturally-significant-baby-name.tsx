@@ -42,7 +42,7 @@ export default function ChoosingCulturallySignificantBabyName() {
 
           <figure className="my-8">
             <img 
-              src="/images/eight_world_cultures_mosaic_design.png" 
+              src="/eight_world_cultures_mosaic_design.png" 
               alt="Cultural mosaic showing eight world cultures through symbolic elements including Indian mandala, Chinese lantern, Japanese cherry blossom, Arabic geometric pattern, African kente cloth, Irish celtic knot, open Bible, and British crown"
               className="w-full rounded-lg shadow-lg"
             />

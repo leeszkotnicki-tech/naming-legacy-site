@@ -38,7 +38,7 @@ export default function IrishBabyNamesGuide() {
         </header>
 
         <img 
-          src="/images/irish_baby_names_celtic_art.png" 
+          src="/irish_baby_names_celtic_art.png" 
           alt="Irish Celtic knot patterns with Ogham script" 
           className="w-full rounded-lg mb-8 shadow-lg"
         />
