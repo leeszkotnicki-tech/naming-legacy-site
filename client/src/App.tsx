@@ -230,6 +230,7 @@ function Router() {
 }
 
 function App() {
+  console.log("Force Update 1.0"); 
   return (
     <QueryClientProvider client={queryClient}>
       <ThemeProvider
