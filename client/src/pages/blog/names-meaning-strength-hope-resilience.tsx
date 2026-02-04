@@ -3,18 +3,19 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import resilienceImage from "@assets/generated_images/strength_hope_resilience_names.png";
 
 export default function NamesMeaningStrengthHopeResilience() {
   return (
     <div className="min-h-screen bg-background">
       <SEO 
-        title="20 Baby Names That Mean Strength, Hope & Resilience | Naming Legacy"
-        description="Discover 20 beautiful baby names from cultures around the world that mean strength, courage, hope, and resilience. From Hebrew Ethan to Swahili Imara, find the perfect meaningful name for your child."
+        title="20 Baby Names That Mean 'Warrior,' 'Hope,' and 'Unbreakable' | Naming Legacy"
+        description="From Hebrew Ethan (strong) to Swahili Imara (firm)—discover 20 powerful names from around the world that will give your child a name with real meaning."
         canonical="https://naminglegacy.com/blog/names-meaning-strength-hope-resilience"
         type="article"
         article={{
-          headline: "20 Baby Names That Mean Strength, Hope & Resilience — From Cultures Around the World",
-          description: "Discover 20 beautiful baby names from cultures around the world that mean strength, courage, hope, and resilience.",
+          headline: "20 Baby Names That Mean 'Warrior,' 'Hope,' and 'Unbreakable'",
+          description: "From Hebrew Ethan (strong) to Swahili Imara (firm)—discover 20 powerful names from around the world that will give your child a name with real meaning.",
           author: "Lee Szkotnicki, PhD",
           datePublished: "2025-12-29",
           articleSection: "Naming Guides",
@@ -36,9 +37,15 @@ export default function NamesMeaningStrengthHopeResilience() {
             </span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl font-bold mb-4">20 Baby Names That Mean Strength, Hope & Resilience — From Cultures Around the World</h1>
+          <h1 className="text-4xl sm:text-5xl font-bold mb-4">20 Baby Names That Mean "Warrior," "Hope," and "Unbreakable"</h1>
           
           <AuthorByline date="December 29, 2025" readTime="6 min read" />
+
+          <img 
+            src={resilienceImage} 
+            alt="Sunrise representing strength, hope, and resilience" 
+            className="w-full rounded-lg mb-8 shadow-lg not-prose"
+          />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Choosing your baby's name is one of the first big parenting moments — and one that carries a lifetime of meaning. Beyond how a name sounds, it can also be a wish, a story, or a quiet message of courage and hope for your child's future.

@@ -3,18 +3,19 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import akanImage from "@assets/generated_images/west_african_akan_naming_art.png";
 
 export default function AlgorithmicSelfWestAfricanNaming() {
   return (
     <div className="min-h-screen bg-background">
       <SEO 
-        title="The Algorithmic Self: Temporal Determinism in West African Naming | Naming Legacy"
-        description="Discover how Akan and Yoruba cultures use day of birth and birth order as deterministic naming systems. Learn about Kra Din soul names, twin naming protocols, and the profound cosmology behind West African names."
+        title="Born on a Wednesday? Your Akan Name Is Already Decided | Naming Legacy"
+        description="In Ghana, your day of birth determines your soul name. Discover the Akan 'Day Name' system—where Kofi means Friday-born and twins follow strict naming rules."
         canonical="https://naminglegacy.com/blog/algorithmic-self-west-african-naming"
         type="article"
         article={{
-          headline: "The Algorithmic Self: Temporal Determinism in West African Naming",
-          description: "Discover how Akan and Yoruba cultures use day of birth and birth order as deterministic naming systems.",
+          headline: "Born on a Wednesday? Your Akan Name Is Already Decided",
+          description: "In Ghana, your day of birth determines your soul name. Discover the Akan 'Day Name' system—where Kofi means Friday-born and twins follow strict naming rules.",
           author: "Lee Szkotnicki, PhD",
           datePublished: "2025-12-20",
           articleSection: "Cultural Deep Dive",
@@ -36,9 +37,15 @@ export default function AlgorithmicSelfWestAfricanNaming() {
             </span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl font-bold mb-4">The Algorithmic Self: Temporal Determinism in West African Naming</h1>
+          <h1 className="text-4xl sm:text-5xl font-bold mb-4">Born on a Wednesday? Your Akan Name Is Already Decided</h1>
           
           <AuthorByline date="December 20, 2025" readTime="8 min read" />
+
+          <img 
+            src={akanImage} 
+            alt="West African Akan day names calendar wheel" 
+            className="w-full rounded-lg mb-8 shadow-lg not-prose"
+          />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             In many Western societies, the assignment of a name is often treated as an aesthetic choice or a sentimental homage. It is a variable determined by parental preference, subject to trends, fashions, and personal whims. However, when we shift our observational focus to West Africa—specifically the Akan of Ghana and the Yoruba of Nigeria—we encounter a naming architecture that functions less like art and more like a deterministic algorithm. In these cultures, a name is not merely chosen; it is computed from cosmic and biological inputs.

@@ -3,18 +3,19 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import trendyImage from "@assets/generated_images/trendy_baby_names_nursery_2025.png";
 
 export default function TrendyBabyNames2025() {
   return (
     <div className="min-h-screen bg-background">
       <SEO 
-        title="Trendy Baby Names for 2025: Fresh Trends for Generation Beta | Naming Legacy"
-        description="Discover the hottest baby naming trends for 2025. From nature-inspired cottage-core names to vintage grandpa chic, celestial dreamers to gender-neutral picks - find the perfect name for your little one."
+        title="The Baby Names Everyone Will Be Using in 2025 (And Why) | Naming Legacy"
+        description="Cottage-core, grandpa chic, celestial dreamers—discover which naming trends are taking over 2025 nurseries and the cultural forces behind them."
         canonical="https://naminglegacy.com/blog/trendy-baby-names-2025"
         type="article"
         article={{
-          headline: "Trendy Baby-Naming: Fresh Trends for 2025",
-          description: "Discover the hottest baby naming trends for 2025. From nature-inspired cottage-core names to vintage grandpa chic, celestial dreamers to gender-neutral picks.",
+          headline: "The Baby Names Everyone Will Be Using in 2025 (And Why)",
+          description: "Cottage-core, grandpa chic, celestial dreamers—discover which naming trends are taking over 2025 nurseries and the cultural forces behind them.",
           author: "Lee Szkotnicki, PhD",
           datePublished: "2025-11-28",
           articleSection: "Naming Trends",
@@ -36,9 +37,15 @@ export default function TrendyBabyNames2025() {
             </span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl font-bold mb-4">Trendy Baby-Naming: Fresh Trends for 2025</h1>
+          <h1 className="text-4xl sm:text-5xl font-bold mb-4">The Baby Names Everyone Will Be Using in 2025 (And Why)</h1>
           
           <AuthorByline date="November 28, 2025" readTime="12 min read" />
+
+          <img 
+            src={trendyImage} 
+            alt="Modern trendy baby nursery 2025" 
+            className="w-full rounded-lg mb-8 shadow-lg not-prose"
+          />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             Choosing a name for a new baby is both exciting and daunting. Names carry family histories, cultural influences and hopes for the future. As Generation Beta arrives in 2025, parents have more inspiration than ever, blending nature, history, global influences and pop culture into distinctive name choices. Below is an in-depth look at what's trending right now and why these trends resonate with modern parents.

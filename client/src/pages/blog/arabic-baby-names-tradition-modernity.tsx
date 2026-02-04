@@ -3,18 +3,19 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import arabicNamesImage from "@assets/generated_images/arabic_naming_traditions_art.png";
 
 export default function ArabicBabyNamesTraditionModernity() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-background to-muted/20">
       <SEO 
-        title="Arabic Baby Names: A Blend of Tradition and Modernity | Naming Legacy"
-        description="Explore traditional and modern Arabic baby names with meanings, pronunciations, and cultural significance. From Muhammad and Fatima to Zayn and Layla, discover names from Islamic history and contemporary trends."
+        title="Beyond Muhammad: 50 Arabic Baby Names with Powerful Meanings | Naming Legacy"
+        description="From Abdullah to Zahra—discover 50 Arabic names with deep meanings, pronunciation guides, and the cultural traditions behind them. Plus: naming customs every parent should know."
         canonical="https://naminglegacy.com/blog/arabic-baby-names-tradition-modernity"
         type="article"
         article={{
-          headline: "Arabic Baby Names: A Blend of Tradition and Modernity",
-          description: "Explore traditional and modern Arabic baby names with meanings, pronunciations, and cultural significance. From Muhammad and Fatima to Zayn and Layla, discover names from Islamic history and contemporary trends.",
+          headline: "Beyond Muhammad: 50 Arabic Baby Names with Powerful Meanings",
+          description: "From Abdullah to Zahra—discover 50 Arabic names with deep meanings, pronunciation guides, and the cultural traditions behind them. Plus: naming customs every parent should know.",
           author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-28",
           articleSection: "Cultural Deep Dive",
@@ -32,10 +33,16 @@ export default function ArabicBabyNamesTraditionModernity() {
 
         <header className="mb-8">
           <h1 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
-            Arabic Baby Names: A Blend of Tradition and Modernity
+            Beyond Muhammad: 50 Arabic Baby Names with Powerful Meanings
           </h1>
           <AuthorByline date="October 28, 2025" readTime="22 min read" />
         </header>
+
+        <img 
+          src={arabicNamesImage} 
+          alt="Arabic naming traditions and cultural heritage" 
+          className="w-full rounded-lg mb-8 shadow-lg"
+        />
 
         <div className="prose prose-lg dark:prose-invert max-w-none">
           <p className="text-xl text-muted-foreground leading-relaxed">

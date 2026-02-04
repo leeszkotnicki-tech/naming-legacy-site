@@ -3,18 +3,19 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import surnamesImage from "@assets/generated_images/arabic_surnames_ancestry_art.png";
 
 export default function ArabicSurnamesTribalHeritage() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-background to-muted/20">
       <SEO 
-        title="Arabic Surnames and Tribal Heritage: A Comprehensive Onomastic Study | Naming Legacy"
-        description="Explore the complex five-part Arabic naming system: ism, kunya, nasab, laqab, and nisba. Learn how Arabic surnames preserve lineage, tribal identity, and cultural heritage across the Arab world."
+        title="What Your Arabic Surname Reveals About Your Ancestry | Naming Legacy"
+        description="Did you know Arabic names can encode 10 generations of family history? Decode the hidden meaning in surnames like Al-Baghdadi, Al-Tamimi, and Al-Haddad."
         canonical="https://naminglegacy.com/blog/arabic-surnames-tribal-heritage"
         type="article"
         article={{
-          headline: "Arabic Surnames and Tribal Heritage: A Comprehensive Onomastic Study of Lineage, Identity, and Cultural Evolution",
-          description: "Explore the complex five-part Arabic naming system: ism, kunya, nasab, laqab, and nisba. Learn how Arabic surnames preserve lineage, tribal identity, and cultural heritage across the Arab world.",
+          headline: "What Your Arabic Surname Reveals About Your Ancestry",
+          description: "Did you know Arabic names can encode 10 generations of family history? Decode the hidden meaning in surnames like Al-Baghdadi, Al-Tamimi, and Al-Haddad.",
           author: "Lee Szkotnicki, PhD",
           datePublished: "2026-02-01",
           articleSection: "Cultural Deep Dive",
@@ -32,10 +33,16 @@ export default function ArabicSurnamesTribalHeritage() {
 
         <header className="mb-8">
           <h1 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
-            Arabic Surnames and Tribal Heritage: A Comprehensive Onomastic Study of Lineage, Identity, and Cultural Evolution
+            What Your Arabic Surname Reveals About Your Ancestry
           </h1>
           <AuthorByline date="February 1, 2026" readTime="16 min read" />
         </header>
+
+        <img 
+          src={surnamesImage} 
+          alt="Arabic calligraphy showing interconnected family lineage" 
+          className="w-full rounded-lg mb-8 shadow-lg"
+        />
 
         <div className="prose prose-lg dark:prose-invert max-w-none">
           <p className="text-xl text-muted-foreground leading-relaxed">

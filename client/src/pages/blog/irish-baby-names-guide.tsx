@@ -3,18 +3,19 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import irishImage from "@assets/generated_images/irish_baby_names_celtic_art.png";
 
 export default function IrishBabyNamesGuide() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-background to-muted/20">
       <SEO 
-        title="Irish Baby Names: A Guide for Global Parents | Naming Legacy"
-        description="Discover traditional Gaelic baby names with meanings and pronunciations. Learn about Irish naming trends, from Aoife and Cillian to Saoirse and Fionn, with tips for using Irish names worldwide."
+        title="How to Pronounce Saoirse, Aoife, and 40 Other Irish Names | Naming Legacy"
+        description="Struggling with Irish spelling? This guide breaks down pronunciation for Gaelic names—from Cillian (KILL-ee-an) to Niamh (NEEV)—plus their mythological meanings."
         canonical="https://naminglegacy.com/blog/irish-baby-names-guide"
         type="article"
         article={{
-          headline: "Irish Baby Names: A Guide for Global Parents",
-          description: "Discover traditional Gaelic baby names with meanings and pronunciations. Learn about Irish naming trends, from Aoife and Cillian to Saoirse and Fionn, with tips for using Irish names worldwide.",
+          headline: "How to Pronounce Saoirse, Aoife, and 40 Other Irish Names",
+          description: "Struggling with Irish spelling? This guide breaks down pronunciation for Gaelic names—from Cillian (KILL-ee-an) to Niamh (NEEV)—plus their mythological meanings.",
           author: "Lee Szkotnicki, PhD",
           datePublished: "2025-10-27",
           articleSection: "Cultural Deep Dive",
@@ -32,10 +33,16 @@ export default function IrishBabyNamesGuide() {
 
         <header className="mb-8">
           <h1 className="text-4xl md:text-5xl font-bold mb-4 text-primary">
-            Irish Baby Names: A Guide for Global Parents
+            How to Pronounce Saoirse, Aoife, and 40 Other Irish Names
           </h1>
           <AuthorByline date="October 27, 2025" readTime="20 min read" />
         </header>
+
+        <img 
+          src={irishImage} 
+          alt="Irish Celtic knot patterns with Ogham script" 
+          className="w-full rounded-lg mb-8 shadow-lg"
+        />
 
         <div className="prose prose-lg dark:prose-invert max-w-none">
           <p className="text-xl text-muted-foreground leading-relaxed">

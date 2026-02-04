@@ -3,18 +3,19 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
+import baziImage from "@assets/generated_images/chinese_bazi_five_elements_art.png";
 
 export default function ChineseBaziFiveElementsNaming() {
   return (
     <div className="min-h-screen bg-background">
       <SEO 
-        title="Ba Zi and Five Elements in Chinese Baby Naming: A Complete Guide | Naming Legacy"
-        description="Discover how Chinese parents use Ba Zi (Four Pillars of Destiny) and the Five Elements to choose auspicious names. Learn about Heavenly Stems, Earthly Branches, and elemental balance."
+        title="Why Chinese Parents Consult Astrologers Before Naming Their Baby | Naming Legacy"
+        description="Your child's birth time determines which of the Five Elements they lack. Learn how Ba Zi masters select names that balance Wood, Fire, Earth, Metal, and Water for lifelong fortune."
         canonical="https://naminglegacy.com/blog/chinese-bazi-five-elements-naming"
         type="article"
         article={{
-          headline: "The Celestial Architecture of Identity: Ba Zi and Five Elements in Chinese Onomastics",
-          description: "A comprehensive analysis of how Chinese naming traditions use the Four Pillars of Destiny and elemental balance to shape a child's fortune.",
+          headline: "Why Chinese Parents Consult Astrologers Before Naming Their Baby",
+          description: "Your child's birth time determines which of the Five Elements they lack. Learn how Ba Zi masters select names that balance Wood, Fire, Earth, Metal, and Water for lifelong fortune.",
           author: "Lee Szkotnicki, PhD",
           datePublished: "2026-02-01",
           articleSection: "Cultural Deep Dive",
@@ -36,9 +37,15 @@ export default function ChineseBaziFiveElementsNaming() {
             </span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl font-bold mb-4">The Celestial Architecture of Identity: Ba Zi and Five Elements in Chinese Onomastics</h1>
+          <h1 className="text-4xl sm:text-5xl font-bold mb-4">Why Chinese Parents Consult Astrologers Before Naming Their Baby</h1>
           
           <AuthorByline date="February 1, 2026" readTime="18 min read" />
+
+          <img 
+            src={baziImage} 
+            alt="Chinese Ba Zi astrology chart with Five Elements" 
+            className="w-full rounded-lg mb-8 shadow-lg not-prose"
+          />
 
           <p className="lead text-xl text-muted-foreground mb-8">
             The practice of Chinese onomastics, or the art of naming, represents one of the most enduring and complex systems of linguistic and metaphysical engineering in human history. Far beyond a mere socio-legal requirement for identification, a Chinese name is traditionally viewed as a vessel for a child's destiny, a corrective tool for their cosmic imbalances, and a linguistic bridge between the individual and the universal order.
