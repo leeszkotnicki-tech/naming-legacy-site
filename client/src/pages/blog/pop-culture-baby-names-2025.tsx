@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import popCultureImage from "@assets/generated_images/pop_culture_baby_names_trend.png";
 
 export default function PopCultureBabyNames2025() {
   return (
@@ -43,7 +42,7 @@ export default function PopCultureBabyNames2025() {
 
           <figure className="my-8">
             <img 
-              src={popCultureImage} 
+              src="/images/pop_culture_baby_names_trend.png" 
               alt="Modern pop culture aesthetic collage with film reels, musical notes, and trending elements representing the influence of entertainment on baby naming trends"
               className="w-full rounded-lg shadow-lg"
             />

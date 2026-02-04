@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import indianSpiritualImage from "@assets/generated_images/indian_spiritual_naming_traditions.png";
 
 export default function IndianBabyNamesSpiritualSignificance() {
   return (
@@ -43,7 +42,7 @@ export default function IndianBabyNamesSpiritualSignificance() {
 
           <figure className="my-8">
             <img 
-              src={indianSpiritualImage} 
+              src="/images/indian_spiritual_naming_traditions.png" 
               alt="Serene spiritual scene with Indian temple elements, lotus flowers, and sacred geometry patterns representing the divine tradition of Indian naming"
               className="w-full rounded-lg shadow-lg"
             />

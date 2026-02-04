@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import japaneseNamingImage from "@assets/generated_images/japanese_kanji_naming_art.png";
 
 export default function JapaneseKanjiBabyNamesGuide() {
   return (
@@ -43,7 +42,7 @@ export default function JapaneseKanjiBabyNamesGuide() {
 
           <figure className="my-8">
             <img 
-              src={japaneseNamingImage} 
+              src="/images/japanese_kanji_naming_art.png" 
               alt="Elegant Japanese scene with kanji calligraphy, cherry blossoms, and traditional ink painting elements representing the art of Japanese naming"
               className="w-full rounded-lg shadow-lg"
             />

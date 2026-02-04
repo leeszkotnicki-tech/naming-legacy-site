@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import chineseNamingImage from "@assets/generated_images/chinese_naming_traditions_art.png";
 
 export default function ChineseBabyNamesTraditionTrends() {
   return (
@@ -43,7 +42,7 @@ export default function ChineseBabyNamesTraditionTrends() {
 
           <figure className="my-8">
             <img 
-              src={chineseNamingImage} 
+              src="/images/chinese_naming_traditions_art.png" 
               alt="Beautiful Chinese scene with red lanterns, traditional ink painting elements, plum blossoms, and calligraphy representing the art of Chinese naming"
               className="w-full rounded-lg shadow-lg"
             />

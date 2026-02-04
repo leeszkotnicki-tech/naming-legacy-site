@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import siblingHarmonyImage from "@assets/generated_images/sibling_name_harmony_concept_art.png";
 
 export default function SiblingNamingStrategies() {
   return (
@@ -43,7 +42,7 @@ export default function SiblingNamingStrategies() {
 
           <figure className="my-8">
             <img 
-              src={siblingHarmonyImage} 
+              src="/images/sibling_name_harmony_concept_art.png" 
               alt="Abstract visualization of sibling name harmony with interconnected musical notes and flowing ribbons representing the balance between individuality and family cohesion"
               className="w-full rounded-lg shadow-lg"
             />

@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import biblicalNamesImage from "@assets/generated_images/biblical_names_heritage_art.png";
 
 export default function SacredEchoesBiblicalNames() {
   return (
@@ -40,7 +39,7 @@ export default function SacredEchoesBiblicalNames() {
 
         <figure className="my-8">
           <img 
-            src={biblicalNamesImage} 
+            src="/images/biblical_names_heritage_art.png" 
             alt="Ancient Bible with golden light emanating from pages, olive branches, and a dove in flight representing the sacred heritage of biblical names"
             className="w-full rounded-lg shadow-lg"
           />

@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import akanImage from "@assets/generated_images/west_african_akan_naming_art.png";
 
 export default function AlgorithmicSelfWestAfricanNaming() {
   return (
@@ -42,7 +41,7 @@ export default function AlgorithmicSelfWestAfricanNaming() {
           <AuthorByline date="December 20, 2025" readTime="8 min read" />
 
           <img 
-            src={akanImage} 
+            src="/images/west_african_akan_naming_art.png" 
             alt="West African Akan day names calendar wheel" 
             className="w-full rounded-lg mb-8 shadow-lg not-prose"
           />

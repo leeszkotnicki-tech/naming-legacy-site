@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import arabicNamingImage from "@assets/generated_images/arabic_naming_traditions_art.png";
 
 export default function ArabicNamingTraditionsCustoms() {
   return (
@@ -43,7 +42,7 @@ export default function ArabicNamingTraditionsCustoms() {
 
           <figure className="my-8">
             <img 
-              src={arabicNamingImage} 
+              src="/images/arabic_naming_traditions_art.png" 
               alt="Beautiful Arabic calligraphy with Islamic geometric patterns and desert landscape silhouette representing the rich heritage of Arabic naming traditions"
               className="w-full rounded-lg shadow-lg"
             />

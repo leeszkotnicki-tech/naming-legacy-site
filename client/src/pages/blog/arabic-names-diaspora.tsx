@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import diasporaImage from "@assets/generated_images/arabic_diaspora_identity_art.png";
 
 export default function ArabicNamesDiaspora() {
   return (
@@ -39,7 +38,7 @@ export default function ArabicNamesDiaspora() {
         </header>
 
         <img 
-          src={diasporaImage} 
+          src="/images/arabic_diaspora_identity_art.png" 
           alt="Arabic names bridging heritage and modern identity" 
           className="w-full rounded-lg mb-8 shadow-lg"
         />

@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import surnamesImage from "@assets/generated_images/arabic_surnames_ancestry_art.png";
 
 export default function ArabicSurnamesTribalHeritage() {
   return (
@@ -39,7 +38,7 @@ export default function ArabicSurnamesTribalHeritage() {
         </header>
 
         <img 
-          src={surnamesImage} 
+          src="/images/arabic_surnames_ancestry_art.png" 
           alt="Arabic calligraphy showing interconnected family lineage" 
           className="w-full rounded-lg mb-8 shadow-lg"
         />

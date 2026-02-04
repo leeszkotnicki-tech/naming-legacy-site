@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import africanHeritageImage from "@assets/generated_images/african_naming_heritage_art.png";
 
 export default function AfricanBabyNamingTraditions() {
   return (
@@ -40,7 +39,7 @@ export default function AfricanBabyNamingTraditions() {
 
         <figure className="my-8">
           <img 
-            src={africanHeritageImage} 
+            src="/images/african_naming_heritage_art.png" 
             alt="Vibrant African landscape at sunset with acacia trees and traditional African patterns representing the rich diversity of African naming heritage"
             className="w-full rounded-lg shadow-lg"
           />

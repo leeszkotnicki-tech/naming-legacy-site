@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import multiculturalFamilyImage from "@assets/generated_images/multicultural_family_with_baby.png";
 
 export default function MulticulturalBabyNamingBlendedFamilies() {
   return (
@@ -43,7 +42,7 @@ export default function MulticulturalBabyNamingBlendedFamilies() {
 
           <figure className="my-8">
             <img 
-              src={multiculturalFamilyImage} 
+              src="/images/multicultural_family_with_baby.png" 
               alt="Diverse multicultural family lovingly holding their baby, representing the beautiful blending of cultural heritages"
               className="w-full rounded-lg shadow-lg"
             />

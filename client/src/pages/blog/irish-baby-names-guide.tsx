@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import irishImage from "@assets/generated_images/irish_baby_names_celtic_art.png";
 
 export default function IrishBabyNamesGuide() {
   return (
@@ -39,7 +38,7 @@ export default function IrishBabyNamesGuide() {
         </header>
 
         <img 
-          src={irishImage} 
+          src="/images/irish_baby_names_celtic_art.png" 
           alt="Irish Celtic knot patterns with Ogham script" 
           className="w-full rounded-lg mb-8 shadow-lg"
         />

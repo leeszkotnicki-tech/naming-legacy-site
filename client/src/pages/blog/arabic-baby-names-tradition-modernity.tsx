@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import arabicNamesImage from "@assets/generated_images/arabic_naming_traditions_art.png";
 
 export default function ArabicBabyNamesTraditionModernity() {
   return (
@@ -39,7 +38,7 @@ export default function ArabicBabyNamesTraditionModernity() {
         </header>
 
         <img 
-          src={arabicNamesImage} 
+          src="/images/arabic_naming_traditions_art.png" 
           alt="Arabic naming traditions and cultural heritage" 
           className="w-full rounded-lg mb-8 shadow-lg"
         />

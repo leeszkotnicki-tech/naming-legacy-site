@@ -3,7 +3,6 @@ import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import trendyImage from "@assets/generated_images/trendy_baby_names_nursery_2025.png";
 
 export default function TrendyBabyNames2025() {
   return (
@@ -42,7 +41,7 @@ export default function TrendyBabyNames2025() {
           <AuthorByline date="November 28, 2025" readTime="12 min read" />
 
           <img 
-            src={trendyImage} 
+            src="/images/trendy_baby_names_nursery_2025.png" 
             alt="Modern trendy baby nursery 2025" 
             className="w-full rounded-lg mb-8 shadow-lg not-prose"
           />

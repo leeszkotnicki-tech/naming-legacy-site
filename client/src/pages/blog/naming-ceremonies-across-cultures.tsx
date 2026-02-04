@@ -3,7 +3,6 @@ import { Link } from "wouter";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/seo";
 import { AuthorByline } from "@/components/author-byline";
-import namingCeremonyImage from "@assets/generated_images/naming_ceremony_celebration_art.png";
 
 export default function NamingCeremoniesAcrossCultures() {
   return (
@@ -37,7 +36,7 @@ export default function NamingCeremoniesAcrossCultures() {
 
           <figure className="my-8">
             <img 
-              src={namingCeremonyImage} 
+              src="/images/naming_ceremony_celebration_art.png" 
               alt="Beautiful naming ceremony scene with candles, flowers, and sacred elements representing the celebration of welcoming a new life"
               className="w-full rounded-lg shadow-lg"
             />
